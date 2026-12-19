@@ -44,5 +44,15 @@ public interface IReignTitleFactory<T>
     /// <param name="key">The reign title to look up.</param>
     /// <returns>The requested reign-title information.</returns>
     /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public ReignTitleInfo GetReignTitle(T key);
+    public ReignTitleInfo<T> GetReignTitle(T key);
+
+    /// <summary>
+    /// Gets information for a reign title.
+    /// </summary>
+    /// <param name="title">The reign title to look up.</param>
+    /// <returns>The requested reign-title information.</returns>
+    /// <exception cref="ArgumentException">The reign title is empty or consists only of white-space characters.</exception>
+    /// <exception cref="ArgumentNullException">The reign title is null.</exception>
+    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
+    public ReignTitleInfo<T> GetReignTitle(string title);
 }

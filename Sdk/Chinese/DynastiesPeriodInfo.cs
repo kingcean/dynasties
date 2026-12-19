@@ -5,18 +5,18 @@ using System.Text;
 namespace Violty.Globalization;
 
 /// <summary>
-/// Represents a broad historical period associated with Chinese dynasties.
+/// Represents a broad historical period associated with Chinese Empire sphere dynasties.
 /// </summary>
-public class ChineseCultureDynastiesPeriodInfo : BaseSinosphereDynastyInfo
+public class SinosphereDynastiesPeriodInfo : BaseSinosphereDynastyInfo
 {
     /// <summary>
-    /// Initializes a new instance of the <see cref="ChineseCultureDynastiesPeriodInfo"/> class.
+    /// Initializes a new instance of the <see cref="SinosphereDynastiesPeriodInfo"/> class.
     /// </summary>
     /// <remarks>The period continues to the present.</remarks>
     /// <param name="chineseName">The Chinese designation.</param>
     /// <param name="englishName">The English designation.</param>
     /// <param name="startYear">The starting year; negative values represent BCE.</param>
-    public ChineseCultureDynastiesPeriodInfo(string chineseName, string englishName, int startYear)
+    public SinosphereDynastiesPeriodInfo(string chineseName, string englishName, int startYear)
     {
         HistoriographicalDesignationChinese = chineseName;
         HistoriographicalDesignationEnglish = englishName;
@@ -24,13 +24,13 @@ public class ChineseCultureDynastiesPeriodInfo : BaseSinosphereDynastyInfo
     }
 
     /// <summary>
-    /// Initializes a new instance of the <see cref="ChineseCultureDynastiesPeriodInfo"/> class.
+    /// Initializes a new instance of the <see cref="SinosphereDynastiesPeriodInfo"/> class.
     /// </summary>
     /// <param name="chineseName">The Chinese designation.</param>
     /// <param name="englishName">The English designation.</param>
     /// <param name="startYear">The starting year; negative values represent BCE.</param>
     /// <param name="endYear">The ending year; negative values represent BCE.</param>
-    public ChineseCultureDynastiesPeriodInfo(string chineseName, string englishName, int startYear, int endYear)
+    public SinosphereDynastiesPeriodInfo(string chineseName, string englishName, int startYear, int endYear)
         : this(chineseName, englishName, startYear)
     {
         EndYear = endYear;
@@ -60,7 +60,7 @@ public class ChineseCultureDynastiesPeriodInfo : BaseSinosphereDynastyInfo
 /// <summary>
 /// Represents a broad historical period associated with Korean dynasties.
 /// </summary>
-public class KoreanDynastiesPeriodInfo : ChineseCultureDynastiesPeriodInfo
+public class KoreanDynastiesPeriodInfo : SinosphereDynastiesPeriodInfo
 {
     /// <summary>
     /// Initializes a new instance of the <see cref="KoreanDynastiesPeriodInfo"/> class.
@@ -99,7 +99,7 @@ public class KoreanDynastiesPeriodInfo : ChineseCultureDynastiesPeriodInfo
 /// <summary>
 /// Represents a broad historical period associated with Vietnamese dynasties.
 /// </summary>
-public class VietnameseDynastiesPeriodInfo : ChineseCultureDynastiesPeriodInfo
+public class VietnameseDynastiesPeriodInfo : SinosphereDynastiesPeriodInfo
 {
     /// <summary>
     /// Initializes a new instance of the <see cref="VietnameseDynastiesPeriodInfo"/> class.

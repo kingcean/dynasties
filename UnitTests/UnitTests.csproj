@@ -10,6 +10,10 @@
   <Import Project="..\Tools\Build.props" />
 
   <ItemGroup>
+    <PackageReference Include="MSTest" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\Sdk\Sdk.csproj" />
   </ItemGroup>
 

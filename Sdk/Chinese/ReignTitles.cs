@@ -2230,9 +2230,9 @@ public enum JingnanReignTitles : byte
 }
 
 /// <summary>
-/// Officially used Northern and Southern Song reign eras. Zero is reserved for <see cref="System.Globalization.Calendar.CurrentEra"/>.
+/// Northern Song reign eras. Zero is reserved for <see cref="System.Globalization.Calendar.CurrentEra"/>.
 /// </summary>
-public enum SongReignTitles : byte
+public enum NorthernSongReignTitles : byte
 {
     /// <summary>
     /// Jianlong (建隆; 960–963).
@@ -2374,10 +2374,17 @@ public enum SongReignTitles : byte
     /// Jingkang (靖康; 1126–1127).
     /// </summary>
     Jingkang,
+}
+
+/// <summary>
+/// Southern Song reign eras. Zero is reserved for <see cref="System.Globalization.Calendar.CurrentEra"/>.
+/// </summary>
+public enum SouthernSongReignTitles : byte
+{
     /// <summary>
     /// Jianyan (建炎; 1127–1130).
     /// </summary>
-    Jianyan,
+    Jianyan = 1,
     /// <summary>
     /// Shaoxing (绍兴; 1131–1162).
     /// </summary>
@@ -3192,6 +3199,22 @@ public enum MingReignTitles : byte
 }
 
 /// <summary>
+/// Later Jin reign eras. Zero is reserved for <see cref="System.Globalization.Calendar.CurrentEra"/>.
+/// </summary>
+public enum LaterJinReignTitles : byte
+{
+    /// <summary>
+    /// Tianming (天命; 1616–1626).
+    /// </summary>
+    Tianming = 1,
+
+    /// <summary>
+    /// Tiangcong (天聪; 1627–1636).
+    /// </summary>
+    Tiangcong,
+}
+
+/// <summary>
 /// Lists Qing reign eras. Zero is reserved for <see cref="System.Globalization.Calendar.CurrentEra"/>.
 /// </summary>
 public enum QingReignTitles : byte
@@ -3253,17 +3276,28 @@ public enum QingReignTitles : byte
 }
 
 /// <summary>
-/// Later Jin reign eras. Zero is reserved for <see cref="System.Globalization.Calendar.CurrentEra"/>.
+/// Hongxian reign eras. Zero is reserved for <see cref="System.Globalization.Calendar.CurrentEra"/>.
 /// </summary>
-public enum LaterJinReignTitles : byte
+public enum HongxianReignTitles : byte
 {
     /// <summary>
-    /// Tianming (天命; 1616–1626).
+    /// Hongxian (洪宪; 1915–1916).
     /// </summary>
-    Tianming = 1,
+    Hongxian = 1,
+}
+
+/// <summary>
+/// Manchukuo reign eras. Zero is reserved for <see cref="System.Globalization.Calendar.CurrentEra"/>.
+/// </summary>
+public enum ManchukuoReignTitles : byte
+{
+    /// <summary>
+    /// Datong (大同; 1932–1934).
+    /// </summary>
+    Datong = 1,
 
     /// <summary>
-    /// Tiangcong (天聪; 1627–1636).
+    /// Kangde (康德; 1934–1945).
     /// </summary>
-    Tiangcong,
+    Kangde,
 }

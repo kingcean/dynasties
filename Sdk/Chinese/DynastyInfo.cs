@@ -12,6 +12,8 @@ namespace Violty.Globalization;
 /// </summary>
 public abstract class BaseSinosphereDynastyInfo : BaseDynastyInfo
 {
+    private readonly Dictionary<string, string> localizedHistoriographicalDesignationMap = [];
+
     /// <summary>
     /// Gets the name in the current UI language.
     /// </summary>
@@ -20,11 +22,13 @@ public abstract class BaseSinosphereDynastyInfo : BaseDynastyInfo
         get
         {
             var lang = (CultureInfo.CurrentUICulture ?? CultureInfo.CurrentCulture).TwoLetterISOLanguageName;
-            return lang switch
-            {
-                "zh" or "ja" or "ko" or "mo" or "vi" or "ii" or "bod" => HistoriographicalDesignation,
-                _ => HistoriographicalDesignationEnglish,
-            };
+            return localizedHistoriographicalDesignationMap.TryGetValue(lang, out var s) && !string.IsNullOrWhiteSpace(s)
+                ? s
+                : lang switch
+                {
+                    "zh" or "ja" or "ko" or "mn" or "vi" or "ii" or "bod" => HistoriographicalDesignation,
+                    _ => HistoriographicalDesignationEnglish,
+                };
         }
     }
 
@@ -42,6 +46,17 @@ public abstract class BaseSinosphereDynastyInfo : BaseDynastyInfo
     /// Gets the English historiographical designation.
     /// </summary>
     public abstract string HistoriographicalDesignationEnglish { get; }
+
+    /// <summary>
+    /// Registers the localized historiographical designations.
+    /// </summary>
+    /// <param name="languageCode">The two-letter ISO language code.</param>
+    /// <param name="designation">The localized historiographical designation.</param>
+    protected void RegisterHistoriographicalDesignation(string languageCode, string designation)
+    {
+        if (string.IsNullOrWhiteSpace(languageCode) || string.IsNullOrWhiteSpace(designation)) return;
+        localizedHistoriographicalDesignationMap[languageCode] = designation;
+    }
 }
 
 /// <summary>
@@ -58,7 +73,7 @@ public class SinosphereDynastyInfo : BaseSinosphereDynastyInfo
     /// <param name="officialName">The official state or dynasty name.</param>
     /// <param name="startYear">The starting year; negative values represent BCE.</param>
     /// <param name="periods">The historical periods associated with this dynasty or state.</param>
-    public SinosphereDynastyInfo(string chineseName, string englishName, string officialName, int startYear, IReadOnlyList<ChineseCultureDynastiesPeriodInfo> periods)
+    public SinosphereDynastyInfo(string chineseName, string englishName, string officialName, int startYear, IReadOnlyList<SinosphereDynastiesPeriodInfo> periods)
     {
         HistoriographicalDesignationChinese = chineseName;
         HistoriographicalDesignationEnglish = englishName;
@@ -76,7 +91,7 @@ public class SinosphereDynastyInfo : BaseSinosphereDynastyInfo
     /// <param name="startYear">The starting year; negative values represent BCE.</param>
     /// <param name="endYear">The ending year; negative values represent BCE.</param>
     /// <param name="periods">The historical periods associated with this dynasty or state.</param>
-    public SinosphereDynastyInfo(string chineseName, string englishName, string officialName, int startYear, int endYear, IReadOnlyList<ChineseCultureDynastiesPeriodInfo> periods)
+    public SinosphereDynastyInfo(string chineseName, string englishName, string officialName, int startYear, int endYear, IReadOnlyList<SinosphereDynastiesPeriodInfo> periods)
         : this(chineseName, englishName, officialName, startYear, periods)
     {
         EndYear = endYear;
@@ -85,7 +100,7 @@ public class SinosphereDynastyInfo : BaseSinosphereDynastyInfo
     /// <summary>
     /// Gets the historical periods associated with this dynasty or state.
     /// </summary>
-    public IReadOnlyList<ChineseCultureDynastiesPeriodInfo> Periods { get; }
+    public IReadOnlyList<SinosphereDynastiesPeriodInfo> Periods { get; }
 
     /// <summary>
     /// Gets the official state or dynasty name.
@@ -114,7 +129,7 @@ public class SinosphereDynastyInfo : BaseSinosphereDynastyInfo
 }
 
 /// <summary>
-/// Represents a Chinese dynasty or state and its associated historical periods.
+/// Represents a Korean dynasty or state and its associated historical periods.
 /// </summary>
 public class KoreanDynastyInfo : SinosphereDynastyInfo
 {
@@ -128,7 +143,7 @@ public class KoreanDynastyInfo : SinosphereDynastyInfo
     /// <param name="officialName">The official state or dynasty name.</param>
     /// <param name="startYear">The starting year; negative values represent BCE.</param>
     /// <param name="periods">The historical periods associated with this dynasty or state.</param>
-    public KoreanDynastyInfo(string koreanName, string chineseName, string englishName, string officialName, int startYear, IReadOnlyList<ChineseCultureDynastiesPeriodInfo> periods)
+    public KoreanDynastyInfo(string koreanName, string chineseName, string englishName, string officialName, int startYear, IReadOnlyList<SinosphereDynastiesPeriodInfo> periods)
         : base(chineseName, englishName, officialName, startYear, periods)
     {
         HistoriographicalDesignationKorean = koreanName;
@@ -144,7 +159,7 @@ public class KoreanDynastyInfo : SinosphereDynastyInfo
     /// <param name="startYear">The starting year; negative values represent BCE.</param>
     /// <param name="endYear">The ending year; negative values represent BCE.</param>
     /// <param name="periods">The historical periods associated with this dynasty or state.</param>
-    public KoreanDynastyInfo(string koreanName, string chineseName, string englishName, string officialName, int startYear, int endYear, IReadOnlyList<ChineseCultureDynastiesPeriodInfo> periods)
+    public KoreanDynastyInfo(string koreanName, string chineseName, string englishName, string officialName, int startYear, int endYear, IReadOnlyList<SinosphereDynastiesPeriodInfo> periods)
         : base(chineseName, englishName, officialName, startYear, endYear, periods)
     {
         HistoriographicalDesignationKorean = koreanName;
@@ -161,7 +176,7 @@ public class KoreanDynastyInfo : SinosphereDynastyInfo
             return lang switch
             {
                 "ko" => HistoriographicalDesignationKorean,
-                "zh" or "ja" or "mo" or "vi" or "ii" or "bod" => HistoriographicalDesignationChinese,
+                "zh" or "ja" or "mn" or "vi" or "ii" or "bod" => HistoriographicalDesignationChinese,
                 _ => HistoriographicalDesignationEnglish,
             };
         }
@@ -174,7 +189,7 @@ public class KoreanDynastyInfo : SinosphereDynastyInfo
 }
 
 /// <summary>
-/// Represents a Chinese dynasty or state and its associated historical periods.
+/// Represents a Vietnamese dynasty or state and its associated historical periods.
 /// </summary>
 public class VietnameseDynastyInfo : SinosphereDynastyInfo
 {
@@ -188,7 +203,7 @@ public class VietnameseDynastyInfo : SinosphereDynastyInfo
     /// <param name="officialName">The official state or dynasty name.</param>
     /// <param name="startYear">The starting year; negative values represent BCE.</param>
     /// <param name="periods">The historical periods associated with this dynasty or state.</param>
-    public VietnameseDynastyInfo(string vietnameseName, string chineseName, string englishName, string officialName, int startYear, IReadOnlyList<ChineseCultureDynastiesPeriodInfo> periods)
+    public VietnameseDynastyInfo(string vietnameseName, string chineseName, string englishName, string officialName, int startYear, IReadOnlyList<SinosphereDynastiesPeriodInfo> periods)
         : base(chineseName, englishName, officialName, startYear, periods)
     {
         HistoriographicalDesignationVietnamese = vietnameseName;
@@ -204,7 +219,7 @@ public class VietnameseDynastyInfo : SinosphereDynastyInfo
     /// <param name="startYear">The starting year; negative values represent BCE.</param>
     /// <param name="endYear">The ending year; negative values represent BCE.</param>
     /// <param name="periods">The historical periods associated with this dynasty or state.</param>
-    public VietnameseDynastyInfo(string vietnameseName, string chineseName, string englishName, string officialName, int startYear, int endYear, IReadOnlyList<ChineseCultureDynastiesPeriodInfo> periods)
+    public VietnameseDynastyInfo(string vietnameseName, string chineseName, string englishName, string officialName, int startYear, int endYear, IReadOnlyList<SinosphereDynastiesPeriodInfo> periods)
         : base(chineseName, englishName, officialName, startYear, endYear, periods)
     {
         HistoriographicalDesignationVietnamese = vietnameseName;
@@ -221,7 +236,7 @@ public class VietnameseDynastyInfo : SinosphereDynastyInfo
             return lang switch
             {
                 "vi" or "fr" => HistoriographicalDesignationVietnamese,
-                "zh" or "ja" or "ko" or "mo" or "ii" or "bod" => HistoriographicalDesignationChinese,
+                "zh" or "ja" or "ko" or "mn" or "ii" or "bod" => HistoriographicalDesignationChinese,
                 _ => HistoriographicalDesignationEnglish,
             };
         }
@@ -240,7 +255,7 @@ public abstract class BaseVietnameseDynastyInfo<T> : VietnameseDynastyInfo, IRei
     where T : struct, Enum
 {
     private readonly Lock locker = new();
-    private readonly Dictionary<T, ReignTitleInfo> reignTitles = [];
+    private readonly Dictionary<T, ReignTitleInfo<T>> reignTitles = [];
 
     /// <summary>
     /// Initializes a new instance of the <see cref="BaseVietnameseDynastyInfo{T}"/> class.
@@ -252,7 +267,7 @@ public abstract class BaseVietnameseDynastyInfo<T> : VietnameseDynastyInfo, IRei
     /// <param name="officialName">The official state or dynasty name.</param>
     /// <param name="startYear">The starting year; negative values represent BCE.</param>
     /// <param name="periods">The historical periods associated with this dynasty or state.</param>
-    public BaseVietnameseDynastyInfo(string vietnameseName, string chineseName, string englishName, string officialName, int startYear, IReadOnlyList<ChineseCultureDynastiesPeriodInfo> periods)
+    public BaseVietnameseDynastyInfo(string vietnameseName, string chineseName, string englishName, string officialName, int startYear, IReadOnlyList<SinosphereDynastiesPeriodInfo> periods)
         : base(vietnameseName, chineseName, englishName, officialName, startYear, periods)
     {
     }
@@ -267,7 +282,7 @@ public abstract class BaseVietnameseDynastyInfo<T> : VietnameseDynastyInfo, IRei
     /// <param name="startYear">The starting year; negative values represent BCE.</param>
     /// <param name="endYear">The ending year; negative values represent BCE.</param>
     /// <param name="periods">The historical periods associated with this dynasty or state.</param>
-    public BaseVietnameseDynastyInfo(string vietnameseName, string chineseName, string englishName, string officialName, int startYear, int endYear, IReadOnlyList<ChineseCultureDynastiesPeriodInfo> periods)
+    public BaseVietnameseDynastyInfo(string vietnameseName, string chineseName, string englishName, string officialName, int startYear, int endYear, IReadOnlyList<SinosphereDynastiesPeriodInfo> periods)
         : base(vietnameseName, chineseName, englishName, officialName, startYear, endYear, periods)
     {
     }
@@ -285,24 +300,26 @@ public abstract class BaseVietnameseDynastyInfo<T> : VietnameseDynastyInfo, IRei
     /// <param name="key">The reign title to look up.</param>
     /// <returns>The requested reign-title information.</returns>
     /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public ReignTitleInfo GetReignTitle(T key)
-    {
-        if (reignTitles.TryGetValue(key, out var cached)) return cached;
-        lock (locker)
-        {
-            if (reignTitles.TryGetValue(key, out cached)) return cached;
-            cached = CreateReignTitle(key) ?? throw new ArgumentOutOfRangeException($"The reign title {key} of {typeof(T).Name} is not supported.");
-            reignTitles[key] = cached;
-            return cached;
-        }
-    }
+    public ReignTitleInfo<T> GetReignTitle(T key)
+        => Dynasties.GetReignTitle(reignTitles, locker, CreateReignTitle, key);
+
+    /// <summary>
+    /// Gets information for a reign title.
+    /// </summary>
+    /// <param name="title">The reign title to look up.</param>
+    /// <returns>The requested reign-title information.</returns>
+    /// <exception cref="ArgumentException">The reign title is empty or consists only of white-space characters.</exception>
+    /// <exception cref="ArgumentNullException">The reign title is null.</exception>
+    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
+    public virtual ReignTitleInfo<T> GetReignTitle(string title)
+        => Dynasties.GetReignTitle(reignTitles, locker, CreateReignTitle, GetReignTitles, title);
 
     /// <summary>
     /// Creates information for a supported reign title.
     /// </summary>
     /// <param name="key">The reign title to create.</param>
     /// <returns>The reign-title information, or <see langword="null"/> if the title is not supported.</returns>
-    protected abstract ReignTitleInfo? CreateReignTitle(T key);
+    protected abstract ReignTitleInfo<T>? CreateReignTitle(T key);
 }
 
 /// <summary>
@@ -313,7 +330,7 @@ public abstract class BaseChineseDynastyInfo<T> : SinosphereDynastyInfo, IReignT
     where T : struct, Enum
 {
     private readonly Lock locker = new();
-    private readonly Dictionary<T, ReignTitleInfo> reignTitles = [];
+    private readonly Dictionary<T, ReignTitleInfo<T>> reignTitles = [];
 
     /// <summary>
     /// Initializes a new instance of the <see cref="BaseChineseDynastyInfo{T}"/> class.
@@ -324,7 +341,7 @@ public abstract class BaseChineseDynastyInfo<T> : SinosphereDynastyInfo, IReignT
     /// <param name="officialName">The official state or dynasty name.</param>
     /// <param name="startYear">The starting year; negative values represent BCE.</param>
     /// <param name="periods">The historical periods associated with this dynasty or state.</param>
-    public BaseChineseDynastyInfo(string chineseName, string englishName, string officialName, int startYear, IReadOnlyList<ChineseCultureDynastiesPeriodInfo> periods)
+    public BaseChineseDynastyInfo(string chineseName, string englishName, string officialName, int startYear, IReadOnlyList<SinosphereDynastiesPeriodInfo> periods)
         : base(chineseName, englishName, officialName, startYear, periods)
     {
     }
@@ -338,7 +355,7 @@ public abstract class BaseChineseDynastyInfo<T> : SinosphereDynastyInfo, IReignT
     /// <param name="startYear">The starting year; negative values represent BCE.</param>
     /// <param name="endYear">The ending year; negative values represent BCE.</param>
     /// <param name="periods">The historical periods associated with this dynasty or state.</param>
-    public BaseChineseDynastyInfo(string chineseName, string englishName, string officialName, int startYear, int endYear, IReadOnlyList<ChineseCultureDynastiesPeriodInfo> periods)
+    public BaseChineseDynastyInfo(string chineseName, string englishName, string officialName, int startYear, int endYear, IReadOnlyList<SinosphereDynastiesPeriodInfo> periods)
         : base(chineseName, englishName, officialName, startYear, endYear, periods)
     {
     }
@@ -356,24 +373,26 @@ public abstract class BaseChineseDynastyInfo<T> : SinosphereDynastyInfo, IReignT
     /// <param name="key">The reign title to look up.</param>
     /// <returns>The requested reign-title information.</returns>
     /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public ReignTitleInfo GetReignTitle(T key)
-    {
-        if (reignTitles.TryGetValue(key, out var cached)) return cached;
-        lock (locker)
-        {
-            if (reignTitles.TryGetValue(key, out cached)) return cached;
-            cached = CreateReignTitle(key) ?? throw new ArgumentOutOfRangeException($"The reign title {key} of {typeof(T).Name} is not supported.");
-            reignTitles[key] = cached;
-            return cached;
-        }
-    }
+    public ReignTitleInfo<T> GetReignTitle(T key)
+        => Dynasties.GetReignTitle(reignTitles, locker, CreateReignTitle, key);
+
+    /// <summary>
+    /// Gets information for a reign title.
+    /// </summary>
+    /// <param name="title">The reign title to look up.</param>
+    /// <returns>The requested reign-title information.</returns>
+    /// <exception cref="ArgumentException">The reign title is empty or consists only of white-space characters.</exception>
+    /// <exception cref="ArgumentNullException">The reign title is null.</exception>
+    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
+    public virtual ReignTitleInfo<T> GetReignTitle(string title)
+        => Dynasties.GetReignTitle(reignTitles, locker, CreateReignTitle, GetReignTitles, title);
 
     /// <summary>
     /// Creates information for a supported reign title.
     /// </summary>
     /// <param name="key">The reign title to create.</param>
     /// <returns>The reign-title information, or <see langword="null"/> if the title is not supported.</returns>
-    protected abstract ReignTitleInfo? CreateReignTitle(T key);
+    protected abstract ReignTitleInfo<T>? CreateReignTitle(T key);
 }
 
 /// <summary>
@@ -392,7 +411,7 @@ public abstract class BaseManchuDynastyInfo<T> : BaseChineseDynastyInfo<T>
     /// <param name="manchuName">The Manchu official state or dynasty name.</param>
     /// <param name="startYear">The starting year; negative values represent BCE.</param>
     /// <param name="periods">The historical periods associated with this dynasty or state.</param>
-    public BaseManchuDynastyInfo(string chineseName, string englishName, string officialName, string manchuName, int startYear, IReadOnlyList<ChineseCultureDynastiesPeriodInfo> periods)
+    public BaseManchuDynastyInfo(string chineseName, string englishName, string officialName, string manchuName, int startYear, IReadOnlyList<SinosphereDynastiesPeriodInfo> periods)
         : base(chineseName, englishName, officialName, startYear, periods)
     {
         OfficialNameManchu = manchuName;
@@ -408,7 +427,7 @@ public abstract class BaseManchuDynastyInfo<T> : BaseChineseDynastyInfo<T>
     /// <param name="startYear">The starting year; negative values represent BCE.</param>
     /// <param name="endYear">The ending year; negative values represent BCE.</param>
     /// <param name="periods">The historical periods associated with this dynasty or state.</param>
-    public BaseManchuDynastyInfo(string chineseName, string englishName, string officialName, string manchuName, int startYear, int endYear, IReadOnlyList<ChineseCultureDynastiesPeriodInfo> periods)
+    public BaseManchuDynastyInfo(string chineseName, string englishName, string officialName, string manchuName, int startYear, int endYear, IReadOnlyList<SinosphereDynastiesPeriodInfo> periods)
         : base(chineseName, englishName, officialName, startYear, endYear, periods)
     {
         OfficialNameManchu = manchuName;
@@ -418,6 +437,109 @@ public abstract class BaseManchuDynastyInfo<T> : BaseChineseDynastyInfo<T>
     /// Gets the official state or dynasty name in Manchu.
     /// </summary>
     public string OfficialNameManchu { get; }
+}
+
+/// <summary>
+/// Represents a Mongol Ulus and its associated historical periods.
+/// </summary>
+/// <param name="chineseName">The Chinese historiographical designation.</param>
+/// <param name="englishName">The English historiographical designation.</param>
+/// <param name="mongolianCyrillicName">The Mongolian Cyrillic historiographical designation.</param>
+/// <param name="officialNameChinese">The official state or dynasty name in Chinese.</param>
+/// <param name="officialNameMongolianCyrillic">The official state or dynasty name in Mongolian Cyrillic.</param>
+/// <param name="startYear">The starting year; negative values represent BCE.</param>
+/// <param name="endYear">The ending year; negative values represent BCE.</param>
+/// <param name="periods">The historical periods associated with this dynasty or state.</param>
+public class MongolKhanateInfo(string chineseName, string englishName, string mongolianCyrillicName, string officialNameChinese, string officialNameMongolianCyrillic, int startYear, int endYear, IReadOnlyList<SinosphereDynastiesPeriodInfo> periods) : SinosphereDynastyInfo(chineseName, englishName, officialNameChinese, startYear, endYear, periods)
+{
+    /// <summary>
+    /// Gets the name in the current UI language.
+    /// </summary>
+    public override string Name
+    {
+        get
+        {
+            var lang = (CultureInfo.CurrentUICulture ?? CultureInfo.CurrentCulture).TwoLetterISOLanguageName;
+            return lang switch
+            {
+                "zh" or "ja" or "ko" or "vi" or "ii" or "bod" => HistoriographicalDesignationChinese,
+                "mn" or "ru" => HistoriographicalDesignationMongolianCyrillic,
+                _ => HistoriographicalDesignationEnglish,
+            };
+        }
+    }
+
+    /// <summary>
+    /// Gets the Mongolian Cyrillic historiographical designation.
+    /// </summary>
+    public string HistoriographicalDesignationMongolianCyrillic { get; } = mongolianCyrillicName;
+
+    /// <summary>
+    /// Gets the official state or dynasty name in Mongolian Cyrillic.
+    /// </summary>
+    public string OfficialNameMongolianCyrillic { get; } = officialNameMongolianCyrillic;
+}
+
+/// <summary>
+/// Represents a Mongol Ulus and its associated historical periods.
+/// </summary>
+/// <param name="chineseName">The Chinese historiographical designation.</param>
+/// <param name="chineseName2">The Chinese historiographical designation.</param>
+/// <param name="englishName">The English historiographical designation.</param>
+/// <param name="mongolianCyrillicName">The Mongolian Cyrillic historiographical designation.</param>
+/// <param name="persianName">The Persian historiographical designation.</param>
+/// <param name="officialNameChinese">The official state or dynasty name in Chinese.</param>
+/// <param name="officialNameEnglish">The official state or dynasty name in English.</param>
+/// <param name="officialNameMongolianCyrillic">The official state or dynasty name in Mongolian Cyrillic.</param>
+/// <param name="officialNamePersian">The official state or dynasty name in Persian.</param>
+/// <param name="officialNamePersianTransliteration">The official state or dynasty name in the Latin transliteration of the Persian form.</param>
+/// <param name="startYear">The starting year; negative values represent BCE.</param>
+/// <param name="endYear">The ending year; negative values represent BCE.</param>
+/// <param name="periods">The historical periods associated with this dynasty or state.</param>
+public class MongolUlusInfo(string chineseName, string? chineseName2, string englishName, string mongolianCyrillicName, string persianName, string officialNameChinese, string officialNameEnglish, string officialNameMongolianCyrillic, string officialNamePersian, string officialNamePersianTransliteration, int startYear, int endYear, IReadOnlyList<SinosphereDynastiesPeriodInfo> periods) : MongolKhanateInfo(chineseName, englishName, mongolianCyrillicName, officialNameChinese, officialNameMongolianCyrillic, startYear, endYear, periods)
+{
+    /// <summary>
+    /// Gets the name in the current UI language.
+    /// </summary>
+    public override string Name
+    {
+        get
+        {
+            var lang = (CultureInfo.CurrentUICulture ?? CultureInfo.CurrentCulture).TwoLetterISOLanguageName;
+            return lang switch
+            {
+                "zh" or "ja" or "ko" or "vi" or "ii" or "bod" => HistoriographicalDesignationChinese,
+                "mn" or "ru" => HistoriographicalDesignationMongolianCyrillic,
+                "fa" => HistoriographicalDesignationPersian,
+                _ => HistoriographicalDesignationEnglish,
+            };
+        }
+    }
+
+    /// <summary>
+    /// Gets the alternative Chinese historiographical designation.
+    /// </summary>
+    public string? AlternativeHistoriographicalDesignationChinese { get; } = chineseName2;
+
+    /// <summary>
+    /// Gets the official state or dynasty name in English.
+    /// </summary>
+    public string OfficialNameEnglish { get; } = officialNameEnglish;
+
+    /// <summary>
+    /// Gets the official state or dynasty name in Persian.
+    /// </summary>
+    public string OfficialNamePersian { get; } = officialNamePersian;
+
+    /// <summary>
+    /// Gets the official state or dynasty name in the Latin transliteration of the Persian form.
+    /// </summary>
+    public string OfficialNamePersianTransliteration { get; } = officialNamePersianTransliteration;
+
+    /// <summary>
+    /// Gets the Persian historiographical designation.
+    /// </summary>
+    public string HistoriographicalDesignationPersian { get; } = officialNamePersian;
 }
 
 /// <summary>
@@ -435,7 +557,7 @@ public class ZhouFeudalStateInfo : SinosphereDynastyInfo
     /// <param name="endYear">The ending year; negative values represent BCE.</param>
     /// <param name="period">The Zhou phases associated with the state.</param>
     public ZhouFeudalStateInfo(string chineseName, string englishName, string officialName, int startYear, int endYear, IReadOnlyList<ZhouPeriod> period)
-        : base(chineseName, englishName, officialName, startYear, endYear, [Dynasties.ChinesePeriods.Zhou])
+        : base(chineseName, englishName, officialName, startYear, endYear, [Dynasties.ImperialChinaPeriods.Zhou])
     {
         ZhouPeriods = period ?? [];
     }

@@ -11,7 +11,7 @@ public enum SinosphereDynastyNames
     /// <summary>
     /// Shun (舜虞; c. 2255–2205 BCE).
     /// </summary>
-    Shun = 0x1A00,
+    Shun = 0x1000,
 
     /// <summary>
     /// Xia (夏; c. 2070–1600 BCE).
@@ -476,7 +476,12 @@ public enum SinosphereDynastyNames
     /// <summary>
     /// Han Song (韩宋; 1355–1366 CE), a Red Turban state established during the late Yuan rebellion.
     /// </summary>
-    HanSong = 0xDF01,
+    HanSong = 0xDE01,
+
+    /// <summary>
+    /// Northern Yuan (北元; 1368–1635 CE), the Mongol regime that continued after the fall of the Yuan dynasty in China.
+    /// </summary>
+    NorthernYuan = 0xDF00,
 
     /// <summary>
     /// Ming (明; 1368–1644 CE).
@@ -489,54 +494,49 @@ public enum SinosphereDynastyNames
     Joseon = 0xE100,
 
     /// <summary>
-    /// Northern Yuan (北元; 1368–1635 CE), the Mongol regime that continued after the fall of the Yuan dynasty in China.
-    /// </summary>
-    NorthernYuan = 0xE200,
-
-    /// <summary>
     /// Ho (胡 / Nhà Hồ; 1400-1407 CE).
     /// </summary>
-    Ho = 0xE300,
+    Ho = 0xE200,
 
     /// <summary>
     /// Later Tran (后陈 / Nhà Hậu Trần; 1407-1413 CE).
     /// </summary>
-    LaterTran = 0xE310,
+    LaterTran = 0xE210,
 
     /// <summary>
     /// Primitive Le (后黎前期 / 初黎 / Nhà Lê sơ; 1428-1527 CE).
     /// </summary>
-    PrimitiveLe = 0xE400,
+    PrimitiveLe = 0xE300,
 
     /// <summary>
     /// Mac (莫 / Nhà Mạc; 1527-1592 CE).
     /// </summary>
-    Mac = 0xE410,
+    Mac = 0xE310,
 
     /// <summary>
     /// Restored Le (后黎后期 / 黎中兴 / Nhà Lê trung hưng; 1533-1789 CE).
     /// </summary>
-    RestoredLe = 0xE420,
+    RestoredLe = 0xE320,
 
     /// <summary>
     /// Great Shun (大顺; 1644–1645 CE), established by Li Zicheng, whose forces captured the Ming capital.
     /// </summary>
-    GreatShun = 0xEF01,
+    GreatShun = 0xEE01,
 
     /// <summary>
     /// Great Xi (大西; 1644–1647 CE), established by Zhang Xianzhong during the late Ming uprisings.
     /// </summary>
-    GreatXi = 0xEF02,
+    GreatXi = 0xEE02,
 
     /// <summary>
     /// Southern Ming (南明; 1644–1662 CE), the Ming loyalist regimes established after the fall of Beijing.
     /// </summary>
-    SouthernMing = 0xEF03,
+    SouthernMing = 0xEF00,
 
     /// <summary>
     /// Zheng Ming (郑明 / 明郑; 1661–1683 CE), the Zheng family regime in Taiwan.
     /// </summary>
-    ZhengMing = 0xEF04,
+    ZhengMing = 0xEF10,
 
     /// <summary>
     /// Later Jin (后金; 1616–1636 CE), the Jurchen state that preceded the Qing dynasty; distinct from the Later Jin (后晋) of 936–947 CE.
@@ -547,6 +547,11 @@ public enum SinosphereDynastyNames
     /// Qing (清; 1636–1912 CE).
     /// </summary>
     Qing = 0xF000,
+
+    /// <summary>
+    /// Taiping Heavenly Kingdom (太平天国; 1851–1864 CE), an anti-Qing rebel state.
+    /// </summary>
+    TaipingHeavenlyKingdom = 0xF010,
 
     /// <summary>
     /// Dzungar Khanate (准噶尔汗国; 1634–1758 CE).
@@ -564,11 +569,19 @@ public enum SinosphereDynastyNames
     Nguyen = 0xF300,
 
     /// <summary>
-    /// Taiping Heavenly Kingdom (太平天国; 1851–1864 CE), an anti-Qing rebel state.
+    /// Yuan Shikai’s monarchy (洪宪帝制复辟; 1915–1916 CE), a brief attempt to restore monarchy in the Republic of China.
     /// </summary>
-    TaipingHeavenlyKingdom = 0xF011,
+    Hongxian = 0xFA00,
+
+    /// <summary>
+    /// Manchukuo (满洲国 / Manchurian State; 1932–1945 CE), a puppet state established by Japan in Northeast China.
+    /// </summary>
+    Manchukuo = 0xFB10,
 }
 
+/// <summary>
+/// The polity relationship type to Chinese empire.
+/// </summary>
 public enum ChineseHistoricalPolityType : byte
 {
     /// <summary>

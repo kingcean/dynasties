@@ -306,14 +306,9 @@ public static partial class Dynasties
     public static NorthernHanInfo NorthernHan => (NorthernHanInfo)GetDynasty(SinosphereDynastyNames.NorthernHan);
 
     /// <summary>
-    /// Gets the <see cref="SongInfo"/> instance.
+    /// Gets the <see cref="NorthernSongInfo"/> instance.
     /// </summary>
-    public static SongInfo NorthernSong => (SongInfo)GetDynasty(SinosphereDynastyNames.NorthernSong);
-
-    /// <summary>
-    /// Gets the <see cref="SongInfo"/> instance.
-    /// </summary>
-    public static SongInfo Song => NorthernSong;
+    public static NorthernSongInfo NorthernSong => (NorthernSongInfo)GetDynasty(SinosphereDynastyNames.NorthernSong);
 
     /// <summary>
     /// Gets the <see cref="SouthernSongInfo"/> instance.
@@ -366,14 +361,14 @@ public static partial class Dynasties
     public static YuanInfo Yuan => (YuanInfo)GetDynasty(SinosphereDynastyNames.Yuan);
 
     /// <summary>
-    /// Gets the <see cref="MingInfo"/> instance.
-    /// </summary>
-    public static MingInfo Ming => (MingInfo)GetDynasty(SinosphereDynastyNames.Ming);
-
-    /// <summary>
     /// Gets the <see cref="NorthernYuanInfo"/> instance.
     /// </summary>
     public static NorthernYuanInfo NorthernYuan => (NorthernYuanInfo)GetDynasty(SinosphereDynastyNames.NorthernYuan);
+
+    /// <summary>
+    /// Gets the <see cref="MingInfo"/> instance.
+    /// </summary>
+    public static MingInfo Ming => (MingInfo)GetDynasty(SinosphereDynastyNames.Ming);
 
     /// <summary>
     /// Gets the Hồ dynasty information.
@@ -436,14 +431,14 @@ public static partial class Dynasties
             cached = name switch
             {
                 SinosphereDynastyNames.Shun => new SinosphereDynastyInfo("舜", "Shun", "虞", -2255, -2205, []),
-                SinosphereDynastyNames.Xia => new SinosphereDynastyInfo("夏", "Xia", "夏", -2070, -1600, [ChinesePeriods.Xia]),
-                SinosphereDynastyNames.Shang => new SinosphereDynastyInfo("商", "Shang", "商", -1600, -1046, [ChinesePeriods.Shang]),
+                SinosphereDynastyNames.Xia => new SinosphereDynastyInfo("夏", "Xia", "夏", -2070, -1600, [ImperialChinaPeriods.Xia]),
+                SinosphereDynastyNames.Shang => new SinosphereDynastyInfo("商", "Shang", "商", -1600, -1046, [ImperialChinaPeriods.Shang]),
                 SinosphereDynastyNames.GijaJoseon => new KoreanDynastyInfo("기자조선", "箕子朝鲜", "Gija Joseon", "朝鲜", -1122, -194, [KoreanPeriods.EarlyStates]),
-                SinosphereDynastyNames.WesternZhou => new SinosphereDynastyInfo("西周", "Western Zhou", "周", -1046, -771, [ChinesePeriods.Zhou]),
-                SinosphereDynastyNames.EasternZhou => new SinosphereDynastyInfo("东周", "Eastern Zhou", "周", -770, -256, [ChinesePeriods.Zhou]),
-                SinosphereDynastyNames.Qin => new SinosphereDynastyInfo("秦", "Qin", "秦", -221, -206, [ChinesePeriods.Qin]),
-                SinosphereDynastyNames.ZhangChu => new SinosphereDynastyInfo("张楚", "Zhang Chu", "楚", -209, -208, [ChinesePeriods.Qin]),
-                SinosphereDynastyNames.WesternChu => new SinosphereDynastyInfo("西楚", "Western Chu", "楚", -206, -202, [ChinesePeriods.Qin, ChinesePeriods.Han]),
+                SinosphereDynastyNames.WesternZhou => new SinosphereDynastyInfo("西周", "Western Zhou", "周", -1046, -771, [ImperialChinaPeriods.Zhou]),
+                SinosphereDynastyNames.EasternZhou => new SinosphereDynastyInfo("东周", "Eastern Zhou", "周", -770, -256, [ImperialChinaPeriods.Zhou]),
+                SinosphereDynastyNames.Qin => new SinosphereDynastyInfo("秦", "Qin", "秦", -221, -206, [ImperialChinaPeriods.Qin]),
+                SinosphereDynastyNames.ZhangChu => new SinosphereDynastyInfo("张楚", "Zhang Chu", "楚", -209, -208, [ImperialChinaPeriods.Qin]),
+                SinosphereDynastyNames.WesternChu => new SinosphereDynastyInfo("西楚", "Western Chu", "楚", -206, -202, [ImperialChinaPeriods.Qin, ImperialChinaPeriods.Han]),
                 SinosphereDynastyNames.WesternHan => new WesternHanInfo(),
                 SinosphereDynastyNames.Xin => new XinInfo(),
                 SinosphereDynastyNames.GengshiHan => new XuanhanInfo(),
@@ -453,7 +448,7 @@ public static partial class Dynasties
                 SinosphereDynastyNames.Baekje => new KoreanDynastyInfo("백제", "百济", "Baekje", "百济", -18, 660, [KoreanPeriods.ThreeKingdoms]),
                 SinosphereDynastyNames.Silla => new KoreanDynastyInfo("신라", "新罗", "Silla", "新罗", -57, 935, [KoreanPeriods.ThreeKingdoms, KoreanPeriods.NorthernAndSouthernStates]),
                 SinosphereDynastyNames.Gaya => new KoreanDynastyInfo("가야", "伽倻", "Gaya Confederacy", "伽倻", 42, 562, [KoreanPeriods.ThreeKingdoms]),
-                SinosphereDynastyNames.TrungSisters => new VietnameseDynastyInfo("Hai Bà Trưng", "征氏政权", "Trung sisters", "征", 40, 43, [ChinesePeriods.Han]),
+                SinosphereDynastyNames.TrungSisters => new VietnameseDynastyInfo("Hai Bà Trưng", "征氏政权", "Trung sisters", "征", 40, 43, [ImperialChinaPeriods.Han]),
                 SinosphereDynastyNames.CaoWei => new CaoWeiInfo(),
                 SinosphereDynastyNames.ShuHan => new ShuHanInfo(),
                 SinosphereDynastyNames.EasternWu => new EasternWuInfo(),
@@ -466,7 +461,7 @@ public static partial class Dynasties
                 SinosphereDynastyNames.NorthernLiang => new NorthernLiangInfo(),
                 SinosphereDynastyNames.FormerYan => new FormerYanInfo(),
                 SinosphereDynastyNames.LaterYan => new LaterYanInfo(),
-                SinosphereDynastyNames.WesternYan => new SinosphereDynastyInfo("西燕", "Western Yan", "燕", 384, 394, [ChinesePeriods.Jin]),
+                SinosphereDynastyNames.WesternYan => new SinosphereDynastyInfo("西燕", "Western Yan", "燕", 384, 394, [ImperialChinaPeriods.Jin]),
                 SinosphereDynastyNames.SouthernYan => new SouthernYanInfo(),
                 SinosphereDynastyNames.NorthernYan => new NorthernYanInfo(),
                 SinosphereDynastyNames.FormerQin => new FormerQinInfo(),
@@ -476,8 +471,8 @@ public static partial class Dynasties
                 SinosphereDynastyNames.LaterZhao => new LaterZhaoInfo(),
                 SinosphereDynastyNames.ChengHan => new ChengHanInfo(),
                 SinosphereDynastyNames.HelianXia => new XiaOfSixteenKingdomsInfo(),
-                SinosphereDynastyNames.RanWei => new SinosphereDynastyInfo("冉魏", "Ran Wei", "魏", 350, 352, [ChinesePeriods.Jin]),
-                SinosphereDynastyNames.Dai => new SinosphereDynastyInfo("代", "Dai", "代", 310, 376, [ChinesePeriods.Jin]),
+                SinosphereDynastyNames.RanWei => new SinosphereDynastyInfo("冉魏", "Ran Wei", "魏", 350, 352, [ImperialChinaPeriods.Jin]),
+                SinosphereDynastyNames.Dai => new SinosphereDynastyInfo("代", "Dai", "代", 310, 376, [ImperialChinaPeriods.Jin]),
                 SinosphereDynastyNames.LiuSong => new LiuSongInfo(),
                 SinosphereDynastyNames.SouthernQi => new SouthernQiInfo(),
                 SinosphereDynastyNames.Liang => new LiangInfo(),
@@ -491,9 +486,9 @@ public static partial class Dynasties
                 SinosphereDynastyNames.Sui => new SuiInfo(),
                 SinosphereDynastyNames.Tang => new TangInfo(),
                 SinosphereDynastyNames.WuZhou => new WuZhouInfo(),
-                SinosphereDynastyNames.Tibetan => new SinosphereDynastyInfo("吐蕃", "Tibetan", "吐蕃", 618, 842, [ChinesePeriods.Tang]),
+                SinosphereDynastyNames.Tibetan => new SinosphereDynastyInfo("吐蕃", "Tibetan", "吐蕃", 618, 842, [ImperialChinaPeriods.Tang]),
                 SinosphereDynastyNames.Balhae => new KoreanDynastyInfo("발해", "渤海", "Balhae", "渤海", 698, 926, [KoreanPeriods.NorthernAndSouthernStates]),
-                SinosphereDynastyNames.Nanzhao => new SinosphereDynastyInfo("南诏", "Nanzhao", "南诏", 738, 902, [ChinesePeriods.Tang]),
+                SinosphereDynastyNames.Nanzhao => new SinosphereDynastyInfo("南诏", "Nanzhao", "南诏", 738, 902, [ImperialChinaPeriods.Tang]),
                 SinosphereDynastyNames.LaterBaekje => new KoreanDynastyInfo("후백제", "后百济", "Later Baekje", "백제", 900, 936, [KoreanPeriods.LaterThreeKingdoms]),
                 SinosphereDynastyNames.LaterGoguryeo => new KoreanDynastyInfo("후고구려", "后高句丽", "Later Goguryeo", "태봉", 901, 918, [KoreanPeriods.LaterThreeKingdoms]),
                 SinosphereDynastyNames.LaterLiang => new LaterLiangOfFiveDynastiesInfo(),
@@ -511,13 +506,13 @@ public static partial class Dynasties
                 SinosphereDynastyNames.SouthernHan => new SouthernHanInfo(),
                 SinosphereDynastyNames.Jingnan => new JingnanInfo(),
                 SinosphereDynastyNames.NorthernHan => new NorthernHanInfo(),
-                SinosphereDynastyNames.NorthernSong => new SongInfo(),
+                SinosphereDynastyNames.NorthernSong => new NorthernSongInfo(),
                 SinosphereDynastyNames.SouthernSong => new SouthernSongInfo(),
                 SinosphereDynastyNames.Liao => new LiaoInfo(),
                 SinosphereDynastyNames.WesternLiao => new WesternLiaoInfo(),
                 SinosphereDynastyNames.Goryeo => new KoreanDynastyInfo("고려", "高丽", "Goryeo", "高丽", 918, 1392, [KoreanPeriods.Goryeo]),
-                SinosphereDynastyNames.Dali => new SinosphereDynastyInfo("大理", "Dali", "大理", 937, 1253, [ChinesePeriods.FiveDynastiesAndTenKingdoms, ChinesePeriods.SongAndContemporaries]),
-                SinosphereDynastyNames.Ngo => new VietnameseDynastyInfo("Nhà Ngô", "吴朝", "Ngo", "静海军", 939, 965, [ChinesePeriods.FiveDynastiesAndTenKingdoms, ChinesePeriods.SongAndContemporaries]),
+                SinosphereDynastyNames.Dali => new SinosphereDynastyInfo("大理", "Dali", "大理", 937, 1253, [ImperialChinaPeriods.FiveDynastiesAndTenKingdoms, ImperialChinaPeriods.SongAndContemporaries]),
+                SinosphereDynastyNames.Ngo => new VietnameseDynastyInfo("Nhà Ngô", "吴朝", "Ngo", "静海军", 939, 965, [ImperialChinaPeriods.FiveDynastiesAndTenKingdoms, ImperialChinaPeriods.SongAndContemporaries]),
                 SinosphereDynastyNames.Dinh => new DinhInfo(),
                 SinosphereDynastyNames.EarlyLe => new EarlyLeInfo(),
                 SinosphereDynastyNames.Ly => new LyInfo(),
@@ -525,28 +520,30 @@ public static partial class Dynasties
                 SinosphereDynastyNames.Jin => new JinInfo(),
                 SinosphereDynastyNames.Tran => new TranInfo(),
                 SinosphereDynastyNames.Yuan => new YuanInfo(),
-                SinosphereDynastyNames.GoldenHorde => new SinosphereDynastyInfo("钦察汗国", "Golden Horde", "钦察汗国", 1242, 1502, [ChinesePeriods.Yuan, ChinesePeriods.Ming]),
-                SinosphereDynastyNames.ChagataiKhanate => new SinosphereDynastyInfo("察合台汗国", "Chagatai Khanate", "察合台汗国", 1225, 1347, [ChinesePeriods.Yuan, ChinesePeriods.Ming]),
-                SinosphereDynastyNames.Ilkhanate => new SinosphereDynastyInfo("伊儿汗国", "Ilkhanate", "伊儿汗国", 1256, 1335, [ChinesePeriods.Yuan]),
-                SinosphereDynastyNames.HanSong => new SinosphereDynastyInfo("韩宋", "Han Song", "宋", 1355, 1366, [ChinesePeriods.Yuan]),
-                SinosphereDynastyNames.Ming => new MingInfo(),
-                SinosphereDynastyNames.Joseon => new KoreanDynastyInfo("조선", "朝鲜", "Joseon", "朝鲜", 1392, 1910, [KoreanPeriods.Joseon, KoreanPeriods.KoreanEmpire, ChinesePeriods.Ming, ChinesePeriods.Qing]),
+                SinosphereDynastyNames.GoldenHorde => new MongolUlusInfo("金帐汗国", "钦察汗国", "Golden Horde", "Алтан Орд", "اردوی زرین", "术赤兀鲁思", "Jochi Ulus", "Зүчийн улс", "اُلوسِ جوجی", "Ulūs-i Jūchī", 1242, 1502, [ImperialChinaPeriods.Yuan, ImperialChinaPeriods.Ming]),
+                SinosphereDynastyNames.ChagataiKhanate => new MongolUlusInfo("察合台汗国", null, "Chagatai Khanate", "Цагаадайн ханлиг", "خانات جغتای", "察合台兀鲁思", "Chagatai Ulus", "Цагадайн улс", "اُلوسِ جغتای", "Ulūs-i Chaghatāy", 1225, 1347, [ImperialChinaPeriods.Yuan, ImperialChinaPeriods.Ming]),
+                SinosphereDynastyNames.Ilkhanate => new MongolUlusInfo("伊利汗国", "旭烈兀汗国", "Ilkhanate", "Ил хаант улс", "ایلخانان", "旭烈兀兀鲁思", "Hülegü Ulus", "Хүлэгүгийн улс", "اُلوسِ هولاکو", "Ulūs-i Hūlākū", 1256, 1335, [ImperialChinaPeriods.Yuan]),
                 SinosphereDynastyNames.NorthernYuan => new NorthernYuanInfo(),
+                SinosphereDynastyNames.HanSong => new SinosphereDynastyInfo("韩宋", "Han Song", "宋", 1355, 1366, [ImperialChinaPeriods.Yuan]),
+                SinosphereDynastyNames.Ming => new MingInfo(),
+                SinosphereDynastyNames.Joseon => new KoreanDynastyInfo("조선", "朝鲜", "Joseon", "朝鲜", 1392, 1910, [KoreanPeriods.Joseon, KoreanPeriods.KoreanEmpire, ImperialChinaPeriods.Ming, ImperialChinaPeriods.Qing]),
                 SinosphereDynastyNames.Ho => new HoInfo(),
                 SinosphereDynastyNames.LaterTran => new LaterTranInfo(),
                 SinosphereDynastyNames.PrimitiveLe => new PrimitiveLeInfo(),
                 SinosphereDynastyNames.Mac => new MacInfo(),
                 SinosphereDynastyNames.RestoredLe => new RestoredLeInfo(),
-                SinosphereDynastyNames.GreatShun => new SinosphereDynastyInfo("大顺", "Great Shun", "大顺", 1644, 1645, [ChinesePeriods.Ming, ChinesePeriods.Qing]),
-                SinosphereDynastyNames.GreatXi => new SinosphereDynastyInfo("大西", "Great Xi", "大西", 1644, 1647, [ChinesePeriods.Ming, ChinesePeriods.Qing]),
-                SinosphereDynastyNames.SouthernMing => new SinosphereDynastyInfo("南明", "Southern Ming", "明", 1644, 1662, [ChinesePeriods.Ming, ChinesePeriods.Qing]),
-                SinosphereDynastyNames.ZhengMing => new SinosphereDynastyInfo("郑明", "Zheng Ming (Ming-Zheng regime)", "郑氏", 1661, 1683, [ChinesePeriods.Ming, ChinesePeriods.Qing]),
+                SinosphereDynastyNames.GreatShun => new SinosphereDynastyInfo("大顺", "Great Shun", "大顺", 1644, 1645, [ImperialChinaPeriods.Ming, ImperialChinaPeriods.Qing]),
+                SinosphereDynastyNames.GreatXi => new SinosphereDynastyInfo("大西", "Great Xi", "大西", 1644, 1647, [ImperialChinaPeriods.Ming, ImperialChinaPeriods.Qing]),
+                SinosphereDynastyNames.SouthernMing => new SinosphereDynastyInfo("南明", "Southern Ming", "明", 1644, 1662, [ImperialChinaPeriods.Ming, ImperialChinaPeriods.Qing]),
+                SinosphereDynastyNames.ZhengMing => new SinosphereDynastyInfo("郑明", "Zheng Ming (Ming-Zheng regime)", "郑氏", 1661, 1683, [ImperialChinaPeriods.Ming, ImperialChinaPeriods.Qing]),
                 SinosphereDynastyNames.LaterJin => new LaterJinInfo(),
                 SinosphereDynastyNames.Qing => new QingInfo(),
-                SinosphereDynastyNames.DzungarKhanate => new SinosphereDynastyInfo("准噶尔汗国", "Dzungar Khanate", "准噶尔汗国", 1634, 1758, [ChinesePeriods.Ming, ChinesePeriods.Qing]),
+                SinosphereDynastyNames.TaipingHeavenlyKingdom => new SinosphereDynastyInfo("太平天国", "Taiping Heavenly Kingdom", "太平天国", 1851, 1864, [ImperialChinaPeriods.Qing]),
+                SinosphereDynastyNames.DzungarKhanate => new MongolKhanateInfo("准噶尔汗国", "Dzungar Khanate", "Зүүнгарын хаант улс", "准噶尔汗国", "Зүүнгарын хаант улс", 1634, 1758, [ImperialChinaPeriods.Ming, ImperialChinaPeriods.Qing]),
                 SinosphereDynastyNames.TaySon => new TaySonInfo(),
                 SinosphereDynastyNames.Nguyen => new NguyenInfo(),
-                SinosphereDynastyNames.TaipingHeavenlyKingdom => new SinosphereDynastyInfo("太平天国", "Taiping Heavenly Kingdom", "太平天国", 1851, 1864, [ChinesePeriods.Qing]),
+                SinosphereDynastyNames.Hongxian => new HongxianInfo(),
+                SinosphereDynastyNames.Manchukuo => new ManchukuoInfo(),
                 _ => throw new NotSupportedException($"The dynasty {name} is not supported."),
             };
 
@@ -972,12 +969,20 @@ public static partial class Dynasties
     public static ReignTitleInfo GetReignTitle(NorthernHanReignTitles key) => NorthernHan.GetReignTitle(key);
 
     /// <summary>
-    /// Gets the reign-title information for the specified <see cref="SongReignTitles"/> value.
+    /// Gets the reign-title information for the specified <see cref="NorthernSongReignTitles"/> value.
     /// </summary>
     /// <param name="key">The reign title to look up.</param>
     /// <returns>The requested reign-title information.</returns>
     /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(SongReignTitles key) => Song.GetReignTitle(key);
+    public static ReignTitleInfo GetReignTitle(NorthernSongReignTitles key) => NorthernSong.GetReignTitle(key);
+
+    /// <summary>
+    /// Gets the reign-title information for the specified <see cref="SouthernSongReignTitles"/> value.
+    /// </summary>
+    /// <param name="key">The reign title to look up.</param>
+    /// <returns>The requested reign-title information.</returns>
+    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
+    public static ReignTitleInfo GetReignTitle(SouthernSongReignTitles key) => SouthernSong.GetReignTitle(key);
 
     /// <summary>
     /// Gets the reign-title information for the specified <see cref="LiaoReignTitles"/> value.

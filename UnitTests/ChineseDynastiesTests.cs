@@ -8,7 +8,8 @@ public sealed class DynastyTests
     {
         AssertEraSequence<MingReignTitles>(17);
         AssertEraSequence<TangReignTitles>(74);
-        AssertEraSequence<SongReignTitles>(57);
+        AssertEraSequence<NorthernSongReignTitles>(35);
+        AssertEraSequence<SouthernSongReignTitles>(22);
         AssertEraSequence<LiaoReignTitles>(22);
         AssertEraSequence<WesternLiaoReignTitles>(6);
         AssertEraSequence<WesternXiaReignTitles>(31);
@@ -72,8 +73,10 @@ public sealed class DynastyTests
         Assert.AreEqual(17, (int)MingReignTitles.Chongzhen);
         Assert.AreEqual(1, (int)TangReignTitles.Wude);
         Assert.AreEqual(74, (int)TangReignTitles.Tianyou);
-        Assert.AreEqual(1, (int)SongReignTitles.Jianlong);
-        Assert.AreEqual(57, (int)SongReignTitles.Xiangxing);
+        Assert.AreEqual(1, (int)NorthernSongReignTitles.Jianlong);
+        Assert.AreEqual(35, (int)NorthernSongReignTitles.Jingkang);
+        Assert.AreEqual(1, (int)SouthernSongReignTitles.Jianyan);
+        Assert.AreEqual(22, (int)SouthernSongReignTitles.Xiangxing);
         Assert.AreEqual(1, (int)LiaoReignTitles.Shence);
         Assert.AreEqual(22, (int)LiaoReignTitles.Baoda);
         Assert.AreEqual(1, (int)WesternLiaoReignTitles.Yanching);
@@ -95,6 +98,7 @@ public sealed class DynastyTests
         var date = calendar.ToDateTime(1, 1, 1, 0, 0, 0, 0, (int)MingReignTitles.Hongwu);
         Assert.AreEqual(new DateTime(1368, 1, 1), date);
         Assert.AreEqual((int)MingReignTitles.Hongwu, calendar.GetEra(date));
+        Assert.AreSame(Dynasties.Ming.GetReignTitle(MingReignTitles.Hongwu), calendar.GetReignTitle(date));
         Assert.AreEqual(1, calendar.GetYear(date));
         Assert.AreEqual(29, calendar.GetDaysInMonth(1, 2, (int)MingReignTitles.Hongwu));
         Assert.AreEqual(17, calendar.Eras.Length);
@@ -103,6 +107,8 @@ public sealed class DynastyTests
         Assert.AreEqual(new DateTime(1644, 12, 31, 23, 59, 59, 999), calendar.MaxSupportedDateTime);
         Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => calendar.ToDateTime(32, 1, 1, 0, 0, 0, 0, (int)MingReignTitles.Hongwu));
         Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => calendar.GetEra(new DateTime(1367, 12, 31)));
+        Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => calendar.GetReignTitle(new DateTime(1367, 12, 31)));
+        Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => calendar.GetReignTitle(new DateTime(1645, 1, 1)));
         Assert.AreEqual((int)MingReignTitles.Hongwu, calendar.GetEra(new DateTime(1369, 1, 1)));
         Assert.AreEqual(2, calendar.GetYear(new DateTime(1369, 1, 1)));
     }
@@ -128,10 +134,14 @@ public sealed class DynastyTests
     {
         var calendar = new ReignTitlesCalendar<OverlappingEra>(new OverlappingEraFactory());
         Assert.AreEqual((int)OverlappingEra.Older, calendar.GetEra(new DateTime(1904, 1, 1)));
+        Assert.AreEqual(OverlappingEra.Older, calendar.GetReignTitle(new DateTime(1904, 1, 1)).Key);
         Assert.AreEqual((int)OverlappingEra.SameStart, calendar.GetEra(new DateTime(1906, 1, 1)));
+        Assert.AreEqual(OverlappingEra.SameStart, calendar.GetReignTitle(new DateTime(1906, 1, 1)).Key);
         Assert.AreEqual(2, calendar.GetYear(new DateTime(1906, 1, 1)));
         Assert.AreEqual((int)OverlappingEra.Older, calendar.GetEra(new DateTime(1909, 1, 1)));
+        Assert.AreEqual(OverlappingEra.Older, calendar.GetReignTitle(new DateTime(1909, 1, 1)).Key);
         Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => calendar.GetEra(new DateTime(1915, 1, 1)));
+        Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => calendar.GetReignTitle(new DateTime(1915, 1, 1)));
     }
 
     [TestMethod]
@@ -279,6 +289,51 @@ public sealed class DynastyTests
     }
 
     [TestMethod]
+    public void ReignTitleNamesResolveToCachedTypedInformation()
+    {
+        Assert.AreSame(Dynasties.EasternHan.GetReignTitle(EasternHanReignTitles.Jianwu), Dynasties.EasternHan.GetReignTitle(" 建武 "));
+        Assert.AreSame(Dynasties.EasternHan.GetReignTitle(EasternHanReignTitles.Jianwu), Dynasties.EasternHan.GetReignTitle("JIANWU"));
+        Assert.AreEqual(TangReignTitles.ShangyuanSuzong, Dynasties.Tang.GetReignTitle("上元").Key);
+        Assert.AreEqual(TaySonReignTitles.CanhThinh, Dynasties.TaySon.GetReignTitle(" Cảnh Thịnh ").Key);
+        Assert.AreEqual(TaySonReignTitles.CanhThinh, Dynasties.TaySon.GetReignTitle("jing sheng").Key);
+        Assert.AreEqual(NguyenReignTitles.BaoDai, Dynasties.Nguyen.GetReignTitle("BẢO ĐẠI").Key);
+        Assert.ThrowsExactly<ArgumentNullException>(() => Dynasties.EasternHan.GetReignTitle((string)null!));
+        Assert.ThrowsExactly<ArgumentException>(() => Dynasties.TaySon.GetReignTitle("  "));
+        Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => Dynasties.EasternHan.GetReignTitle("不存在"));
+    }
+
+    [TestMethod]
+    public void EveryDynastyResolvesChineseReignTitleNames()
+    {
+        var factories = typeof(Dynasties).GetNestedTypes()
+            .Select(type => (Type: type, Factory: type.GetInterfaces().FirstOrDefault(candidate =>
+                candidate.IsGenericType && candidate.GetGenericTypeDefinition() == typeof(IReignTitleFactory<>))))
+            .Where(item => !item.Type.IsAbstract && item.Factory is not null)
+            .ToArray();
+        Assert.IsTrue(factories.Length > 0);
+        foreach (var (type, factory) in factories)
+        {
+            var dynasty = Activator.CreateInstance(type, nonPublic: true);
+            Assert.IsNotNull(dynasty);
+            var enumType = factory!.GetGenericArguments()[0];
+            var getByKey = type.GetMethod(nameof(Dynasties.Qing.GetReignTitle), [enumType]);
+            var getByName = type.GetMethod(nameof(Dynasties.Qing.GetReignTitle), [typeof(string)]);
+            Assert.IsNotNull(getByKey);
+            Assert.IsNotNull(getByName);
+            Assert.AreEqual(type, getByName.DeclaringType, $"{type.Name} must override string lookup.");
+            var titles = Enum.GetValues(enumType).Cast<object>()
+                .Select(key => (Key: key, Info: (ReignTitleInfo)getByKey.Invoke(dynasty, [key])!))
+                .ToArray();
+            foreach (var (key, info) in titles)
+            {
+                Assert.AreEqual(key, info.GetType().GetProperty("Key")!.GetValue(info), $"Incorrect key for {type.Name}.{key}.");
+                var expected = titles.Last(item => item.Info.Name == info.Name).Info;
+                Assert.AreSame(expected, getByName.Invoke(dynasty, [info.Name]), $"Incorrect lookup for {type.Name}.{info.Name}.");
+            }
+        }
+    }
+
+    [TestMethod]
     public void ReignTitleListCanBeOverriddenForASubset()
     {
         BaseChineseDynastyInfo<QingReignTitles> dynasty = new SubsetDynastyInfo();
@@ -299,9 +354,9 @@ public sealed class DynastyTests
 
         public override IReadOnlyList<QingReignTitles> GetReignTitles() => [QingReignTitles.Kangxi];
 
-        protected override ReignTitleInfo? CreateReignTitle(QingReignTitles key) => key switch
+        protected override ReignTitleInfo<QingReignTitles>? CreateReignTitle(QingReignTitles key) => key switch
         {
-            QingReignTitles.Kangxi => new ReignTitleInfo("康熙", 1662, 1722),
+            QingReignTitles.Kangxi => new ReignTitleInfo<QingReignTitles>(key, "康熙", 1662, 1722),
             _ => null,
         };
     }
@@ -364,12 +419,80 @@ public sealed class DynastyTests
         Assert.AreEqual("天祐", tang.Name);
         Assert.AreEqual(904, tang.StartYear);
         Assert.AreEqual(907, tang.EndYear);
-        var southernSong = Dynasties.SouthernSong.GetReignTitle(SongReignTitles.Xiangxing);
+        var southernSong = Dynasties.SouthernSong.GetReignTitle(SouthernSongReignTitles.Xiangxing);
         Assert.AreEqual("祥兴", southernSong.Name);
         Assert.AreEqual(1278, southernSong.StartYear);
         Assert.AreEqual(1279, southernSong.EndYear);
         Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => Dynasties.WesternHan.GetReignTitle((WesternHanReignTitles)0));
         Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => Dynasties.WesternHan.GetReignTitle((WesternHanReignTitles)byte.MaxValue));
+    }
+
+    [TestMethod]
+    public void NorthernAndSouthernSongUseDistinctReignTitleCatalogs()
+    {
+        Assert.AreSame(Dynasties.NorthernSong, Dynasties.GetDynasty(SinosphereDynastyNames.NorthernSong));
+        Assert.AreSame(Dynasties.SouthernSong, Dynasties.GetDynasty(SinosphereDynastyNames.SouthernSong));
+        Assert.AreEqual(35, Dynasties.NorthernSong.GetReignTitles().Count);
+        Assert.AreEqual(22, Dynasties.SouthernSong.GetReignTitles().Count);
+        Assert.AreSame(Dynasties.NorthernSong.GetReignTitle(NorthernSongReignTitles.Jingkang), Dynasties.GetReignTitle(NorthernSongReignTitles.Jingkang));
+        Assert.AreSame(Dynasties.SouthernSong.GetReignTitle(SouthernSongReignTitles.Jianyan), Dynasties.GetReignTitle(SouthernSongReignTitles.Jianyan));
+        Assert.AreEqual(1127, Dynasties.NorthernSong.GetReignTitle("靖康").EndYear);
+        Assert.AreEqual(1127, Dynasties.SouthernSong.GetReignTitle("jianyan").StartYear);
+        Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => Dynasties.NorthernSong.GetReignTitle("建炎"));
+        Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => Dynasties.SouthernSong.GetReignTitle("靖康"));
+        Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => Dynasties.NorthernSong.GetReignTitle((NorthernSongReignTitles)36));
+        Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => Dynasties.SouthernSong.GetReignTitle((SouthernSongReignTitles)23));
+
+        var north = new ReignTitlesCalendar<NorthernSongReignTitles>(Dynasties.NorthernSong);
+        var south = new ReignTitlesCalendar<SouthernSongReignTitles>(Dynasties.SouthernSong);
+        Assert.AreEqual(new DateTime(960, 1, 1), north.MinSupportedDateTime);
+        Assert.AreEqual(new DateTime(1127, 1, 1), south.MinSupportedDateTime);
+        Assert.AreEqual((int)NorthernSongReignTitles.Jingkang, north.GetEra(new DateTime(1127, 1, 1)));
+        Assert.AreEqual((int)SouthernSongReignTitles.Jianyan, south.GetEra(new DateTime(1127, 1, 1)));
+    }
+
+    [TestMethod]
+    public void SelectedDynastiesExposeLocalizedHistoriographicalNames()
+    {
+        (SinosphereDynastyInfo Dynasty, string Russian, string Japanese, string Korean, string Mongolian)[] cases =
+        [
+            (Dynasties.WesternHan, "Западная Хань", "前漢", "전한", "Баруун Хань"),
+            (Dynasties.EasternHan, "Восточная Хань", "後漢", "후한", "Зүүн Хань"),
+            (Dynasties.CaoWei, "Цао Вэй", "曹魏", "조위", "Цао Вэй"),
+            (Dynasties.ShuHan, "Шу Хань", "蜀漢", "촉한", "Шу Хань"),
+            (Dynasties.EasternWu, "Восточное У", "東呉", "동오", "Зүүн У"),
+            (Dynasties.WesternJin, "Западная Цзинь", "西晋", "서진", "Баруун Жинь"),
+            (Dynasties.EasternJin, "Восточная Цзинь", "東晋", "동진", "Зүүн Жинь"),
+            (Dynasties.Sui, "Суй", "隋", "수나라", "Сүй"),
+            (Dynasties.Tang, "Тан", "唐", "당나라", "Тан"),
+            (Dynasties.WesternLiao, "Западное Ляо", "西遼", "서요", "Баруун Ляо"),
+            (Dynasties.NorthernYuan, "Северная Юань", "北元", "북원", "Умард Юань"),
+            (Dynasties.NorthernSong, "Северная Сун", "北宋", "북송", "Умард Сүн"),
+            (Dynasties.SouthernSong, "Южная Сун", "南宋", "남송", "Өмнөд Сүн"),
+            (Dynasties.Liao, "Ляо", "遼", "요나라", "Хятан улс"),
+            (Dynasties.WesternXia, "Западная Ся", "西夏", "서하", "Тангуд улс"),
+            (Dynasties.Jin, "Цзинь", "金", "금나라", "Алтан улс"),
+            (Dynasties.Yuan, "Юань", "元", "원나라", "Их Юань улс"),
+            (Dynasties.Ming, "Мин", "明", "명나라", "Мин улс"),
+            (Dynasties.LaterJin, "Поздняя Цзинь", "後金", "후금", "Хожуу Алтан улс"),
+            (Dynasties.Qing, "Цин", "清", "청나라", "Чин улс"),
+        ];
+        var original = System.Globalization.CultureInfo.CurrentUICulture;
+        try
+        {
+            foreach (var (dynasty, russian, japanese, korean, mongolian) in cases)
+            {
+                foreach (var (culture, expected) in new[] { ("ru-RU", russian), ("ja-JP", japanese), ("ko-KR", korean), ("mn-MN", mongolian), ("en-US", dynasty.HistoriographicalDesignationEnglish), ("zh-CN", dynasty.HistoriographicalDesignationChinese) })
+                {
+                    System.Globalization.CultureInfo.CurrentUICulture = System.Globalization.CultureInfo.GetCultureInfo(culture);
+                    Assert.AreEqual(expected, dynasty.Name, $"Unexpected {culture} name for {dynasty.HistoriographicalDesignationChinese}.");
+                }
+            }
+        }
+        finally
+        {
+            System.Globalization.CultureInfo.CurrentUICulture = original;
+        }
     }
 
     [TestMethod]
@@ -508,10 +631,10 @@ public sealed class DynastyTests
         var westernZhou = Dynasties.GetDynasty(SinosphereDynastyNames.WesternZhou);
         var easternZhou = Dynasties.GetDynasty(SinosphereDynastyNames.EasternZhou);
 
-        Assert.AreSame(Dynasties.ChinesePeriods.Zhou, westernZhou.Periods.Single());
-        Assert.AreSame(Dynasties.ChinesePeriods.Zhou, easternZhou.Periods.Single());
-        Assert.AreEqual(-1046, Dynasties.ChinesePeriods.Zhou.StartYear);
-        Assert.AreEqual(-221, Dynasties.ChinesePeriods.Zhou.EndYear);
+        Assert.AreSame(Dynasties.ImperialChinaPeriods.Zhou, westernZhou.Periods.Single());
+        Assert.AreSame(Dynasties.ImperialChinaPeriods.Zhou, easternZhou.Periods.Single());
+        Assert.AreEqual(-1046, Dynasties.ImperialChinaPeriods.Zhou.StartYear);
+        Assert.AreEqual(-221, Dynasties.ImperialChinaPeriods.Zhou.EndYear);
     }
 
     [TestMethod]
@@ -543,21 +666,21 @@ public sealed class DynastyTests
     [TestMethod]
     public void RebellionAndTransitionStatesHaveExpectedValuesAndInformation()
     {
-        (SinosphereDynastyNames Name, int Value, string Chinese, string English, string Official, int Start, int End, ChineseCultureDynastiesPeriodInfo[] Periods)[] cases =
+        (SinosphereDynastyNames Name, int Value, string Chinese, string English, string Official, int Start, int End, SinosphereDynastiesPeriodInfo[] Periods)[] cases =
         [
-            (SinosphereDynastyNames.WesternChu, 0x5F02, "西楚", "Western Chu", "楚", -206, -202, [Dynasties.ChinesePeriods.Qin, Dynasties.ChinesePeriods.Han]),
-            (SinosphereDynastyNames.ZhangChu, 0x5F01, "张楚", "Zhang Chu", "楚", -209, -208, [Dynasties.ChinesePeriods.Qin]),
-            (SinosphereDynastyNames.HanSong, 0xDF01, "韩宋", "Han Song", "宋", 1355, 1366, [Dynasties.ChinesePeriods.Yuan]),
-            (SinosphereDynastyNames.SouthernMing, 0xEF03, "南明", "Southern Ming", "明", 1644, 1662, [Dynasties.ChinesePeriods.Ming, Dynasties.ChinesePeriods.Qing]),
-            (SinosphereDynastyNames.ZhengMing, 0xEF04, "郑明", "Zheng Ming (Ming-Zheng regime)", "郑氏", 1661, 1683, [Dynasties.ChinesePeriods.Ming, Dynasties.ChinesePeriods.Qing]),
-            (SinosphereDynastyNames.NorthernYuan, 0xE200, "北元", "Northern Yuan", "元", 1368, 1635, [Dynasties.ChinesePeriods.Ming, Dynasties.ChinesePeriods.Qing]),
-            (SinosphereDynastyNames.GoldenHorde, 0xD010, "钦察汗国", "Golden Horde", "钦察汗国", 1242, 1502, [Dynasties.ChinesePeriods.Yuan, Dynasties.ChinesePeriods.Ming]),
-            (SinosphereDynastyNames.ChagataiKhanate, 0xD020, "察合台汗国", "Chagatai Khanate", "察合台汗国", 1225, 1347, [Dynasties.ChinesePeriods.Yuan, Dynasties.ChinesePeriods.Ming]),
-            (SinosphereDynastyNames.Ilkhanate, 0xD030, "伊儿汗国", "Ilkhanate", "伊儿汗国", 1256, 1335, [Dynasties.ChinesePeriods.Yuan]),
-            (SinosphereDynastyNames.DzungarKhanate, 0xF100, "准噶尔汗国", "Dzungar Khanate", "准噶尔汗国", 1634, 1758, [Dynasties.ChinesePeriods.Ming, Dynasties.ChinesePeriods.Qing]),
-            (SinosphereDynastyNames.GreatShun, 0xEF01, "大顺", "Great Shun", "大顺", 1644, 1645, [Dynasties.ChinesePeriods.Ming, Dynasties.ChinesePeriods.Qing]),
-            (SinosphereDynastyNames.GreatXi, 0xEF02, "大西", "Great Xi", "大西", 1644, 1647, [Dynasties.ChinesePeriods.Ming, Dynasties.ChinesePeriods.Qing]),
-            (SinosphereDynastyNames.TaipingHeavenlyKingdom, 0xF011, "太平天国", "Taiping Heavenly Kingdom", "太平天国", 1851, 1864, [Dynasties.ChinesePeriods.Qing]),
+            (SinosphereDynastyNames.WesternChu, 0x5F02, "西楚", "Western Chu", "楚", -206, -202, [Dynasties.ImperialChinaPeriods.Qin, Dynasties.ImperialChinaPeriods.Han]),
+            (SinosphereDynastyNames.ZhangChu, 0x5F01, "张楚", "Zhang Chu", "楚", -209, -208, [Dynasties.ImperialChinaPeriods.Qin]),
+            (SinosphereDynastyNames.HanSong, 0xDF01, "韩宋", "Han Song", "宋", 1355, 1366, [Dynasties.ImperialChinaPeriods.Yuan]),
+            (SinosphereDynastyNames.SouthernMing, 0xEF03, "南明", "Southern Ming", "明", 1644, 1662, [Dynasties.ImperialChinaPeriods.Ming, Dynasties.ImperialChinaPeriods.Qing]),
+            (SinosphereDynastyNames.ZhengMing, 0xEF04, "郑明", "Zheng Ming (Ming-Zheng regime)", "郑氏", 1661, 1683, [Dynasties.ImperialChinaPeriods.Ming, Dynasties.ImperialChinaPeriods.Qing]),
+            (SinosphereDynastyNames.NorthernYuan, 0xE200, "北元", "Northern Yuan", "元", 1368, 1635, [Dynasties.ImperialChinaPeriods.Ming, Dynasties.ImperialChinaPeriods.Qing]),
+            (SinosphereDynastyNames.GoldenHorde, 0xD010, "钦察汗国", "Golden Horde", "钦察汗国", 1242, 1502, [Dynasties.ImperialChinaPeriods.Yuan, Dynasties.ImperialChinaPeriods.Ming]),
+            (SinosphereDynastyNames.ChagataiKhanate, 0xD020, "察合台汗国", "Chagatai Khanate", "察合台汗国", 1225, 1347, [Dynasties.ImperialChinaPeriods.Yuan, Dynasties.ImperialChinaPeriods.Ming]),
+            (SinosphereDynastyNames.Ilkhanate, 0xD030, "伊儿汗国", "Ilkhanate", "伊儿汗国", 1256, 1335, [Dynasties.ImperialChinaPeriods.Yuan]),
+            (SinosphereDynastyNames.DzungarKhanate, 0xF100, "准噶尔汗国", "Dzungar Khanate", "准噶尔汗国", 1634, 1758, [Dynasties.ImperialChinaPeriods.Ming, Dynasties.ImperialChinaPeriods.Qing]),
+            (SinosphereDynastyNames.GreatShun, 0xEF01, "大顺", "Great Shun", "大顺", 1644, 1645, [Dynasties.ImperialChinaPeriods.Ming, Dynasties.ImperialChinaPeriods.Qing]),
+            (SinosphereDynastyNames.GreatXi, 0xEF02, "大西", "Great Xi", "大西", 1644, 1647, [Dynasties.ImperialChinaPeriods.Ming, Dynasties.ImperialChinaPeriods.Qing]),
+            (SinosphereDynastyNames.TaipingHeavenlyKingdom, 0xF011, "太平天国", "Taiping Heavenly Kingdom", "太平天国", 1851, 1864, [Dynasties.ImperialChinaPeriods.Qing]),
         ];
 
         foreach (var (name, value, chinese, english, official, start, end, periods) in cases)
@@ -574,7 +697,7 @@ public sealed class DynastyTests
         }
 
         var westernChu = Dynasties.GetDynasty(SinosphereDynastyNames.WesternChu);
-        CollectionAssert.AreEqual(new[] { Dynasties.ChinesePeriods.Qin, Dynasties.ChinesePeriods.Han }, westernChu.Periods.ToArray());
+        CollectionAssert.AreEqual(new[] { Dynasties.ImperialChinaPeriods.Qin, Dynasties.ImperialChinaPeriods.Han }, westernChu.Periods.ToArray());
     }
 
     [TestMethod]
@@ -624,13 +747,16 @@ public sealed class DynastyTests
 
     private sealed class OverlappingEraFactory : IReignTitleFactory<OverlappingEra>
     {
-        public ReignTitleInfo GetReignTitle(OverlappingEra key) => key switch
+        public ReignTitleInfo<OverlappingEra> GetReignTitle(OverlappingEra key) => key switch
         {
-            OverlappingEra.Newer => new ReignTitleInfo("Newer", 1905, 1907),
-            OverlappingEra.SameStart => new ReignTitleInfo("SameStart", 1905, 1908),
-            OverlappingEra.Older => new ReignTitleInfo("Older", 1900, 1910),
-            OverlappingEra.Future => new ReignTitleInfo("Future", 1920, 1921),
+            OverlappingEra.Newer => new(key, "Newer", 1905, 1907),
+            OverlappingEra.SameStart => new(key, "SameStart", 1905, 1908),
+            OverlappingEra.Older => new(key, "Older", 1900, 1910),
+            OverlappingEra.Future => new(key, "Future", 1920, 1921),
             _ => throw new ArgumentOutOfRangeException(nameof(key)),
         };
+
+        public ReignTitleInfo<OverlappingEra> GetReignTitle(string title)
+            => GetReignTitle(Enum.Parse<OverlappingEra>(title, ignoreCase: true));
     }
 }

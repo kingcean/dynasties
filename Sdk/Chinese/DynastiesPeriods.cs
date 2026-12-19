@@ -7,82 +7,98 @@ namespace Violty.Globalization;
 /// <summary>
 /// Provides historical periods associated with Chinese dynasties.
 /// </summary>
-public class ChineseDynastiesPeriodCollection
+public class ImperialChinaDynastiesPeriodCollection
 {
     /// <summary>
     /// Gets the Xia period (夏; c. 2070–1600 BCE).
     /// </summary>
-    public ChineseCultureDynastiesPeriodInfo Xia { get; } = new("夏", "Xia", -2070, -1600);
+    public SinosphereDynastiesPeriodInfo Xia { get; } = new("夏", "Xia", -2070, -1600);
 
     /// <summary>
     /// Gets the Shang period (商; c. 1600–1046 BCE).
     /// </summary>
-    public ChineseCultureDynastiesPeriodInfo Shang { get; } = new("商", "Shang", -1600, -1046);
+    public SinosphereDynastiesPeriodInfo Shang { get; } = new("商", "Shang", -1600, -1046);
 
     /// <summary>
     /// Gets the combined Zhou period (周; Western Zhou, Spring and Autumn, and Warring States; 1046–221 BCE).
     /// </summary>
-    public ChineseCultureDynastiesPeriodInfo Zhou { get; } = new("周", "Zhou", -1046, -221);
+    public SinosphereDynastiesPeriodInfo Zhou { get; } = new("周", "Zhou", -1046, -221);
 
     /// <summary>
     /// Gets the Qin period (秦; 221–206 BCE).
     /// </summary>
-    public ChineseCultureDynastiesPeriodInfo Qin { get; } = new("秦", "Qin", -221, -206);
+    public SinosphereDynastiesPeriodInfo Qin { get; } = new("秦", "Qin", -221, -206);
 
     /// <summary>
     /// Gets the Han period (汉; 202 BCE–220 CE).
     /// </summary>
-    public ChineseCultureDynastiesPeriodInfo Han { get; } = new("汉", "Han", -202, 220);
+    public SinosphereDynastiesPeriodInfo Han { get; } = new("汉", "Han", -202, 220);
 
     /// <summary>
     /// Gets the Three Kingdoms period (三国; 220–280 CE).
     /// </summary>
-    public ChineseCultureDynastiesPeriodInfo ThreeKingdoms { get; } = new("三国", "Three Kingdoms", 220, 280);
+    public SinosphereDynastiesPeriodInfo ThreeKingdoms { get; } = new("三国", "Three Kingdoms", 220, 280);
 
     /// <summary>
     /// Gets the Jin and Sixteen Kingdoms period (晋与十六国; 265–439 CE).
     /// </summary>
-    public ChineseCultureDynastiesPeriodInfo Jin { get; } = new("晋与十六国", "Jin and Sixteen Kingdoms", 265, 439);
+    public SinosphereDynastiesPeriodInfo Jin { get; } = new("晋与十六国", "Jin and Sixteen Kingdoms", 265, 439);
 
     /// <summary>
     /// Gets the Northern and Southern Dynasties period (南北朝; 420–589 CE).
     /// </summary>
-    public ChineseCultureDynastiesPeriodInfo NorthernAndSouthern { get; } = new("南北朝", "Northern and Southern Dynasties", 420, 589);
+    public SinosphereDynastiesPeriodInfo NorthernAndSouthern { get; } = new("南北朝", "Northern and Southern Dynasties", 420, 589);
 
     /// <summary>
     /// Gets the Sui period (隋; 581–618 CE).
     /// </summary>
-    public ChineseCultureDynastiesPeriodInfo Sui { get; } = new("隋", "Sui", 581, 618);
+    public SinosphereDynastiesPeriodInfo Sui { get; } = new("隋", "Sui", 581, 618);
 
     /// <summary>
     /// Gets the Tang period (唐; 618–907 CE).
     /// </summary>
-    public ChineseCultureDynastiesPeriodInfo Tang { get; } = new("唐", "Tang", 618, 907);
+    public SinosphereDynastiesPeriodInfo Tang { get; } = new("唐", "Tang", 618, 907);
 
     /// <summary>
     /// Gets the Five Dynasties and Ten Kingdoms period (五代十国; 907–979 CE).
     /// </summary>
-    public ChineseCultureDynastiesPeriodInfo FiveDynastiesAndTenKingdoms { get; } = new("五代十国", "Five Dynasties and Ten Kingdoms", 907, 979);
+    public SinosphereDynastiesPeriodInfo FiveDynastiesAndTenKingdoms { get; } = new("五代十国", "Five Dynasties and Ten Kingdoms", 907, 979);
 
     /// <summary>
     /// Gets the Song and its contemporaries period (辽宋夏金; 960–1279 CE).
     /// </summary>
-    public ChineseCultureDynastiesPeriodInfo SongAndContemporaries { get; } = new("辽宋夏金", "The Song and Its Contemporaries", 960, 1279);
+    public SinosphereDynastiesPeriodInfo SongAndContemporaries { get; } = new("辽宋夏金", "The Song and Its Contemporaries", 960, 1279);
 
     /// <summary>
     /// Gets the Yuan period (元; 1271–1368 CE).
     /// </summary>
-    public ChineseCultureDynastiesPeriodInfo Yuan { get; } = new("元", "Yuan", 1271, 1368);
+    public SinosphereDynastiesPeriodInfo Yuan { get; } = new("元", "Yuan", 1271, 1368);
 
     /// <summary>
     /// Gets the Ming period (明; 1368–1644 CE).
     /// </summary>
-    public ChineseCultureDynastiesPeriodInfo Ming { get; } = new("明", "Ming", 1368, 1644);
+    public SinosphereDynastiesPeriodInfo Ming { get; } = new("明", "Ming", 1368, 1644);
 
     /// <summary>
     /// Gets the Qing period (清; 1644–1912 CE).
     /// </summary>
-    public ChineseCultureDynastiesPeriodInfo Qing { get; } = new("清", "Qing", 1644, 1912);
+    public SinosphereDynastiesPeriodInfo Qing { get; } = new("清", "Qing", 1644, 1912);
+}
+
+/// <summary>
+/// Provides periods associated with post imperial China, including modern and contemporary.
+/// </summary>
+public class PostImperialChinaPeriodCollection
+{
+    /// <summary>
+    /// Gets the Republican period (民国; 1912–1949 CE).
+    /// </summary>
+    public SinosphereDynastiesPeriodInfo Republican { get; } = new("民国", "Republic", 1912, 1949);
+
+    /// <summary>
+    /// Gets the PRC period (新中国; 中华人民共和国; 1949 CE - present).
+    /// </summary>
+    public SinosphereDynastiesPeriodInfo PRC { get; } = new("新中国", "PRC", 1949, 9999);
 }
 
 /// <summary>
@@ -162,24 +178,42 @@ public class VietnameseDynastiesPeriodCollection
 
 public static partial class Dynasties
 {
-    private static ChineseDynastiesPeriodCollection? chinesePeriods;
+    private static PostImperialChinaPeriodCollection? postImperialChinaPeriods;
+    private static ImperialChinaDynastiesPeriodCollection? imperialChinaPeriods;
     private static KoreanDynastiesPeriodCollection? koreanPeriods;
     private static VietnameseDynastiesPeriodCollection? vietnamesePeriods;
 
     /// <summary>
     /// Gets the collection of Chinese historical periods.
     /// </summary>
-    public static ChineseDynastiesPeriodCollection ChinesePeriods
+    public static PostImperialChinaPeriodCollection PostImperialChinaPeriods
     {
         get
         {
-            if (chinesePeriods is not null) return chinesePeriods;
+            if (postImperialChinaPeriods is not null) return postImperialChinaPeriods;
             lock (periodsLock)
             {
-                chinesePeriods ??= new ChineseDynastiesPeriodCollection();
+                postImperialChinaPeriods ??= new PostImperialChinaPeriodCollection();
             }
 
-            return chinesePeriods;
+            return postImperialChinaPeriods;
+        }
+    }
+
+    /// <summary>
+    /// Gets the collection of Chinese historical periods.
+    /// </summary>
+    public static ImperialChinaDynastiesPeriodCollection ImperialChinaPeriods
+    {
+        get
+        {
+            if (imperialChinaPeriods is not null) return imperialChinaPeriods;
+            lock (periodsLock)
+            {
+                imperialChinaPeriods ??= new ImperialChinaDynastiesPeriodCollection();
+            }
+
+            return imperialChinaPeriods;
         }
     }
 

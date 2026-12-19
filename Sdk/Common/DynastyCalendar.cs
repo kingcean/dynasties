@@ -49,20 +49,6 @@ public class ReignTitlesCalendar<T> : GregorianCalendar
         maxSupportedDateTime = new DateTime(representable.Max(item => item.EndGregorianYear), 12, 31, 23, 59, 59, 999);
     }
 
-    /// <summary>
-    /// Gets all reign-title values supported by this dynasty.
-    /// </summary>
-    /// <returns>The supported reign-title values in ascending numeric order.</returns>
-    public IReadOnlyList<T> GetReignTitles() => factory.GetReignTitles();
-
-    /// <summary>
-    /// Gets information for a reign title.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public ReignTitleInfo GetReignTitle(T key) => factory.GetReignTitle(key);
-
     /// <inheritdoc />
     public override int[] Eras => [.. eras];
 
@@ -71,6 +57,40 @@ public class ReignTitlesCalendar<T> : GregorianCalendar
 
     /// <inheritdoc />
     public override DateTime MaxSupportedDateTime => maxSupportedDateTime;
+
+    /// <summary>
+    /// Gets all reign-title values supported by this dynasty.
+    /// </summary>
+    /// <returns>The supported reign-title values in ascending numeric order.</returns>
+    public IReadOnlyList<T> GetReignTitles()
+        => factory.GetReignTitles();
+
+    /// <summary>
+    /// Gets information for a reign title.
+    /// </summary>
+    /// <param name="key">The reign title to look up.</param>
+    /// <returns>The requested reign-title information.</returns>
+    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
+    public ReignTitleInfo<T> GetReignTitle(T key)
+        => factory.GetReignTitle(key);
+
+    /// <summary>
+    /// Gets information for a reign title.
+    /// </summary>
+    /// <param name="title">The reign title to look up.</param>
+    /// <returns>The requested reign-title information.</returns>
+    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
+    public ReignTitleInfo<T> GetReignTitle(string title)
+        => factory.GetReignTitle(title);
+
+    /// <summary>
+    /// Gets the reign-title information for a Gregorian date.
+    /// </summary>
+    /// <param name="time">The date to look up.</param>
+    /// <returns>The reign-title information for the era selected by <see cref="GetEra(DateTime)"/>.</returns>
+    /// <exception cref="ArgumentOutOfRangeException">The date is outside the supported range or is not covered by an era.</exception>
+    public ReignTitleInfo<T> GetReignTitle(DateTime time)
+        => factory.GetReignTitle(GetEraInfo(GetEra(time)).Key);
 
     /// <inheritdoc />
     public override int GetEra(DateTime time)
@@ -103,12 +123,12 @@ public class ReignTitlesCalendar<T> : GregorianCalendar
     {
         var entry = GetEraInfo(era);
         var gregorianYear = GetGregorianYear(year, entry);
-        return base.ToDateTime(gregorianYear, month, day, hour, minute, second, millisecond, GregorianCalendar.ADEra);
+        return base.ToDateTime(gregorianYear, month, day, hour, minute, second, millisecond, ADEra);
     }
 
     /// <inheritdoc />
     public override int GetDaysInMonth(int year, int month, int era)
-        => base.GetDaysInMonth(GetGregorianYear(year, GetEraInfo(era)), month, GregorianCalendar.ADEra);
+        => base.GetDaysInMonth(GetGregorianYear(year, GetEraInfo(era)), month, ADEra);
 
     /// <inheritdoc />
     public override int GetDaysInMonth(int year, int month)
@@ -116,7 +136,7 @@ public class ReignTitlesCalendar<T> : GregorianCalendar
 
     /// <inheritdoc />
     public override int GetDaysInYear(int year, int era)
-        => base.GetDaysInYear(GetGregorianYear(year, GetEraInfo(era)), GregorianCalendar.ADEra);
+        => base.GetDaysInYear(GetGregorianYear(year, GetEraInfo(era)), ADEra);
 
     /// <inheritdoc />
     public override int GetDaysInYear(int year)
@@ -135,7 +155,7 @@ public class ReignTitlesCalendar<T> : GregorianCalendar
 
     /// <inheritdoc />
     public override bool IsLeapYear(int year, int era)
-        => base.IsLeapYear(GetGregorianYear(year, GetEraInfo(era)), GregorianCalendar.ADEra);
+        => base.IsLeapYear(GetGregorianYear(year, GetEraInfo(era)), ADEra);
 
     /// <inheritdoc />
     public override bool IsLeapYear(int year)
@@ -143,7 +163,7 @@ public class ReignTitlesCalendar<T> : GregorianCalendar
 
     /// <inheritdoc />
     public override bool IsLeapDay(int year, int month, int day, int era)
-        => base.IsLeapDay(GetGregorianYear(year, GetEraInfo(era)), month, day, GregorianCalendar.ADEra);
+        => base.IsLeapDay(GetGregorianYear(year, GetEraInfo(era)), month, day, ADEra);
 
     /// <inheritdoc />
     public override bool IsLeapDay(int year, int month, int day)
@@ -151,7 +171,7 @@ public class ReignTitlesCalendar<T> : GregorianCalendar
 
     /// <inheritdoc />
     public override bool IsLeapMonth(int year, int month, int era)
-        => base.IsLeapMonth(GetGregorianYear(year, GetEraInfo(era)), month, GregorianCalendar.ADEra);
+        => base.IsLeapMonth(GetGregorianYear(year, GetEraInfo(era)), month, ADEra);
 
     /// <inheritdoc />
     public override bool IsLeapMonth(int year, int month)
@@ -159,7 +179,7 @@ public class ReignTitlesCalendar<T> : GregorianCalendar
 
     /// <inheritdoc />
     public override int GetLeapMonth(int year, int era)
-        => base.GetLeapMonth(GetGregorianYear(year, GetEraInfo(era)), GregorianCalendar.ADEra);
+        => base.GetLeapMonth(GetGregorianYear(year, GetEraInfo(era)), ADEra);
 
     /// <inheritdoc />
     public override int GetLeapMonth(int year)
