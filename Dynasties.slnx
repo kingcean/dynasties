@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/解决方案项/">
+    <File Path=".gitignore" />
+    <File Path="CONTRIBUTING.md" />
+    <File Path="Directory.Packages.props" />
+    <File Path="LICENSE" />
+    <File Path="Open.snk" />
+    <File Path="README.md" />
+    <File Path="Tools/Build.props" />
+    <File Path="Tools/Common.props" />
+  </Folder>
+  <Project Path="Sdk/Sdk.csproj" />
+  <Project Path="UnitTests/UnitTests.csproj" Id="09b85b2f-0532-4e39-b997-0832ebbb7cb6" />
+</Solution>

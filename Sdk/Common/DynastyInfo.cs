@@ -1,0 +1,48 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Globalization;
+using System.Text;
+
+namespace Violty.Globalization;
+
+public abstract class BaseDynastyInfo : INamedYearsPeriodInfo
+{
+    /// <summary>
+    /// Gets the name in the current UI language.
+    /// </summary>
+    public virtual string Name => HistoriographicalDesignation;
+
+    /// <summary>
+    /// Gets the Chinese historiographical designation.
+    /// </summary>
+    public abstract string HistoriographicalDesignation { get; }
+
+    /// <summary>
+    /// Gets the starting year; negative values represent BCE.
+    /// </summary>
+    public abstract int StartYear { get; }
+
+    /// <summary>
+    /// Gets the ending year, or <see langword="null"/> if it continues to the present.
+    /// </summary>
+    public abstract int? EndYear { get; }
+}
+
+public interface IReignTitleFactory<T>
+    where T : struct, Enum
+{
+    /// <summary>
+    /// Gets all reign-title values supported by this dynasty.
+    /// </summary>
+    /// <remarks>The default returns all values of <typeparamref name="T"/>; override it when only a subset is supported.</remarks>
+    /// <returns>The supported reign-title values in ascending numeric order.</returns>
+    public IReadOnlyList<T> GetReignTitles() => Enum.GetValues<T>();
+
+    /// <summary>
+    /// Gets information for a reign title.
+    /// </summary>
+    /// <param name="key">The reign title to look up.</param>
+    /// <returns>The requested reign-title information.</returns>
+    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
+    public ReignTitleInfo GetReignTitle(T key);
+}
