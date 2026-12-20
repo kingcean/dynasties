@@ -67,11 +67,11 @@ public sealed class VietnameseDynastiesTests
         {
             var info = Dynasties.EarlyLe;
             CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo("vi-VN");
-            Assert.AreEqual("Nhà Tiền Lê", info.Name);
+            Assert.AreEqual("Nhà Tiền Lê", info.HistoriographicalDesignation);
             CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo("zh-CN");
-            Assert.AreEqual("前黎朝", info.Name);
+            Assert.AreEqual("前黎朝", info.HistoriographicalDesignation);
             CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo("en-US");
-            Assert.AreEqual("Early Le", info.Name);
+            Assert.AreEqual("Early Le", info.HistoriographicalDesignation);
         }
         finally
         {

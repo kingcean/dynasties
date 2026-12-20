@@ -3167,10 +3167,8 @@ public static partial class Dynasties
             RegisterHistoriographicalDesignation("ko", "원나라");
         }
 
-        /// <summary>
-        /// Gets the name in the current UI language.
-        /// </summary>
-        public override string Name
+        /// <inheritdoc />
+        public override string HistoriographicalDesignation
         {
             get
             {
@@ -3179,7 +3177,7 @@ public static partial class Dynasties
                 {
                     "mn" => HistoriographicalDesignationMongolianCyrillic,
                     "fa" => HistoriographicalDesignationPersian,
-                    _ => base.Name,
+                    _ => base.HistoriographicalDesignation,
                 };
             }
         }

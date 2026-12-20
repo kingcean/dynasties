@@ -1,6 +1,6 @@
 # Historical Dynasties and States
 
-This library provides historical information about Chinese, Korean, and Vietnamese dynasties and states, including names, date ranges, and associated historical periods. It also includes reign-title catalogs for supported dynasties and information about attested states of the Zhou period.
+This library provides historical information about Chinese, Korean, and Vietnamese dynasties and states, and selected Roman, Germanic, German, British, French, Iberian, and Nordic dynasties, including names and date ranges. It also includes reign-title catalogs for supported dynasties and information about attested states of the Zhou period.
 
 Dates follow commonly used historical chronologies and may vary between sources. A year range is approximate and does not specify the exact day a reign title or period began or ended. BCE years are represented by negative numbers. Associated periods indicate chronological context and do not necessarily imply political subordination.
 
@@ -17,6 +17,21 @@ Console.WriteLine($"{reignTitle.Name}: {reignTitle.StartYear}–{reignTitle.EndY
 ```
 
 Reign titles can also be looked up by name, such as `Dynasties.Ming.GetReignTitle("hongwu")` or `Dynasties.TaySon.GetReignTitle("Cảnh Thịnh")`. Chinese names and pinyin are supported; Vietnamese dynasties also accept Vietnamese names with or without diacritics. Romanized names are case-insensitive. If a name is shared by multiple reign titles, use an enum value to select a specific one.
+
+Roman, Germanic, German, British, French, Iberian, and Nordic dynasties can also be looked up by enum value:
+
+```csharp
+var roman = RomanDynastyNames.JulioClaudian.GetDynasty();
+var frankish = GermaniDynastyNames.Carolingian.GetDynasty();
+var german = GermanDynastyNames.Hohenzollern.GetDynasty();
+var british = BritishDynastyNames.Windsor.GetDynasty();
+var french = FrenchDynastyNames.Valois.GetDynasty();
+var iberian = IberianDynastyNames.Nasrid.GetDynasty();
+var nordic = NordicDynastyNames.Bernadotte.GetDynasty();
+Console.WriteLine($"{roman.HistoriographicalDesignation}: {roman.StartYear}–{roman.EndYear}");
+```
+
+These selected records contain localized historiographical names, including modern designations and descriptive translations. Year ranges may include interruptions; a continuing dynasty has a null `EndYear`. Some historical classifications and boundaries are approximate and provided for reference only.
 
 ## Reign-title calendar
 

@@ -485,7 +485,7 @@ public sealed class DynastyTests
                 foreach (var (culture, expected) in new[] { ("ru-RU", russian), ("ja-JP", japanese), ("ko-KR", korean), ("mn-MN", mongolian), ("en-US", dynasty.HistoriographicalDesignationEnglish), ("zh-CN", dynasty.HistoriographicalDesignationChinese) })
                 {
                     System.Globalization.CultureInfo.CurrentUICulture = System.Globalization.CultureInfo.GetCultureInfo(culture);
-                    Assert.AreEqual(expected, dynasty.Name, $"Unexpected {culture} name for {dynasty.HistoriographicalDesignationChinese}.");
+                    Assert.AreEqual(expected, dynasty.HistoriographicalDesignation, $"Unexpected {culture} name for {dynasty.HistoriographicalDesignationChinese}.");
                 }
             }
         }
@@ -514,6 +514,24 @@ public sealed class DynastyTests
 
         Assert.AreSame(Dynasties.WesternHan, Dynasties.GetDynasty(SinosphereDynastyNames.WesternHan));
         Assert.AreSame(Dynasties.Qing, Dynasties.GetDynasty(SinosphereDynastyNames.Qing));
+    }
+
+    [TestMethod]
+    public void SinosphereDynastyLookupsReturnCachedInstancesConcurrently()
+    {
+        var names = Enum.GetValues<SinosphereDynastyNames>().Distinct().ToArray();
+        var results = new SinosphereDynastyInfo[names.Length * 16];
+        Parallel.For(0, results.Length, i => results[i] = names[i % names.Length].GetDynasty());
+
+        for (var i = 0; i < results.Length; i++)
+        {
+            var name = names[i % names.Length];
+            Assert.AreSame(name.GetDynasty(), results[i], $"Unexpected cached instance for {name}.");
+            Assert.IsFalse(string.IsNullOrWhiteSpace(results[i].HistoriographicalDesignationEnglish));
+        }
+
+        Assert.ThrowsExactly<NotSupportedException>(() => ((SinosphereDynastyNames)0).GetDynasty());
+        Assert.ThrowsExactly<NotSupportedException>(() => ((SinosphereDynastyNames)0xFFFF).GetDynasty());
     }
 
     [TestMethod]

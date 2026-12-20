@@ -2,15 +2,19 @@
 using System.Collections.Generic;
 using System.Globalization;
 using System.Text;
+using Trivial.Data;
 
 namespace Violty.Globalization;
 
+/// <summary>
+/// The dynasty information.
+/// </summary>
 public abstract class BaseDynastyInfo : INamedYearsPeriodInfo
 {
     /// <summary>
     /// Gets the name in the current UI language.
     /// </summary>
-    public virtual string Name => HistoriographicalDesignation;
+    string INamePropertyModel.Name => HistoriographicalDesignation;
 
     /// <summary>
     /// Gets the Chinese historiographical designation.
@@ -28,6 +32,10 @@ public abstract class BaseDynastyInfo : INamedYearsPeriodInfo
     public abstract int? EndYear { get; }
 }
 
+/// <summary>
+/// The factory of reign title of dynasty.
+/// </summary>
+/// <typeparam name="T">The type of reign title.</typeparam>
 public interface IReignTitleFactory<T>
     where T : struct, Enum
 {

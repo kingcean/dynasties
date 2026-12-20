@@ -15,9 +15,9 @@ public abstract class BaseSinosphereDynastyInfo : BaseDynastyInfo
     private readonly Dictionary<string, string> localizedHistoriographicalDesignationMap = [];
 
     /// <summary>
-    /// Gets the name in the current UI language.
+    /// Gets the historiographical designation in the current UI language.
     /// </summary>
-    public override string Name 
+    public override string HistoriographicalDesignation
     {
         get
         {
@@ -26,16 +26,11 @@ public abstract class BaseSinosphereDynastyInfo : BaseDynastyInfo
                 ? s
                 : lang switch
                 {
-                    "zh" or "ja" or "ko" or "mn" or "vi" or "ii" or "bod" => HistoriographicalDesignation,
+                    "zh" or "ja" or "ko" or "mn" or "vi" or "ii" or "bod" => HistoriographicalDesignationChinese,
                     _ => HistoriographicalDesignationEnglish,
                 };
         }
     }
-
-    /// <summary>
-    /// Gets the Chinese historiographical designation.
-    /// </summary>
-    public override string HistoriographicalDesignation => HistoriographicalDesignationChinese;
 
     /// <summary>
     /// Gets the Chinese historiographical designation.
@@ -165,10 +160,8 @@ public class KoreanDynastyInfo : SinosphereDynastyInfo
         HistoriographicalDesignationKorean = koreanName;
     }
 
-    /// <summary>
-    /// Gets the name in the current UI language.
-    /// </summary>
-    public override string Name
+    /// <inheritdoc />
+    public override string HistoriographicalDesignation
     {
         get
         {
@@ -225,10 +218,8 @@ public class VietnameseDynastyInfo : SinosphereDynastyInfo
         HistoriographicalDesignationVietnamese = vietnameseName;
     }
 
-    /// <summary>
-    /// Gets the name in the current UI language.
-    /// </summary>
-    public override string Name
+    /// <inheritdoc />
+    public override string HistoriographicalDesignation
     {
         get
         {
@@ -452,10 +443,8 @@ public abstract class BaseManchuDynastyInfo<T> : BaseChineseDynastyInfo<T>
 /// <param name="periods">The historical periods associated with this dynasty or state.</param>
 public class MongolKhanateInfo(string chineseName, string englishName, string mongolianCyrillicName, string officialNameChinese, string officialNameMongolianCyrillic, int startYear, int endYear, IReadOnlyList<SinosphereDynastiesPeriodInfo> periods) : SinosphereDynastyInfo(chineseName, englishName, officialNameChinese, startYear, endYear, periods)
 {
-    /// <summary>
-    /// Gets the name in the current UI language.
-    /// </summary>
-    public override string Name
+    /// <inheritdoc />
+    public override string HistoriographicalDesignation
     {
         get
         {
@@ -498,10 +487,8 @@ public class MongolKhanateInfo(string chineseName, string englishName, string mo
 /// <param name="periods">The historical periods associated with this dynasty or state.</param>
 public class MongolUlusInfo(string chineseName, string? chineseName2, string englishName, string mongolianCyrillicName, string persianName, string officialNameChinese, string officialNameEnglish, string officialNameMongolianCyrillic, string officialNamePersian, string officialNamePersianTransliteration, int startYear, int endYear, IReadOnlyList<SinosphereDynastiesPeriodInfo> periods) : MongolKhanateInfo(chineseName, englishName, mongolianCyrillicName, officialNameChinese, officialNameMongolianCyrillic, startYear, endYear, periods)
 {
-    /// <summary>
-    /// Gets the name in the current UI language.
-    /// </summary>
-    public override string Name
+    /// <inheritdoc />
+    public override string HistoriographicalDesignation
     {
         get
         {
