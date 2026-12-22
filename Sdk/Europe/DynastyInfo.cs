@@ -342,3 +342,60 @@ public class NordicDynastyInfo(string latin, string greek, string english, strin
     /// </summary>
     public IReadOnlyList<NordicPolityNames> Polities { get; } = Array.AsReadOnly((polities ?? throw new ArgumentNullException(nameof(polities))).ToArray());
 }
+
+/// <summary>
+/// Represents historical information about a dynasty of Rus' or Russia.
+/// </summary>
+/// <remarks>
+/// The designations are modern names or descriptive translations, not necessarily contemporary
+/// names. Rus' is a shared historical heritage, not identical to the modern Russian state.
+/// The language fields cover Russian, Ukrainian, Belarusian and Polish, not all regional or
+/// minority official languages of the modern countries associated with these polities.
+/// </remarks>
+/// <param name="latin">The Latin designation.</param>
+/// <param name="greek">The Greek designation.</param>
+/// <param name="english">The English designation.</param>
+/// <param name="french">The French designation.</param>
+/// <param name="german">The German designation.</param>
+/// <param name="italian">The Italian designation.</param>
+/// <param name="russian">The Russian designation.</param>
+/// <param name="chinese">The Chinese designation.</param>
+/// <param name="ukrainian">The Ukrainian designation.</param>
+/// <param name="belarusian">The Belarusian designation.</param>
+/// <param name="polish">The Polish designation.</param>
+/// <param name="startYear">The inclusive starting year.</param>
+/// <param name="endYear">The inclusive ending year, or null for a continuing dynasty.</param>
+/// <param name="polities">The associated polities; copied when the instance is created.</param>
+public class RussianDynastyInfo(string latin, string greek, string english, string french, string german, string italian, string russian, string chinese, string ukrainian, string belarusian, string polish, int startYear, int? endYear, IReadOnlyList<RussianPolityNames> polities) : BaseEuropeDynastyInfo(english, latin, greek, french, german, italian, russian, chinese, startYear, endYear)
+{
+    /// <summary>
+    /// Gets the designation in the current UI language.
+    /// </summary>
+    public override string HistoriographicalDesignation => CultureInfo.CurrentUICulture.TwoLetterISOLanguageName switch
+    {
+        "uk" => HistoriographicalDesignationUkrainian,
+        "be" => HistoriographicalDesignationBelarusian,
+        "pl" => HistoriographicalDesignationPolish,
+        _ => base.HistoriographicalDesignation,
+    };
+
+    /// <summary>
+    /// Gets the Ukrainian historiographical designation.
+    /// </summary>
+    public string HistoriographicalDesignationUkrainian { get; } = ukrainian;
+
+    /// <summary>
+    /// Gets the Belarusian historiographical designation.
+    /// </summary>
+    public string HistoriographicalDesignationBelarusian { get; } = belarusian;
+
+    /// <summary>
+    /// Gets the Polish historiographical designation.
+    /// </summary>
+    public string HistoriographicalDesignationPolish { get; } = polish;
+
+    /// <summary>
+    /// Gets the associated historical polities as a read-only snapshot.
+    /// </summary>
+    public IReadOnlyList<RussianPolityNames> Polities { get; } = Array.AsReadOnly((polities ?? throw new ArgumentNullException(nameof(polities))).ToArray());
+}

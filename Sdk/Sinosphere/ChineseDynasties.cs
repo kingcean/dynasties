@@ -15,11 +15,18 @@ public static partial class Dynasties
         internal WesternHanInfo()
             : base("西汉", "Western Han", "汉", -202, 9, [ImperialChinaPeriods.Han])
         {
-            RegisterHistoriographicalDesignation("mn", "Баруун Хань");
-            RegisterHistoriographicalDesignation("ru", "Западная Хань");
-            RegisterHistoriographicalDesignation("ja", "前漢");
             RegisterHistoriographicalDesignation("ko", "전한");
+            RegisterHistoriographicalDesignation("mn", "Баруун Хань");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์ฮั่นตะวันตก");
+            RegisterHistoriographicalDesignation("vi", "Tây Hán");
+            RegisterHistoriographicalDesignation("ja", "前漢");
+            RegisterHistoriographicalDesignation("ru", "Западная Хань");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.WesternHan;
 
         /// <inheritdoc />
         public override ReignTitleInfo<WesternHanReignTitles> GetReignTitle(string title)
@@ -123,7 +130,18 @@ public static partial class Dynasties
         internal XinInfo()
             : base("新", "Xin", "新", 9, 23, [ImperialChinaPeriods.Han])
         {
+            RegisterHistoriographicalDesignation("ko", "신나라");
+            RegisterHistoriographicalDesignation("mn", "Шинь улс");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์ซิน");
+            RegisterHistoriographicalDesignation("vi", "Nhà Tân");
+            RegisterHistoriographicalDesignation("ja", "新");
+            RegisterHistoriographicalDesignation("ru", "Синь");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.Xin;
 
         /// <inheritdoc />
         public override ReignTitleInfo<XinReignTitles> GetReignTitle(string title)
@@ -159,7 +177,18 @@ public static partial class Dynasties
         internal XuanhanInfo()
             : base("玄汉", "Xuanhan", "汉", 23, 25, [ImperialChinaPeriods.Han])
         {
+            RegisterHistoriographicalDesignation("ko", "현한");
+            RegisterHistoriographicalDesignation("mn", "Сюань Хань");
+            RegisterHistoriographicalDesignation("th", "เสวียนฮั่น");
+            RegisterHistoriographicalDesignation("vi", "Huyền Hán");
+            RegisterHistoriographicalDesignation("ja", "玄漢");
+            RegisterHistoriographicalDesignation("ru", "Сюань Хань");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.GengshiHan;
 
         /// <inheritdoc />
         public override ReignTitleInfo<XuanhanReignTitles> GetReignTitle(string title)
@@ -191,11 +220,18 @@ public static partial class Dynasties
         internal EasternHanInfo()
             : base("东汉", "Eastern Han", "汉", 25, 220, [ImperialChinaPeriods.Han])
         {
-            RegisterHistoriographicalDesignation("mn", "Зүүн Хань");
-            RegisterHistoriographicalDesignation("ru", "Восточная Хань");
-            RegisterHistoriographicalDesignation("ja", "後漢");
             RegisterHistoriographicalDesignation("ko", "후한");
+            RegisterHistoriographicalDesignation("mn", "Зүүн Хань");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์ฮั่นตะวันออก");
+            RegisterHistoriographicalDesignation("vi", "Đông Hán");
+            RegisterHistoriographicalDesignation("ja", "後漢");
+            RegisterHistoriographicalDesignation("ru", "Восточная Хань");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.EasternHan;
 
         /// <inheritdoc />
         public override ReignTitleInfo<EasternHanReignTitles> GetReignTitle(string title)
@@ -303,10 +339,18 @@ public static partial class Dynasties
         internal CaoWeiInfo()
             : base("曹魏", "Cao Wei", "魏", 220, 265, [ImperialChinaPeriods.ThreeKingdoms])
         {
-            RegisterHistoriographicalDesignation("mn", "Цао Вэй");
-            RegisterHistoriographicalDesignation("ru", "Цао Вэй");
             RegisterHistoriographicalDesignation("ko", "조위");
+            RegisterHistoriographicalDesignation("mn", "Цао Вэй");
+            RegisterHistoriographicalDesignation("th", "วุยก๊ก");
+            RegisterHistoriographicalDesignation("vi", "Tào Ngụy");
+            RegisterHistoriographicalDesignation("ja", "曹魏");
+            RegisterHistoriographicalDesignation("ru", "Цао Вэй");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.CaoWei;
 
         /// <inheritdoc />
         public override ReignTitleInfo<CaoWeiReignTitles> GetReignTitle(string title)
@@ -356,11 +400,18 @@ public static partial class Dynasties
         internal ShuHanInfo()
             : base("蜀汉", "Shu Han", "汉", 221, 263, [ImperialChinaPeriods.ThreeKingdoms])
         {
-            RegisterHistoriographicalDesignation("mn", "Шу Хань");
-            RegisterHistoriographicalDesignation("ru", "Шу Хань");
-            RegisterHistoriographicalDesignation("ja", "蜀漢");
             RegisterHistoriographicalDesignation("ko", "촉한");
+            RegisterHistoriographicalDesignation("mn", "Шу Хань");
+            RegisterHistoriographicalDesignation("th", "จ๊กก๊ก");
+            RegisterHistoriographicalDesignation("vi", "Thục Hán");
+            RegisterHistoriographicalDesignation("ja", "蜀漢");
+            RegisterHistoriographicalDesignation("ru", "Шу Хань");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.ShuHan;
 
         /// <inheritdoc />
         public override ReignTitleInfo<ShuHanReignTitles> GetReignTitle(string title)
@@ -400,11 +451,18 @@ public static partial class Dynasties
         internal EasternWuInfo()
             : base("东吴", "Eastern Wu", "吴", 222, 280, [ImperialChinaPeriods.ThreeKingdoms])
         {
-            RegisterHistoriographicalDesignation("mn", "Зүүн У");
-            RegisterHistoriographicalDesignation("ru", "Восточное У");
-            RegisterHistoriographicalDesignation("ja", "東呉");
             RegisterHistoriographicalDesignation("ko", "동오");
+            RegisterHistoriographicalDesignation("mn", "Зүүн У");
+            RegisterHistoriographicalDesignation("th", "ง่อก๊ก");
+            RegisterHistoriographicalDesignation("vi", "Đông Ngô");
+            RegisterHistoriographicalDesignation("ja", "東呉");
+            RegisterHistoriographicalDesignation("ru", "Восточное У");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.EasternWu;
 
         /// <inheritdoc />
         public override ReignTitleInfo<EasternWuReignTitles> GetReignTitle(string title)
@@ -470,10 +528,18 @@ public static partial class Dynasties
         internal WesternJinInfo()
             : base("西晋", "Western Jin", "晋", 265, 316, [ImperialChinaPeriods.Jin])
         {
-            RegisterHistoriographicalDesignation("mn", "Баруун Жинь");
-            RegisterHistoriographicalDesignation("ru", "Западная Цзинь");
             RegisterHistoriographicalDesignation("ko", "서진");
+            RegisterHistoriographicalDesignation("mn", "Баруун Жинь");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์จิ้นตะวันตก");
+            RegisterHistoriographicalDesignation("vi", "Tây Tấn");
+            RegisterHistoriographicalDesignation("ja", "西晋");
+            RegisterHistoriographicalDesignation("ru", "Западная Цзинь");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.WesternJin;
 
         /// <inheritdoc />
         public override ReignTitleInfo<WesternJinReignTitles> GetReignTitle(string title)
@@ -535,11 +601,18 @@ public static partial class Dynasties
         internal EasternJinInfo()
             : base("东晋", "Eastern Jin", "晋", 317, 420, [ImperialChinaPeriods.Jin])
         {
-            RegisterHistoriographicalDesignation("mn", "Зүүн Жинь");
-            RegisterHistoriographicalDesignation("ru", "Восточная Цзинь");
-            RegisterHistoriographicalDesignation("ja", "東晋");
             RegisterHistoriographicalDesignation("ko", "동진");
+            RegisterHistoriographicalDesignation("mn", "Зүүн Жинь");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์จิ้นตะวันออก");
+            RegisterHistoriographicalDesignation("vi", "Đông Tấn");
+            RegisterHistoriographicalDesignation("ja", "東晋");
+            RegisterHistoriographicalDesignation("ru", "Восточная Цзинь");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.EasternJin;
 
         /// <inheritdoc />
         public override ReignTitleInfo<EasternJinReignTitles> GetReignTitle(string title)
@@ -607,7 +680,18 @@ public static partial class Dynasties
         internal FormerLiangInfo()
             : base("前凉", "Former Liang", "凉", 320, 376, [ImperialChinaPeriods.Jin])
         {
+            RegisterHistoriographicalDesignation("ko", "전량");
+            RegisterHistoriographicalDesignation("mn", "Түрүү Лян");
+            RegisterHistoriographicalDesignation("th", "เฉียนเหลียง");
+            RegisterHistoriographicalDesignation("vi", "Tiền Lương");
+            RegisterHistoriographicalDesignation("ja", "前涼");
+            RegisterHistoriographicalDesignation("ru", "Ранняя Лян");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.FormerLiang;
 
         /// <inheritdoc />
         public override ReignTitleInfo<FormerLiangReignTitles> GetReignTitle(string title)
@@ -643,7 +727,18 @@ public static partial class Dynasties
         internal LaterLiangInfo()
             : base("后凉", "Later Liang", "凉", 386, 403, [ImperialChinaPeriods.Jin])
         {
+            RegisterHistoriographicalDesignation("ko", "후량");
+            RegisterHistoriographicalDesignation("mn", "Хожуу Лян");
+            RegisterHistoriographicalDesignation("th", "โฮ่วเหลียง");
+            RegisterHistoriographicalDesignation("vi", "Hậu Lương");
+            RegisterHistoriographicalDesignation("ja", "後涼");
+            RegisterHistoriographicalDesignation("ru", "Поздняя Лян");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.LaterLiangOfSixteenKingdoms;
 
         /// <inheritdoc />
         public override ReignTitleInfo<LaterLiangReignTitles> GetReignTitle(string title)
@@ -681,7 +776,18 @@ public static partial class Dynasties
         internal SouthernLiangInfo()
             : base("南凉", "Southern Liang", "凉", 397, 414, [ImperialChinaPeriods.Jin])
         {
+            RegisterHistoriographicalDesignation("ko", "남량");
+            RegisterHistoriographicalDesignation("mn", "Өмнөд Лян");
+            RegisterHistoriographicalDesignation("th", "หนันเหลียง");
+            RegisterHistoriographicalDesignation("vi", "Nam Lương");
+            RegisterHistoriographicalDesignation("ja", "南涼");
+            RegisterHistoriographicalDesignation("ru", "Южная Лян");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.SouthernLiang;
 
         /// <inheritdoc />
         public override ReignTitleInfo<SouthernLiangReignTitles> GetReignTitle(string title)
@@ -719,7 +825,18 @@ public static partial class Dynasties
         internal WesternLiangInfo()
             : base("西凉", "Western Liang", "凉", 400, 421, [ImperialChinaPeriods.Jin])
         {
+            RegisterHistoriographicalDesignation("ko", "서량");
+            RegisterHistoriographicalDesignation("mn", "Баруун Лян");
+            RegisterHistoriographicalDesignation("th", "ซีเหลียง");
+            RegisterHistoriographicalDesignation("vi", "Tây Lương");
+            RegisterHistoriographicalDesignation("ja", "西涼");
+            RegisterHistoriographicalDesignation("ru", "Западная Лян");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.WesternLiang;
 
         /// <inheritdoc />
         public override ReignTitleInfo<WesternLiangReignTitles> GetReignTitle(string title)
@@ -755,7 +872,18 @@ public static partial class Dynasties
         internal NorthernLiangInfo()
             : base("北凉", "Northern Liang", "凉", 397, 439, [ImperialChinaPeriods.Jin])
         {
+            RegisterHistoriographicalDesignation("ko", "북량");
+            RegisterHistoriographicalDesignation("mn", "Умард Лян");
+            RegisterHistoriographicalDesignation("th", "เป่ยเหลียง");
+            RegisterHistoriographicalDesignation("vi", "Bắc Lương");
+            RegisterHistoriographicalDesignation("ja", "北涼");
+            RegisterHistoriographicalDesignation("ru", "Северная Лян");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.NorthernLiang;
 
         /// <inheritdoc />
         public override ReignTitleInfo<NorthernLiangReignTitles> GetReignTitle(string title)
@@ -801,7 +929,18 @@ public static partial class Dynasties
         internal FormerYanInfo()
             : base("前燕", "Former Yan", "燕", 337, 370, [ImperialChinaPeriods.Jin])
         {
+            RegisterHistoriographicalDesignation("ko", "전연");
+            RegisterHistoriographicalDesignation("mn", "Түрүү Янь");
+            RegisterHistoriographicalDesignation("th", "เฉียนเอี้ยน");
+            RegisterHistoriographicalDesignation("vi", "Tiền Yên");
+            RegisterHistoriographicalDesignation("ja", "前燕");
+            RegisterHistoriographicalDesignation("ru", "Ранняя Янь");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.FormerYan;
 
         /// <inheritdoc />
         public override ReignTitleInfo<FormerYanReignTitles> GetReignTitle(string title)
@@ -837,7 +976,18 @@ public static partial class Dynasties
         internal LaterYanInfo()
             : base("后燕", "Later Yan", "燕", 384, 407, [ImperialChinaPeriods.Jin])
         {
+            RegisterHistoriographicalDesignation("ko", "후연");
+            RegisterHistoriographicalDesignation("mn", "Хожуу Янь");
+            RegisterHistoriographicalDesignation("th", "โฮ่วเอี้ยน");
+            RegisterHistoriographicalDesignation("vi", "Hậu Yên");
+            RegisterHistoriographicalDesignation("ja", "後燕");
+            RegisterHistoriographicalDesignation("ru", "Поздняя Янь");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.LaterYan;
 
         /// <inheritdoc />
         public override ReignTitleInfo<LaterYanReignTitles> GetReignTitle(string title)
@@ -881,7 +1031,18 @@ public static partial class Dynasties
         internal SouthernYanInfo()
             : base("南燕", "Southern Yan", "燕", 398, 410, [ImperialChinaPeriods.Jin])
         {
+            RegisterHistoriographicalDesignation("ko", "남연");
+            RegisterHistoriographicalDesignation("mn", "Өмнөд Янь");
+            RegisterHistoriographicalDesignation("th", "หนันเอี้ยน");
+            RegisterHistoriographicalDesignation("vi", "Nam Yên");
+            RegisterHistoriographicalDesignation("ja", "南燕");
+            RegisterHistoriographicalDesignation("ru", "Южная Янь");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.SouthernYan;
 
         /// <inheritdoc />
         public override ReignTitleInfo<SouthernYanReignTitles> GetReignTitle(string title)
@@ -917,7 +1078,18 @@ public static partial class Dynasties
         internal NorthernYanInfo()
             : base("北燕", "Northern Yan", "燕", 407, 436, [ImperialChinaPeriods.Jin])
         {
+            RegisterHistoriographicalDesignation("ko", "북연");
+            RegisterHistoriographicalDesignation("mn", "Умард Янь");
+            RegisterHistoriographicalDesignation("th", "เป่ยเอี้ยน");
+            RegisterHistoriographicalDesignation("vi", "Bắc Yên");
+            RegisterHistoriographicalDesignation("ja", "北燕");
+            RegisterHistoriographicalDesignation("ru", "Северная Янь");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.NorthernYan;
 
         /// <inheritdoc />
         public override ReignTitleInfo<NorthernYanReignTitles> GetReignTitle(string title)
@@ -953,7 +1125,18 @@ public static partial class Dynasties
         internal FormerQinInfo()
             : base("前秦", "Former Qin", "秦", 351, 394, [ImperialChinaPeriods.Jin])
         {
+            RegisterHistoriographicalDesignation("ko", "전진");
+            RegisterHistoriographicalDesignation("mn", "Түрүү Цинь");
+            RegisterHistoriographicalDesignation("th", "เฉียนฉิน");
+            RegisterHistoriographicalDesignation("vi", "Tiền Tần");
+            RegisterHistoriographicalDesignation("ja", "前秦");
+            RegisterHistoriographicalDesignation("ru", "Ранняя Цинь");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.FormerQin;
 
         /// <inheritdoc />
         public override ReignTitleInfo<FormerQinReignTitles> GetReignTitle(string title)
@@ -999,7 +1182,18 @@ public static partial class Dynasties
         internal LaterQinInfo()
             : base("后秦", "Later Qin", "秦", 384, 417, [ImperialChinaPeriods.Jin])
         {
+            RegisterHistoriographicalDesignation("ko", "후진");
+            RegisterHistoriographicalDesignation("mn", "Хожуу Цинь");
+            RegisterHistoriographicalDesignation("th", "โฮ่วฉิน");
+            RegisterHistoriographicalDesignation("vi", "Hậu Tần");
+            RegisterHistoriographicalDesignation("ja", "後秦");
+            RegisterHistoriographicalDesignation("ru", "Поздняя Цинь");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.LaterQin;
 
         /// <inheritdoc />
         public override ReignTitleInfo<LaterQinReignTitles> GetReignTitle(string title)
@@ -1039,7 +1233,18 @@ public static partial class Dynasties
         internal WesternQinInfo()
             : base("西秦", "Western Qin", "秦", 385, 431, [ImperialChinaPeriods.Jin])
         {
+            RegisterHistoriographicalDesignation("ko", "서진");
+            RegisterHistoriographicalDesignation("mn", "Баруун Цинь");
+            RegisterHistoriographicalDesignation("th", "ซีฉิน");
+            RegisterHistoriographicalDesignation("vi", "Tây Tần");
+            RegisterHistoriographicalDesignation("ja", "西秦");
+            RegisterHistoriographicalDesignation("ru", "Западная Цинь");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.WesternQin;
 
         /// <inheritdoc />
         public override ReignTitleInfo<WesternQinReignTitles> GetReignTitle(string title)
@@ -1081,7 +1286,18 @@ public static partial class Dynasties
         internal FormerZhaoInfo()
             : base("前赵", "Former Zhao", "赵", 304, 329, [ImperialChinaPeriods.Jin])
         {
+            RegisterHistoriographicalDesignation("ko", "전조");
+            RegisterHistoriographicalDesignation("mn", "Хань Жао");
+            RegisterHistoriographicalDesignation("th", "ฮั่นเจ้า");
+            RegisterHistoriographicalDesignation("vi", "Tiền Triệu");
+            RegisterHistoriographicalDesignation("ja", "前趙");
+            RegisterHistoriographicalDesignation("ru", "Ранняя Чжао");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.FormerZhao;
 
         /// <inheritdoc />
         public override ReignTitleInfo<FormerZhaoReignTitles> GetReignTitle(string title)
@@ -1129,7 +1345,18 @@ public static partial class Dynasties
         internal LaterZhaoInfo()
             : base("后赵", "Later Zhao", "赵", 319, 351, [ImperialChinaPeriods.Jin])
         {
+            RegisterHistoriographicalDesignation("ko", "후조");
+            RegisterHistoriographicalDesignation("mn", "Хожуу Жао");
+            RegisterHistoriographicalDesignation("th", "สือเจ้า");
+            RegisterHistoriographicalDesignation("vi", "Hậu Triệu");
+            RegisterHistoriographicalDesignation("ja", "後趙");
+            RegisterHistoriographicalDesignation("ru", "Поздняя Чжао");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.LaterZhao;
 
         /// <inheritdoc />
         public override ReignTitleInfo<LaterZhaoReignTitles> GetReignTitle(string title)
@@ -1173,7 +1400,18 @@ public static partial class Dynasties
         internal ChengHanInfo()
             : base("成汉", "Cheng Han", "汉", 304, 347, [ImperialChinaPeriods.Jin])
         {
+            RegisterHistoriographicalDesignation("ko", "성한");
+            RegisterHistoriographicalDesignation("mn", "Чэн Хань");
+            RegisterHistoriographicalDesignation("th", "เฉิงฮั่น");
+            RegisterHistoriographicalDesignation("vi", "Thành Hán");
+            RegisterHistoriographicalDesignation("ja", "成漢");
+            RegisterHistoriographicalDesignation("ru", "Чэн Хань");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.ChengHan;
 
         /// <inheritdoc />
         public override ReignTitleInfo<ChengHanReignTitles> GetReignTitle(string title)
@@ -1219,7 +1457,18 @@ public static partial class Dynasties
         internal XiaOfSixteenKingdomsInfo()
             : base("胡夏", "Helian Xia", "夏", 407, 431, [ImperialChinaPeriods.Jin])
         {
+            RegisterHistoriographicalDesignation("ko", "호하");
+            RegisterHistoriographicalDesignation("mn", "Хэлянь Ся");
+            RegisterHistoriographicalDesignation("th", "หูเซี่ย");
+            RegisterHistoriographicalDesignation("vi", "Hồ Hạ");
+            RegisterHistoriographicalDesignation("ja", "胡夏");
+            RegisterHistoriographicalDesignation("ru", "Ся Хэлянь");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.HelianXia;
 
         /// <inheritdoc />
         public override ReignTitleInfo<XiaOfSixteenKingdomsReignTitles> GetReignTitle(string title)
@@ -1261,7 +1510,18 @@ public static partial class Dynasties
         internal LiuSongInfo()
             : base("刘宋", "Liu Song", "宋", 420, 479, [ImperialChinaPeriods.NorthernAndSouthern])
         {
+            RegisterHistoriographicalDesignation("ko", "유송");
+            RegisterHistoriographicalDesignation("mn", "Лю Сүн");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์หลิวซ่ง");
+            RegisterHistoriographicalDesignation("vi", "Lưu Tống");
+            RegisterHistoriographicalDesignation("ja", "劉宋");
+            RegisterHistoriographicalDesignation("ru", "Лю Сун");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.LiuSong;
 
         /// <inheritdoc />
         public override ReignTitleInfo<LiuSongReignTitles> GetReignTitle(string title)
@@ -1315,7 +1575,18 @@ public static partial class Dynasties
         internal SouthernQiInfo()
             : base("南齐", "Southern Qi", "齐", 479, 502, [ImperialChinaPeriods.NorthernAndSouthern])
         {
+            RegisterHistoriographicalDesignation("ko", "남제");
+            RegisterHistoriographicalDesignation("mn", "Өмнөд Ци");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์ฉีใต้");
+            RegisterHistoriographicalDesignation("vi", "Nam Tề");
+            RegisterHistoriographicalDesignation("ja", "南斉");
+            RegisterHistoriographicalDesignation("ru", "Южная Ци");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.SouthernQi;
 
         /// <inheritdoc />
         public override ReignTitleInfo<SouthernQiReignTitles> GetReignTitle(string title)
@@ -1361,7 +1632,18 @@ public static partial class Dynasties
         internal LiangInfo()
             : base("梁", "Liang", "梁", 502, 557, [ImperialChinaPeriods.NorthernAndSouthern])
         {
+            RegisterHistoriographicalDesignation("ko", "양나라");
+            RegisterHistoriographicalDesignation("mn", "Лян улс");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์เหลียง");
+            RegisterHistoriographicalDesignation("vi", "Nhà Lương");
+            RegisterHistoriographicalDesignation("ja", "梁");
+            RegisterHistoriographicalDesignation("ru", "Лян");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.Liang;
 
         /// <inheritdoc />
         public override ReignTitleInfo<LiangReignTitles> GetReignTitle(string title)
@@ -1419,7 +1701,18 @@ public static partial class Dynasties
         internal ChenInfo()
             : base("陈", "Chen", "陈", 557, 589, [ImperialChinaPeriods.NorthernAndSouthern])
         {
+            RegisterHistoriographicalDesignation("ko", "진나라");
+            RegisterHistoriographicalDesignation("mn", "Чэнь улс");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์เฉิน");
+            RegisterHistoriographicalDesignation("vi", "Nhà Trần");
+            RegisterHistoriographicalDesignation("ja", "陳");
+            RegisterHistoriographicalDesignation("ru", "Чэнь");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.Chen;
 
         /// <inheritdoc />
         public override ReignTitleInfo<ChenReignTitles> GetReignTitle(string title)
@@ -1463,7 +1756,18 @@ public static partial class Dynasties
         internal NorthernWeiInfo()
             : base("北魏", "Northern Wei", "魏", 386, 534, [ImperialChinaPeriods.Jin, ImperialChinaPeriods.NorthernAndSouthern])
         {
+            RegisterHistoriographicalDesignation("ko", "북위");
+            RegisterHistoriographicalDesignation("mn", "Умард Вэй");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์เว่ย์เหนือ");
+            RegisterHistoriographicalDesignation("vi", "Bắc Ngụy");
+            RegisterHistoriographicalDesignation("ja", "北魏");
+            RegisterHistoriographicalDesignation("ru", "Северная Вэй");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.NorthernWei;
 
         /// <inheritdoc />
         public override ReignTitleInfo<NorthernWeiReignTitles> GetReignTitle(string title)
@@ -1570,7 +1874,18 @@ public static partial class Dynasties
         internal EasternWeiInfo()
             : base("东魏", "Eastern Wei", "魏", 534, 550, [ImperialChinaPeriods.NorthernAndSouthern])
         {
+            RegisterHistoriographicalDesignation("ko", "동위");
+            RegisterHistoriographicalDesignation("mn", "Зүүн Вэй");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์เว่ย์ตะวันออก");
+            RegisterHistoriographicalDesignation("vi", "Đông Ngụy");
+            RegisterHistoriographicalDesignation("ja", "東魏");
+            RegisterHistoriographicalDesignation("ru", "Восточная Вэй");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.EasternWei;
 
         /// <inheritdoc />
         public override ReignTitleInfo<EasternWeiReignTitles> GetReignTitle(string title)
@@ -1608,7 +1923,18 @@ public static partial class Dynasties
         internal WesternWeiInfo()
             : base("西魏", "Western Wei", "魏", 535, 557, [ImperialChinaPeriods.NorthernAndSouthern])
         {
+            RegisterHistoriographicalDesignation("ko", "서위");
+            RegisterHistoriographicalDesignation("mn", "Баруун Вэй");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์เว่ย์ตะวันตก");
+            RegisterHistoriographicalDesignation("vi", "Tây Ngụy");
+            RegisterHistoriographicalDesignation("ja", "西魏");
+            RegisterHistoriographicalDesignation("ru", "Западная Вэй");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.WesternWei;
 
         /// <inheritdoc />
         public override ReignTitleInfo<WesternWeiReignTitles> GetReignTitle(string title)
@@ -1640,7 +1966,18 @@ public static partial class Dynasties
         internal NorthernQiInfo()
             : base("北齐", "Northern Qi", "齐", 550, 577, [ImperialChinaPeriods.NorthernAndSouthern])
         {
+            RegisterHistoriographicalDesignation("ko", "북제");
+            RegisterHistoriographicalDesignation("mn", "Умард Ци");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์ฉีเหนือ");
+            RegisterHistoriographicalDesignation("vi", "Bắc Tề");
+            RegisterHistoriographicalDesignation("ja", "北斉");
+            RegisterHistoriographicalDesignation("ru", "Северная Ци");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.NorthernQi;
 
         /// <inheritdoc />
         public override ReignTitleInfo<NorthernQiReignTitles> GetReignTitle(string title)
@@ -1688,7 +2025,18 @@ public static partial class Dynasties
         internal NorthernZhouInfo()
             : base("北周", "Northern Zhou", "周", 557, 581, [ImperialChinaPeriods.NorthernAndSouthern])
         {
+            RegisterHistoriographicalDesignation("ko", "북주");
+            RegisterHistoriographicalDesignation("mn", "Умард Жоу");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์โจวเหนือ");
+            RegisterHistoriographicalDesignation("vi", "Bắc Chu");
+            RegisterHistoriographicalDesignation("ja", "北周");
+            RegisterHistoriographicalDesignation("ru", "Северная Чжоу");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.NorthernZhou;
 
         /// <inheritdoc />
         public override ReignTitleInfo<NorthernZhouReignTitles> GetReignTitle(string title)
@@ -1732,10 +2080,18 @@ public static partial class Dynasties
         internal SuiInfo()
             : base("隋", "Sui", "隋", 581, 618, [ImperialChinaPeriods.Sui])
         {
-            RegisterHistoriographicalDesignation("mn", "Сүй");
-            RegisterHistoriographicalDesignation("ru", "Суй");
             RegisterHistoriographicalDesignation("ko", "수나라");
+            RegisterHistoriographicalDesignation("mn", "Сүй");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์สุย");
+            RegisterHistoriographicalDesignation("vi", "Nhà Tùy");
+            RegisterHistoriographicalDesignation("ja", "隋");
+            RegisterHistoriographicalDesignation("ru", "Суй");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.Sui;
 
         /// <inheritdoc />
         public override ReignTitleInfo<SuiReignTitles> GetReignTitle(string title)
@@ -1773,10 +2129,18 @@ public static partial class Dynasties
         internal TangInfo()
             : base("唐", "Tang", "唐", 618, 907, [ImperialChinaPeriods.Tang])
         {
-            RegisterHistoriographicalDesignation("mn", "Тан");
-            RegisterHistoriographicalDesignation("ru", "Тан");
             RegisterHistoriographicalDesignation("ko", "당나라");
+            RegisterHistoriographicalDesignation("mn", "Тан");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์ถัง");
+            RegisterHistoriographicalDesignation("vi", "Nhà Đường");
+            RegisterHistoriographicalDesignation("ja", "唐");
+            RegisterHistoriographicalDesignation("ru", "Тан");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.Tang;
 
         /// <inheritdoc />
         public override ReignTitleInfo<TangReignTitles> GetReignTitle(string title)
@@ -1954,7 +2318,18 @@ public static partial class Dynasties
         internal WuZhouInfo()
             : base("武周", "Wu Zhou", "周", 690, 705, [ImperialChinaPeriods.Tang])
         {
+            RegisterHistoriographicalDesignation("ko", "무주");
+            RegisterHistoriographicalDesignation("mn", "У Жоу");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์อู่โจว");
+            RegisterHistoriographicalDesignation("vi", "Võ Chu");
+            RegisterHistoriographicalDesignation("ja", "武周");
+            RegisterHistoriographicalDesignation("ru", "У Чжоу");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.WuZhou;
 
         /// <inheritdoc />
         public override ReignTitleInfo<TangReignTitles> GetReignTitle(string title)
@@ -2132,7 +2507,18 @@ public static partial class Dynasties
         internal LaterLiangOfFiveDynastiesInfo()
             : base("后梁", "Later Liang", "梁", 907, 923, [ImperialChinaPeriods.FiveDynastiesAndTenKingdoms])
         {
+            RegisterHistoriographicalDesignation("ko", "후량");
+            RegisterHistoriographicalDesignation("mn", "Хожуу Лян");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์เหลียงยุคหลัง");
+            RegisterHistoriographicalDesignation("vi", "Hậu Lương");
+            RegisterHistoriographicalDesignation("ja", "後梁");
+            RegisterHistoriographicalDesignation("ru", "Поздняя Лян");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.LaterLiang;
 
         /// <inheritdoc />
         public override ReignTitleInfo<LaterLiangOfFiveDynastiesReignTitles> GetReignTitle(string title)
@@ -2172,7 +2558,18 @@ public static partial class Dynasties
         internal LaterTangInfo()
             : base("后唐", "Later Tang", "唐", 923, 936, [ImperialChinaPeriods.FiveDynastiesAndTenKingdoms])
         {
+            RegisterHistoriographicalDesignation("ko", "후당");
+            RegisterHistoriographicalDesignation("mn", "Хожуу Тан");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์ถังยุคหลัง");
+            RegisterHistoriographicalDesignation("vi", "Hậu Đường");
+            RegisterHistoriographicalDesignation("ja", "後唐");
+            RegisterHistoriographicalDesignation("ru", "Поздняя Тан");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.LaterTang;
 
         /// <inheritdoc />
         public override ReignTitleInfo<LaterTangReignTitles> GetReignTitle(string title)
@@ -2212,7 +2609,18 @@ public static partial class Dynasties
         internal LaterJinOfFiveDynastiesInfo()
             : base("后晋", "Later Jin", "晋", 936, 947, [ImperialChinaPeriods.FiveDynastiesAndTenKingdoms])
         {
+            RegisterHistoriographicalDesignation("ko", "후진");
+            RegisterHistoriographicalDesignation("mn", "Хожуу Жинь");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์จิ้นยุคหลัง");
+            RegisterHistoriographicalDesignation("vi", "Hậu Tấn");
+            RegisterHistoriographicalDesignation("ja", "後晋");
+            RegisterHistoriographicalDesignation("ru", "Поздняя Цзинь");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.LaterJinOfFiveDynasties;
 
         /// <inheritdoc />
         public override ReignTitleInfo<LaterJinOfFiveDynastiesReignTitles> GetReignTitle(string title)
@@ -2246,7 +2654,18 @@ public static partial class Dynasties
         internal LaterHanInfo()
             : base("后汉", "Later Han", "汉", 947, 951, [ImperialChinaPeriods.FiveDynastiesAndTenKingdoms])
         {
+            RegisterHistoriographicalDesignation("ko", "후한");
+            RegisterHistoriographicalDesignation("mn", "Хожуу Хань");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์ฮั่นยุคหลัง");
+            RegisterHistoriographicalDesignation("vi", "Hậu Hán");
+            RegisterHistoriographicalDesignation("ja", "後漢");
+            RegisterHistoriographicalDesignation("ru", "Поздняя Хань");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.LaterHan;
 
         /// <inheritdoc />
         public override ReignTitleInfo<LaterHanReignTitles> GetReignTitle(string title)
@@ -2280,7 +2699,18 @@ public static partial class Dynasties
         internal LaterZhouInfo()
             : base("后周", "Later Zhou", "周", 951, 960, [ImperialChinaPeriods.FiveDynastiesAndTenKingdoms])
         {
+            RegisterHistoriographicalDesignation("ko", "후주");
+            RegisterHistoriographicalDesignation("mn", "Хожуу Жоу");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์โจวยุคหลัง");
+            RegisterHistoriographicalDesignation("vi", "Hậu Chu");
+            RegisterHistoriographicalDesignation("ja", "後周");
+            RegisterHistoriographicalDesignation("ru", "Поздняя Чжоу");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.LaterZhou;
 
         /// <inheritdoc />
         public override ReignTitleInfo<LaterZhouReignTitles> GetReignTitle(string title)
@@ -2314,7 +2744,18 @@ public static partial class Dynasties
         internal WuOfTenKingdomsInfo()
             : base("杨吴", "Yang Wu", "吴", 902, 937, [ImperialChinaPeriods.FiveDynastiesAndTenKingdoms])
         {
+            RegisterHistoriographicalDesignation("ko", "양오");
+            RegisterHistoriographicalDesignation("mn", "Ян У");
+            RegisterHistoriographicalDesignation("th", "อู๋ใต้");
+            RegisterHistoriographicalDesignation("vi", "Dương Ngô");
+            RegisterHistoriographicalDesignation("ja", "楊呉");
+            RegisterHistoriographicalDesignation("ru", "Ян У");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.YangWu;
 
         /// <inheritdoc />
         public override ReignTitleInfo<WuOfTenKingdomsReignTitles> GetReignTitle(string title)
@@ -2356,7 +2797,18 @@ public static partial class Dynasties
         internal SouthernTangInfo()
             : base("南唐", "Southern Tang", "唐", 937, 975, [ImperialChinaPeriods.FiveDynastiesAndTenKingdoms])
         {
+            RegisterHistoriographicalDesignation("ko", "남당");
+            RegisterHistoriographicalDesignation("mn", "Өмнөд Тан");
+            RegisterHistoriographicalDesignation("th", "ถังใต้");
+            RegisterHistoriographicalDesignation("vi", "Nam Đường");
+            RegisterHistoriographicalDesignation("ja", "南唐");
+            RegisterHistoriographicalDesignation("ru", "Южная Тан");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.SouthernTang;
 
         /// <inheritdoc />
         public override ReignTitleInfo<SouthernTangReignTitles> GetReignTitle(string title)
@@ -2394,7 +2846,18 @@ public static partial class Dynasties
         internal FormerShuInfo()
             : base("前蜀", "Former Shu", "蜀", 907, 925, [ImperialChinaPeriods.FiveDynastiesAndTenKingdoms])
         {
+            RegisterHistoriographicalDesignation("ko", "전촉");
+            RegisterHistoriographicalDesignation("mn", "Түрүү Шу");
+            RegisterHistoriographicalDesignation("th", "เฉียนสู่");
+            RegisterHistoriographicalDesignation("vi", "Tiền Thục");
+            RegisterHistoriographicalDesignation("ja", "前蜀");
+            RegisterHistoriographicalDesignation("ru", "Ранняя Шу");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.FormerShu;
 
         /// <inheritdoc />
         public override ReignTitleInfo<FormerShuReignTitles> GetReignTitle(string title)
@@ -2438,7 +2901,18 @@ public static partial class Dynasties
         internal LaterShuInfo()
             : base("后蜀", "Later Shu", "蜀", 934, 965, [ImperialChinaPeriods.FiveDynastiesAndTenKingdoms])
         {
+            RegisterHistoriographicalDesignation("ko", "후촉");
+            RegisterHistoriographicalDesignation("mn", "Хожуу Шу");
+            RegisterHistoriographicalDesignation("th", "โฮ่วสู่");
+            RegisterHistoriographicalDesignation("vi", "Hậu Thục");
+            RegisterHistoriographicalDesignation("ja", "後蜀");
+            RegisterHistoriographicalDesignation("ru", "Поздняя Шу");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.LaterShu;
 
         /// <inheritdoc />
         public override ReignTitleInfo<LaterShuReignTitles> GetReignTitle(string title)
@@ -2472,7 +2946,18 @@ public static partial class Dynasties
         internal WuyueInfo()
             : base("吴越", "Wuyue", "吴越", 907, 978, [ImperialChinaPeriods.FiveDynastiesAndTenKingdoms])
         {
+            RegisterHistoriographicalDesignation("ko", "오월");
+            RegisterHistoriographicalDesignation("mn", "Уюэ");
+            RegisterHistoriographicalDesignation("th", "อู๋เยฺว่");
+            RegisterHistoriographicalDesignation("vi", "Ngô Việt");
+            RegisterHistoriographicalDesignation("ja", "呉越");
+            RegisterHistoriographicalDesignation("ru", "У Юэ");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.Wuyue;
 
         /// <inheritdoc />
         public override ReignTitleInfo<WuyueReignTitles> GetReignTitle(string title)
@@ -2508,7 +2993,18 @@ public static partial class Dynasties
         internal MinInfo()
             : base("闽", "Min", "闽", 909, 945, [ImperialChinaPeriods.FiveDynastiesAndTenKingdoms])
         {
+            RegisterHistoriographicalDesignation("ko", "민");
+            RegisterHistoriographicalDesignation("mn", "Минь улс");
+            RegisterHistoriographicalDesignation("th", "หมิ่น");
+            RegisterHistoriographicalDesignation("vi", "Mân");
+            RegisterHistoriographicalDesignation("ja", "閩");
+            RegisterHistoriographicalDesignation("ru", "Минь");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.Min;
 
         /// <inheritdoc />
         public override ReignTitleInfo<MinReignTitles> GetReignTitle(string title)
@@ -2548,7 +3044,18 @@ public static partial class Dynasties
         internal SouthernChuInfo()
             : base("马楚", "Ma Chu", "楚", 907, 951, [ImperialChinaPeriods.FiveDynastiesAndTenKingdoms])
         {
+            RegisterHistoriographicalDesignation("ko", "마초");
+            RegisterHistoriographicalDesignation("mn", "Ма Чу");
+            RegisterHistoriographicalDesignation("th", "ฉู่ใต้");
+            RegisterHistoriographicalDesignation("vi", "Mã Sở");
+            RegisterHistoriographicalDesignation("ja", "馬楚");
+            RegisterHistoriographicalDesignation("ru", "Ма Чу");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.Chu;
 
         /// <inheritdoc />
         public override ReignTitleInfo<SouthernChuReignTitles> GetReignTitle(string title)
@@ -2580,7 +3087,18 @@ public static partial class Dynasties
         internal SouthernHanInfo()
             : base("南汉", "Southern Han", "汉", 917, 971, [ImperialChinaPeriods.FiveDynastiesAndTenKingdoms])
         {
+            RegisterHistoriographicalDesignation("ko", "남한");
+            RegisterHistoriographicalDesignation("mn", "Өмнөд Хань");
+            RegisterHistoriographicalDesignation("th", "ฮั่นใต้");
+            RegisterHistoriographicalDesignation("vi", "Nam Hán");
+            RegisterHistoriographicalDesignation("ja", "南漢");
+            RegisterHistoriographicalDesignation("ru", "Южная Хань");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.SouthernHan;
 
         /// <inheritdoc />
         public override ReignTitleInfo<SouthernHanReignTitles> GetReignTitle(string title)
@@ -2624,7 +3142,18 @@ public static partial class Dynasties
         internal JingnanInfo()
             : base("荆南", "Jingnan", "南平", 924, 963, [ImperialChinaPeriods.FiveDynastiesAndTenKingdoms])
         {
+            RegisterHistoriographicalDesignation("ko", "형남");
+            RegisterHistoriographicalDesignation("mn", "Жиннан");
+            RegisterHistoriographicalDesignation("th", "จิงหนาน");
+            RegisterHistoriographicalDesignation("vi", "Kinh Nam");
+            RegisterHistoriographicalDesignation("ja", "荊南");
+            RegisterHistoriographicalDesignation("ru", "Цзиннань");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.Jingnan;
 
         /// <inheritdoc />
         public override ReignTitleInfo<JingnanReignTitles> GetReignTitle(string title)
@@ -2656,7 +3185,18 @@ public static partial class Dynasties
         internal NorthernHanInfo()
             : base("北汉", "Northern Han", "汉", 951, 979, [ImperialChinaPeriods.FiveDynastiesAndTenKingdoms])
         {
+            RegisterHistoriographicalDesignation("ko", "북한");
+            RegisterHistoriographicalDesignation("mn", "Умард Хань");
+            RegisterHistoriographicalDesignation("th", "ฮั่นเหนือ");
+            RegisterHistoriographicalDesignation("vi", "Bắc Hán");
+            RegisterHistoriographicalDesignation("ja", "北漢");
+            RegisterHistoriographicalDesignation("ru", "Северная Хань");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.NorthernHan;
 
         /// <inheritdoc />
         public override ReignTitleInfo<NorthernHanReignTitles> GetReignTitle(string title)
@@ -2690,10 +3230,18 @@ public static partial class Dynasties
         internal NorthernSongInfo()
             : base("北宋", "Northern Song", "宋", 960, 1127, [ImperialChinaPeriods.SongAndContemporaries])
         {
-            RegisterHistoriographicalDesignation("mn", "Умард Сүн");
-            RegisterHistoriographicalDesignation("ru", "Северная Сун");
             RegisterHistoriographicalDesignation("ko", "북송");
+            RegisterHistoriographicalDesignation("mn", "Умард Сүн");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์ซ่งเหนือ");
+            RegisterHistoriographicalDesignation("vi", "Bắc Tống");
+            RegisterHistoriographicalDesignation("ja", "北宋");
+            RegisterHistoriographicalDesignation("ru", "Северная Сун");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.NorthernSong;
 
         /// <inheritdoc />
         public override ReignTitleInfo<NorthernSongReignTitles> GetReignTitle(string title)
@@ -2793,10 +3341,18 @@ public static partial class Dynasties
         internal SouthernSongInfo()
             : base("南宋", "Southern Song", "宋", 1127, 1279, [ImperialChinaPeriods.SongAndContemporaries])
         {
-            RegisterHistoriographicalDesignation("mn", "Өмнөд Сүн");
-            RegisterHistoriographicalDesignation("ru", "Южная Сун");
             RegisterHistoriographicalDesignation("ko", "남송");
+            RegisterHistoriographicalDesignation("mn", "Өмнөд Сүн");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์ซ่งใต้");
+            RegisterHistoriographicalDesignation("vi", "Nam Tống");
+            RegisterHistoriographicalDesignation("ja", "南宋");
+            RegisterHistoriographicalDesignation("ru", "Южная Сун");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.SouthernSong;
 
         /// <inheritdoc />
         public override ReignTitleInfo<SouthernSongReignTitles> GetReignTitle(string title)
@@ -2870,11 +3426,18 @@ public static partial class Dynasties
         internal LiaoInfo()
             : base("辽", "Liao", "辽", 916, 1125, [ImperialChinaPeriods.FiveDynastiesAndTenKingdoms, ImperialChinaPeriods.SongAndContemporaries])
         {
-            RegisterHistoriographicalDesignation("mn", "Хятан улс");
-            RegisterHistoriographicalDesignation("ru", "Ляо");
-            RegisterHistoriographicalDesignation("ja", "遼");
             RegisterHistoriographicalDesignation("ko", "요나라");
+            RegisterHistoriographicalDesignation("mn", "Хятан улс");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์เหลียว");
+            RegisterHistoriographicalDesignation("vi", "Nhà Liêu");
+            RegisterHistoriographicalDesignation("ja", "遼");
+            RegisterHistoriographicalDesignation("ru", "Ляо");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.Liao;
 
         /// <inheritdoc />
         public override ReignTitleInfo<LiaoReignTitles> GetReignTitle(string title)
@@ -2948,11 +3511,18 @@ public static partial class Dynasties
         internal WesternLiaoInfo()
             : base("西辽", "Western Liao", "辽", 1124, 1218, [ImperialChinaPeriods.SongAndContemporaries])
         {
-            RegisterHistoriographicalDesignation("mn", "Баруун Ляо");
-            RegisterHistoriographicalDesignation("ru", "Западное Ляо");
-            RegisterHistoriographicalDesignation("ja", "西遼");
             RegisterHistoriographicalDesignation("ko", "서요");
+            RegisterHistoriographicalDesignation("mn", "Баруун Ляо");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์เหลียวตะวันตก");
+            RegisterHistoriographicalDesignation("vi", "Tây Liêu");
+            RegisterHistoriographicalDesignation("ja", "西遼");
+            RegisterHistoriographicalDesignation("ru", "Западное Ляо");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.WesternLiao;
 
         /// <inheritdoc />
         public override ReignTitleInfo<WesternLiaoReignTitles> GetReignTitle(string title)
@@ -2994,10 +3564,18 @@ public static partial class Dynasties
         internal WesternXiaInfo()
             : base("西夏", "Western Xia", "夏", 1038, 1227, [ImperialChinaPeriods.SongAndContemporaries])
         {
-            RegisterHistoriographicalDesignation("mn", "Тангуд улс");
-            RegisterHistoriographicalDesignation("ru", "Западная Ся");
             RegisterHistoriographicalDesignation("ko", "서하");
+            RegisterHistoriographicalDesignation("mn", "Тангуд улс");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์เซี่ยตะวันตก");
+            RegisterHistoriographicalDesignation("vi", "Tây Hạ");
+            RegisterHistoriographicalDesignation("ja", "西夏");
+            RegisterHistoriographicalDesignation("ru", "Западная Ся");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.WesternXia;
 
         /// <inheritdoc />
         public override ReignTitleInfo<WesternXiaReignTitles> GetReignTitle(string title)
@@ -3088,10 +3666,18 @@ public static partial class Dynasties
         internal JinInfo()
             : base("金", "Jin", "金", 1115, 1234, [ImperialChinaPeriods.SongAndContemporaries])
         {
-            RegisterHistoriographicalDesignation("mn", "Алтан улс");
-            RegisterHistoriographicalDesignation("ru", "Цзинь");
             RegisterHistoriographicalDesignation("ko", "금나라");
+            RegisterHistoriographicalDesignation("mn", "Алтан улс");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์จิน");
+            RegisterHistoriographicalDesignation("vi", "Nhà Kim");
+            RegisterHistoriographicalDesignation("ja", "金");
+            RegisterHistoriographicalDesignation("ru", "Цзинь");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.Jin;
 
         /// <inheritdoc />
         public override ReignTitleInfo<JinReignTitles> GetReignTitle(string title)
@@ -3163,9 +3749,18 @@ public static partial class Dynasties
         internal YuanInfo()
             : base("元", "Yuan", "大元", 1271, 1368, [ImperialChinaPeriods.Yuan])
         {
-            RegisterHistoriographicalDesignation("ru", "Юань");
             RegisterHistoriographicalDesignation("ko", "원나라");
+            RegisterHistoriographicalDesignation("mn", HistoriographicalDesignationMongolianCyrillic);
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์หยวน");
+            RegisterHistoriographicalDesignation("vi", "Nhà Nguyên");
+            RegisterHistoriographicalDesignation("ja", "元");
+            RegisterHistoriographicalDesignation("ru", "Юань");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.Yuan;
 
         /// <inheritdoc />
         public override string HistoriographicalDesignation
@@ -3265,10 +3860,18 @@ public static partial class Dynasties
         internal NorthernYuanInfo()
             : base("北元", "Northern Yuan", "元", 1368, 1635, [ImperialChinaPeriods.Ming, ImperialChinaPeriods.Qing])
         {
-            RegisterHistoriographicalDesignation("mn", HistoriographicalDesignationMongolianCyrillic);
-            RegisterHistoriographicalDesignation("ru", "Северная Юань");
             RegisterHistoriographicalDesignation("ko", "북원");
+            RegisterHistoriographicalDesignation("mn", HistoriographicalDesignationMongolianCyrillic);
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์หยวนเหนือ");
+            RegisterHistoriographicalDesignation("vi", "Bắc Nguyên");
+            RegisterHistoriographicalDesignation("ja", "北元");
+            RegisterHistoriographicalDesignation("ru", "Северная Юань");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.NorthernYuan;
 
         /// <summary>
         /// Gets the Mongolian Cyrillic historiographical designation.
@@ -3338,10 +3941,18 @@ public static partial class Dynasties
         internal MingInfo()
             : base("明", "Ming", "大明", 1368, 1644, [ImperialChinaPeriods.Ming])
         {
-            RegisterHistoriographicalDesignation("mn", "Мин улс");
-            RegisterHistoriographicalDesignation("ru", "Мин");
             RegisterHistoriographicalDesignation("ko", "명나라");
+            RegisterHistoriographicalDesignation("mn", "Мин улс");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์หมิง");
+            RegisterHistoriographicalDesignation("vi", "Nhà Minh");
+            RegisterHistoriographicalDesignation("ja", "明");
+            RegisterHistoriographicalDesignation("ru", "Мин");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.Ming;
 
         /// <inheritdoc />
         public override ReignTitleInfo<MingReignTitles> GetReignTitle(string title)
@@ -3403,11 +4014,18 @@ public static partial class Dynasties
         internal LaterJinInfo()
             : base("后金", "Later Jin (Jurchen)", "金", "ᠠᡳᠰᡳᠨ ᡤᡠᡵᡠᠨ", 1616, 1636, [ImperialChinaPeriods.Qing])
         {
-            RegisterHistoriographicalDesignation("mn", "Хожуу Алтан улс");
-            RegisterHistoriographicalDesignation("ru", "Поздняя Цзинь");
-            RegisterHistoriographicalDesignation("ja", "後金");
             RegisterHistoriographicalDesignation("ko", "후금");
+            RegisterHistoriographicalDesignation("mn", "Хожуу Алтан улс");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์จินยุคหลัง");
+            RegisterHistoriographicalDesignation("vi", "Hậu Kim");
+            RegisterHistoriographicalDesignation("ja", "後金");
+            RegisterHistoriographicalDesignation("ru", "Поздняя Цзинь");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.LaterJin;
 
         /// <inheritdoc />
         public override ReignTitleInfo<LaterJinReignTitles> GetReignTitle(string title)
@@ -3441,10 +4059,18 @@ public static partial class Dynasties
         internal QingInfo()
             : base("清", "Qing", "大清", "ᡩᠠᡳᠴᡳᠩ ᡤᡠᡵᡠᠨ", 1636, 1912, [ImperialChinaPeriods.Qing])
         {
-            RegisterHistoriographicalDesignation("mn", "Чин улс");
-            RegisterHistoriographicalDesignation("ru", "Цин");
             RegisterHistoriographicalDesignation("ko", "청나라");
+            RegisterHistoriographicalDesignation("mn", "Чин улс");
+            RegisterHistoriographicalDesignation("th", "ราชวงศ์ชิง");
+            RegisterHistoriographicalDesignation("vi", "Nhà Thanh");
+            RegisterHistoriographicalDesignation("ja", "清");
+            RegisterHistoriographicalDesignation("ru", "Цин");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.Qing;
 
         /// <inheritdoc />
         public override ReignTitleInfo<QingReignTitles> GetReignTitle(string title)
@@ -3494,7 +4120,18 @@ public static partial class Dynasties
         internal HongxianInfo()
             : base("洪宪", "Hongxian", "中华帝国", 1915, 1916, [PostImperialChinaPeriods.Republican])
         {
+            RegisterHistoriographicalDesignation("ko", "홍헌제제");
+            RegisterHistoriographicalDesignation("mn", "Хунсяний эзэнт улс");
+            RegisterHistoriographicalDesignation("th", "จักรวรรดิหงเซี่ยน");
+            RegisterHistoriographicalDesignation("vi", "Hồng Hiến Đế chế");
+            RegisterHistoriographicalDesignation("ja", "洪憲帝制");
+            RegisterHistoriographicalDesignation("ru", "Империя Хунсянь");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.Hongxian;
 
         /// <inheritdoc />
         public override ReignTitleInfo<HongxianReignTitles> GetReignTitle(string title)
@@ -3527,7 +4164,18 @@ public static partial class Dynasties
         internal ManchukuoInfo()
             : base("伪满洲国", "Manchukuo", "满洲国", "ᠮᠠᠨᠵᡠ ᡤᡠᡵᡠ", 1932, 1945, [PostImperialChinaPeriods.Republican])
         {
+            RegisterHistoriographicalDesignation("ko", "만주국");
+            RegisterHistoriographicalDesignation("mn", "Манж-го");
+            RegisterHistoriographicalDesignation("th", "แมนจูกัว");
+            RegisterHistoriographicalDesignation("vi", "Mãn Châu Quốc");
+            RegisterHistoriographicalDesignation("ja", "満洲国");
+            RegisterHistoriographicalDesignation("ru", "Маньчжоу-го");
         }
+
+        /// <summary>
+        /// Gets the dynasty name.
+        /// </summary>
+        public SinosphereDynastyNames Key = SinosphereDynastyNames.Manchukuo;
 
         /// <summary>
         /// Gets the official state or dynasty name in Japanese.

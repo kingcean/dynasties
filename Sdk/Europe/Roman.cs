@@ -173,9 +173,9 @@ public static partial class Dynasties
     /// <exception cref="NotSupportedException">The dynasty is not supported.</exception>
     /// <remarks>Dates are inclusive year ranges and may include interruptions. Dynasty names are modern historiographical designations.</remarks>
     public static RomanDynastyInfo GetDynasty(this RomanDynastyNames name)
-        => romanDynastyCache.GetOrAdd(name, CreateRomanDynasty);
+        => romanDynastyCache.GetOrAdd(name, CreateDynasty);
 
-    private static RomanDynastyInfo CreateRomanDynasty(RomanDynastyNames name)
+    private static RomanDynastyInfo CreateDynasty(RomanDynastyNames name)
         => name switch
         {
             RomanDynastyNames.JulioClaudian => new("Dynastia Iulio-Claudia", "Ιουλιοκλαυδιανή δυναστεία", "Julio-Claudian dynasty", "dynastie julio-claudienne", "julisch-claudische Dynastie", "dinastia giulio-claudia", "династия Юлиев — Клавдиев", "儒略-克劳狄王朝", -27, 68, [RomanPolityNames.RomanEmpire]),

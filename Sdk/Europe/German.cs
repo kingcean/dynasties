@@ -59,6 +59,222 @@ public enum GermanPolityNames : byte
 }
 
 /// <summary>
+/// Identifies states of the German Confederation (1815–1866), the North German Confederation
+/// (1867–1871), and the German Empire (1871–1918).
+/// </summary>
+/// <remarks>
+/// This catalog includes states that ceased to exist or were reorganized during these periods,
+/// not a comprehensive list of territories of the Holy Roman Empire. Dates describe the
+/// historical polities, not necessarily their membership of any particular federation. Some
+/// entries overlap because a state was reorganized. Membership and boundaries changed;
+/// the entries do not imply that every state belonged to every federation or existed concurrently.
+/// Austria, Prussia, and other monarchies included territories outside the German Confederation.
+/// Numeric values are identifiers, not an encoding of political subordination.
+/// </remarks>
+public enum NineteenthCenturyGermanFederalStateNames : byte
+{
+    /// <summary>
+    /// Kingdom of Prussia (Königreich Preußen; 1701–1918).
+    /// </summary>
+    Prussia = 0x01,
+    /// <summary>
+    /// Kingdom of Bavaria (Königreich Bayern; 1806–1918).
+    /// </summary>
+    Bavaria = 0x02,
+    /// <summary>
+    /// Kingdom of Saxony (Königreich Sachsen; 1806–1918).
+    /// </summary>
+    Saxony = 0x03,
+    /// <summary>
+    /// Kingdom of Württemberg (Königreich Württemberg; 1806–1918).
+    /// </summary>
+    Wurttemberg = 0x04,
+    /// <summary>
+    /// Kingdom of Hanover (Königreich Hannover; 1814–1866), annexed by Prussia.
+    /// </summary>
+    Hanover = 0x05,
+
+    /// <summary>
+    /// Grand Duchy of Baden (Großherzogtum Baden; 1806–1918).
+    /// </summary>
+    Baden = 0x11,
+    /// <summary>
+    /// Grand Duchy of Hesse, or Hesse-Darmstadt (Großherzogtum Hessen; 1806–1918).
+    /// </summary>
+    HesseDarmstadt = 0x12,
+    /// <summary>
+    /// Grand Duchy of Mecklenburg-Schwerin (Großherzogtum Mecklenburg-Schwerin; 1815–1918).
+    /// </summary>
+    MecklenburgSchwerin = 0x13,
+    /// <summary>
+    /// Grand Duchy of Mecklenburg-Strelitz (Großherzogtum Mecklenburg-Strelitz; 1815–1918).
+    /// </summary>
+    MecklenburgStrelitz = 0x14,
+    /// <summary>
+    /// Grand Duchy of Oldenburg (Großherzogtum Oldenburg; 1815–1918).
+    /// </summary>
+    Oldenburg = 0x15,
+    /// <summary>
+    /// Grand Duchy of Saxe-Weimar-Eisenach (Großherzogtum Sachsen-Weimar-Eisenach; 1815–1918).
+    /// </summary>
+    SaxeWeimarEisenach = 0x16,
+    /// <summary>
+    /// Grand Duchy of Luxembourg (Großherzogtum Luxemburg; 1815–present), a German Confederation member until 1866.
+    /// </summary>
+    Luxembourg = 0x17,
+
+    /// <summary>
+    /// Austrian Empire (Kaisertum Österreich; 1804–1867), a German Confederation member until 1866.
+    /// </summary>
+    Austria = 0x20,
+
+    /// <summary>
+    /// Duchy of Anhalt (Herzogtum Anhalt; 1863–1918), formed by dynastic inheritance under Anhalt-Dessau.
+    /// </summary>
+    Anhalt = 0x21,
+    /// <summary>
+    /// Duchy of Brunswick (Herzogtum Braunschweig; 1814–1918).
+    /// </summary>
+    Brunswick = 0x22,
+    /// <summary>
+    /// Duchy of Saxe-Altenburg (Herzogtum Sachsen-Altenburg; 1826–1918).
+    /// </summary>
+    SaxeAltenburg = 0x23,
+    /// <summary>
+    /// Duchy of Saxe-Coburg and Gotha (Herzogtum Sachsen-Coburg und Gotha; 1826–1918).
+    /// </summary>
+    SaxeCoburgGotha = 0x24,
+    /// <summary>
+    /// Duchy of Saxe-Meiningen (Herzogtum Sachsen-Meiningen; 1680–1918).
+    /// </summary>
+    SaxeMeiningen = 0x25,
+    /// <summary>
+    /// Duchy of Holstein (Herzogtum Holstein; until 1866), ruled by the Danish crown until 1864 and annexed by Prussia in 1866.
+    /// </summary>
+    Holstein = 0x26,
+    /// <summary>
+    /// Duchy of Saxe-Lauenburg (Herzogtum Sachsen-Lauenburg; until 1876).
+    /// </summary>
+    /// <remarks>Its separate Confederation membership was represented together with Holstein; it was incorporated into Prussia in 1876.</remarks>
+    SaxeLauenburg = 0x27,
+    /// <summary>
+    /// Duchy of Limburg (Herzogtum Limburg; 1839–1866 in the German Confederation).
+    /// </summary>
+    /// <remarks>The federal territory comprised most of the Dutch province, excluding Maastricht and Venlo.</remarks>
+    Limburg = 0x28,
+    /// <summary>
+    /// Duchy of Nassau (Herzogtum Nassau; 1806–1866), annexed by Prussia.
+    /// </summary>
+    /// <remarks>
+    /// Formed in 1806 under the joint rule of the Nassau-Usingen and Nassau-Weilburg lines;
+    /// from 1816 it was ruled by Nassau-Weilburg alone. The 1815 federal act named both lines;
+    /// accounts differ on whether their territories should be counted as separate members.
+    /// </remarks>
+    Nassau = 0x29,
+    /// <summary>
+    /// Duchy of Anhalt-Dessau (Herzogtum Anhalt-Dessau; 1807–1863), succeeded by the united Duchy of Anhalt.
+    /// </summary>
+    AnhaltDessau = 0x2C,
+    /// <summary>
+    /// Duchy of Anhalt-Bernburg (Herzogtum Anhalt-Bernburg; 1807–1863).
+    /// </summary>
+    AnhaltBernburg = 0x2D,
+    /// <summary>
+    /// Duchy of Anhalt-Köthen (Herzogtum Anhalt-Köthen; 1807–1847).
+    /// </summary>
+    AnhaltKothen = 0x2E,
+    /// <summary>
+    /// Duchy of Saxe-Gotha-Altenburg (Herzogtum Sachsen-Gotha-Altenburg; 1672–1826).
+    /// </summary>
+    SaxeGothaAltenburg = 0x2F,
+    /// <summary>
+    /// Duchy of Saxe-Coburg-Saalfeld (Herzogtum Sachsen-Coburg-Saalfeld; 1735–1826).
+    /// </summary>
+    SaxeCoburgSaalfeld = 0x30,
+    /// <summary>
+    /// Duchy of Saxe-Hildburghausen (Herzogtum Sachsen-Hildburghausen; 1680–1826).
+    /// </summary>
+    /// <remarks>The 1826 territorial redistribution established Saxe-Altenburg; it was not merely a change of name.</remarks>
+    SaxeHildburghausen = 0x31,
+
+    /// <summary>
+    /// Principality of Waldeck and Pyrmont (Fürstentum Waldeck und Pyrmont; until 1918).
+    /// </summary>
+    WaldeckPyrmont = 0x41,
+    /// <summary>
+    /// Principality of Lippe (Fürstentum Lippe; 1789–1918).
+    /// </summary>
+    Lippe = 0x42,
+    /// <summary>
+    /// Principality of Schaumburg-Lippe (Fürstentum Schaumburg-Lippe; 1807–1918).
+    /// </summary>
+    SchaumburgLippe = 0x43,
+    /// <summary>
+    /// Principality of Schwarzburg-Rudolstadt (Fürstentum Schwarzburg-Rudolstadt; 1710–1918).
+    /// </summary>
+    SchwarzburgRudolstadt = 0x44,
+    /// <summary>
+    /// Principality of Schwarzburg-Sondershausen (Fürstentum Schwarzburg-Sondershausen; 1697–1918).
+    /// </summary>
+    SchwarzburgSondershausen = 0x45,
+    /// <summary>
+    /// Principality of Reuss Elder Line (Fürstentum Reuß ältere Linie; 1778–1918).
+    /// </summary>
+    ReussElderLine = 0x46,
+    /// <summary>
+    /// Principality of Reuss Younger Line (Fürstentum Reuß jüngere Linie; 1848–1918).
+    /// </summary>
+    /// <remarks>Previously Reuss-Schleiz, it absorbed Reuss-Ebersdorf and adopted the younger-line name in 1848.</remarks>
+    ReussYoungerLine = 0x47,
+    /// <summary>
+    /// Principality of Liechtenstein (Fürstentum Liechtenstein; 1719–present), a German Confederation member until 1866.
+    /// </summary>
+    Liechtenstein = 0x48,
+    /// <summary>
+    /// Principality of Hohenzollern-Hechingen (Fürstentum Hohenzollern-Hechingen; 1623–1850), ceded to Prussia.
+    /// </summary>
+    HohenzollernHechingen = 0x49,
+    /// <summary>
+    /// Principality of Hohenzollern-Sigmaringen (Fürstentum Hohenzollern-Sigmaringen; 1623–1850), ceded to Prussia.
+    /// </summary>
+    HohenzollernSigmaringen = 0x4A,
+    /// <summary>
+    /// Principality of Reuss-Lobenstein (Fürstentum Reuß-Lobenstein; 1678–1824).
+    /// </summary>
+    ReussLobenstein = 0x4B,
+    /// <summary>
+    /// Principality of Reuss-Ebersdorf (Fürstentum Reuß-Ebersdorf; 1678–1848), including Reuss-Lobenstein-Ebersdorf from 1824.
+    /// </summary>
+    ReussEbersdorf = 0x4C,
+
+    /// <summary>
+    /// Electorate of Hesse, or Hesse-Kassel (Kurfürstentum Hessen; 1803–1866), annexed by Prussia.
+    /// </summary>
+    HesseKassel = 0x51,
+    /// <summary>
+    /// Landgraviate of Hesse-Homburg (Landgrafschaft Hessen-Homburg; until 1866), a Confederation member from 1817.
+    /// </summary>
+    HesseHomburg = 0x52,
+
+    /// <summary>
+    /// Free Hanseatic City of Bremen (Freie Hansestadt Bremen; Confederation and Empire member, 1815–1918).
+    /// </summary>
+    Bremen = 0x61,
+    /// <summary>
+    /// Free and Hanseatic City of Hamburg (Freie und Hansestadt Hamburg; Confederation and Empire member, 1815–1918).
+    /// </summary>
+    Hamburg = 0x62,
+    /// <summary>
+    /// Free and Hanseatic City of Lübeck (Freie und Hansestadt Lübeck; Confederation and Empire member, 1815–1918).
+    /// </summary>
+    Lubeck = 0x63,
+    /// <summary>
+    /// Free City of Frankfurt (Freie Stadt Frankfurt; 1815–1866), annexed by Prussia.
+    /// </summary>
+    Frankfurt = 0x64,
+}
+
+/// <summary>
 /// Identifies selected ruling houses of the Holy Roman Empire and the German Empire.
 /// </summary>
 /// <remarks>Dates cover rule within the listed polities and may include interruptions or rival kings. Classifications can overlap through branches and marriage.</remarks>
@@ -137,9 +353,9 @@ public static partial class Dynasties
     /// <exception cref="NotSupportedException">The dynasty is not supported.</exception>
     /// <remarks>Dates are inclusive year ranges and may include interruptions or rival rulers.</remarks>
     public static GermanDynastyInfo GetDynasty(this GermanDynastyNames name)
-        => germanDynastyCache.GetOrAdd(name, CreateGermanDynasty);
+        => germanDynastyCache.GetOrAdd(name, CreateDynasty);
 
-    private static GermanDynastyInfo CreateGermanDynasty(GermanDynastyNames name)
+    private static GermanDynastyInfo CreateDynasty(GermanDynastyNames name)
         => name switch
         {
             GermanDynastyNames.Ottonian => new("Dynastia Ottoniana", "Δυναστεία των Οθωνιδών", "Ottonian dynasty", "dynastie ottonienne", "Dynastie der Ottonen", "dinastia ottoniana", "Оттоновская династия", "奥托王朝", 962, 1024, [GermanPolityNames.HolyRomanEmpire]),

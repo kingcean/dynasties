@@ -142,9 +142,9 @@ public static partial class Dynasties
     /// <exception cref="NotSupportedException">The dynasty is not supported.</exception>
     /// <remarks>Dates are inclusive year ranges and may include interruptions or approximate boundaries.</remarks>
     public static IberianDynastyInfo GetDynasty(this IberianDynastyNames name)
-        => iberianDynastyCache.GetOrAdd(name, CreateIberianDynasty);
+        => iberianDynastyCache.GetOrAdd(name, CreateDynasty);
 
-    private static IberianDynastyInfo CreateIberianDynasty(IberianDynastyNames name)
+    private static IberianDynastyInfo CreateDynasty(IberianDynastyNames name)
         => name switch
         {
             IberianDynastyNames.AsturLeonese => new("Dynastia Asturica Legionensis", "Αστουριανολεονική δυναστεία", "Astur-Leonese dynasty", "dynastie asturo-léonaise", "asturisch-leonesische Dynastie", "dinastia astur-leonese", "Астурийско-леонская династия", "阿斯图里亚斯-莱昂王朝", "dinastía asturleonesa", "dinastia asturo-leonesa", 739, 1037, [IberianPolityNames.Asturias, IberianPolityNames.Leon]),

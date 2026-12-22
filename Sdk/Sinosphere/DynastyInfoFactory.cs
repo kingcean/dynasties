@@ -422,713 +422,183 @@ public static partial class Dynasties
     /// <exception cref="NotSupportedException"><paramref name="name"/> is not a supported dynasty or state.</exception>
     /// <remarks>Years follow common historical conventions and may differ between sources. A single official name cannot represent every change of name during a state's history.</remarks>
     public static SinosphereDynastyInfo GetDynasty(this SinosphereDynastyNames name)
-        => sinosphereDynastyCache.GetOrAdd(name, CreateSinosphereDynasty);
+        => sinosphereDynastyCache.GetOrAdd(name, CreateDynasty);
 
-    private static SinosphereDynastyInfo CreateSinosphereDynasty(SinosphereDynastyNames name)
-    {
-        return name switch
+    private static SinosphereDynastyInfo CreateDynasty(SinosphereDynastyNames name)
+        => name switch
+        {
+            SinosphereDynastyNames.Shun => new SinosphereDynastyInfo("舜", "Shun", "虞", -2255, -2205, [ImperialChinaPeriods.FiveEmperors]),
+            SinosphereDynastyNames.Xia => new SinosphereDynastyInfo("夏", "Xia", new Dictionary<string, string>()
             {
-                SinosphereDynastyNames.Shun => new SinosphereDynastyInfo("舜", "Shun", "虞", -2255, -2205, []),
-                SinosphereDynastyNames.Xia => new SinosphereDynastyInfo("夏", "Xia", "夏", -2070, -1600, [ImperialChinaPeriods.Xia]),
-                SinosphereDynastyNames.Shang => new SinosphereDynastyInfo("商", "Shang", "商", -1600, -1046, [ImperialChinaPeriods.Shang]),
-                SinosphereDynastyNames.GijaJoseon => new KoreanDynastyInfo("기자조선", "箕子朝鲜", "Gija Joseon", "朝鲜", -1122, -194, [KoreanPeriods.EarlyStates]),
-                SinosphereDynastyNames.WesternZhou => new SinosphereDynastyInfo("西周", "Western Zhou", "周", -1046, -771, [ImperialChinaPeriods.Zhou]),
-                SinosphereDynastyNames.EasternZhou => new SinosphereDynastyInfo("东周", "Eastern Zhou", "周", -770, -256, [ImperialChinaPeriods.Zhou]),
-                SinosphereDynastyNames.Qin => new SinosphereDynastyInfo("秦", "Qin", "秦", -221, -206, [ImperialChinaPeriods.Qin]),
-                SinosphereDynastyNames.ZhangChu => new SinosphereDynastyInfo("张楚", "Zhang Chu", "楚", -209, -208, [ImperialChinaPeriods.Qin]),
-                SinosphereDynastyNames.WesternChu => new SinosphereDynastyInfo("西楚", "Western Chu", "楚", -206, -202, [ImperialChinaPeriods.Qin, ImperialChinaPeriods.Han]),
-                SinosphereDynastyNames.WesternHan => new WesternHanInfo(),
-                SinosphereDynastyNames.Xin => new XinInfo(),
-                SinosphereDynastyNames.GengshiHan => new XuanhanInfo(),
-                SinosphereDynastyNames.EasternHan => new EasternHanInfo(),
-                SinosphereDynastyNames.WimanJoseon => new KoreanDynastyInfo("위만조선", "卫满朝鲜", "Wiman Joseon", "朝鲜", -194, -108, [KoreanPeriods.EarlyStates]),
-                SinosphereDynastyNames.Goguryeo => new KoreanDynastyInfo("고구려", "高句丽", "Goguryeo", "高句丽", -37, 668, [KoreanPeriods.ThreeKingdoms]),
-                SinosphereDynastyNames.Baekje => new KoreanDynastyInfo("백제", "百济", "Baekje", "百济", -18, 660, [KoreanPeriods.ThreeKingdoms]),
-                SinosphereDynastyNames.Silla => new KoreanDynastyInfo("신라", "新罗", "Silla", "新罗", -57, 935, [KoreanPeriods.ThreeKingdoms, KoreanPeriods.NorthernAndSouthernStates]),
-                SinosphereDynastyNames.Gaya => new KoreanDynastyInfo("가야", "伽倻", "Gaya Confederacy", "伽倻", 42, 562, [KoreanPeriods.ThreeKingdoms]),
-                SinosphereDynastyNames.TrungSisters => new VietnameseDynastyInfo("Hai Bà Trưng", "征氏政权", "Trung sisters", "征", 40, 43, [ImperialChinaPeriods.Han]),
-                SinosphereDynastyNames.CaoWei => new CaoWeiInfo(),
-                SinosphereDynastyNames.ShuHan => new ShuHanInfo(),
-                SinosphereDynastyNames.EasternWu => new EasternWuInfo(),
-                SinosphereDynastyNames.WesternJin => new WesternJinInfo(),
-                SinosphereDynastyNames.EasternJin => new EasternJinInfo(),
-                SinosphereDynastyNames.FormerLiang => new FormerLiangInfo(),
-                SinosphereDynastyNames.LaterLiangOfSixteenKingdoms => new LaterLiangInfo(),
-                SinosphereDynastyNames.SouthernLiang => new SouthernLiangInfo(),
-                SinosphereDynastyNames.WesternLiang => new WesternLiangInfo(),
-                SinosphereDynastyNames.NorthernLiang => new NorthernLiangInfo(),
-                SinosphereDynastyNames.FormerYan => new FormerYanInfo(),
-                SinosphereDynastyNames.LaterYan => new LaterYanInfo(),
-                SinosphereDynastyNames.WesternYan => new SinosphereDynastyInfo("西燕", "Western Yan", "燕", 384, 394, [ImperialChinaPeriods.Jin]),
-                SinosphereDynastyNames.SouthernYan => new SouthernYanInfo(),
-                SinosphereDynastyNames.NorthernYan => new NorthernYanInfo(),
-                SinosphereDynastyNames.FormerQin => new FormerQinInfo(),
-                SinosphereDynastyNames.LaterQin => new LaterQinInfo(),
-                SinosphereDynastyNames.WesternQin => new WesternQinInfo(),
-                SinosphereDynastyNames.FormerZhao => new FormerZhaoInfo(),
-                SinosphereDynastyNames.LaterZhao => new LaterZhaoInfo(),
-                SinosphereDynastyNames.ChengHan => new ChengHanInfo(),
-                SinosphereDynastyNames.HelianXia => new XiaOfSixteenKingdomsInfo(),
-                SinosphereDynastyNames.RanWei => new SinosphereDynastyInfo("冉魏", "Ran Wei", "魏", 350, 352, [ImperialChinaPeriods.Jin]),
-                SinosphereDynastyNames.Dai => new SinosphereDynastyInfo("代", "Dai", "代", 310, 376, [ImperialChinaPeriods.Jin]),
-                SinosphereDynastyNames.LiuSong => new LiuSongInfo(),
-                SinosphereDynastyNames.SouthernQi => new SouthernQiInfo(),
-                SinosphereDynastyNames.Liang => new LiangInfo(),
-                SinosphereDynastyNames.Chen => new ChenInfo(),
-                SinosphereDynastyNames.NorthernWei => new NorthernWeiInfo(),
-                SinosphereDynastyNames.EasternWei => new EasternWeiInfo(),
-                SinosphereDynastyNames.WesternWei => new WesternWeiInfo(),
-                SinosphereDynastyNames.NorthernQi => new NorthernQiInfo(),
-                SinosphereDynastyNames.NorthernZhou => new NorthernZhouInfo(),
-                SinosphereDynastyNames.EarlyLy => new EarlyLyInfo(),
-                SinosphereDynastyNames.Sui => new SuiInfo(),
-                SinosphereDynastyNames.Tang => new TangInfo(),
-                SinosphereDynastyNames.WuZhou => new WuZhouInfo(),
-                SinosphereDynastyNames.Tibetan => new SinosphereDynastyInfo("吐蕃", "Tibetan", "吐蕃", 618, 842, [ImperialChinaPeriods.Tang]),
-                SinosphereDynastyNames.Balhae => new KoreanDynastyInfo("발해", "渤海", "Balhae", "渤海", 698, 926, [KoreanPeriods.NorthernAndSouthernStates]),
-                SinosphereDynastyNames.Nanzhao => new SinosphereDynastyInfo("南诏", "Nanzhao", "南诏", 738, 902, [ImperialChinaPeriods.Tang]),
-                SinosphereDynastyNames.LaterBaekje => new KoreanDynastyInfo("후백제", "后百济", "Later Baekje", "백제", 900, 936, [KoreanPeriods.LaterThreeKingdoms]),
-                SinosphereDynastyNames.LaterGoguryeo => new KoreanDynastyInfo("후고구려", "后高句丽", "Later Goguryeo", "태봉", 901, 918, [KoreanPeriods.LaterThreeKingdoms]),
-                SinosphereDynastyNames.LaterLiang => new LaterLiangOfFiveDynastiesInfo(),
-                SinosphereDynastyNames.LaterTang => new LaterTangInfo(),
-                SinosphereDynastyNames.LaterJinOfFiveDynasties => new LaterJinOfFiveDynastiesInfo(),
-                SinosphereDynastyNames.LaterHan => new LaterHanInfo(),
-                SinosphereDynastyNames.LaterZhou => new LaterZhouInfo(),
-                SinosphereDynastyNames.YangWu => new WuOfTenKingdomsInfo(),
-                SinosphereDynastyNames.SouthernTang => new SouthernTangInfo(),
-                SinosphereDynastyNames.FormerShu => new FormerShuInfo(),
-                SinosphereDynastyNames.LaterShu => new LaterShuInfo(),
-                SinosphereDynastyNames.Wuyue => new WuyueInfo(),
-                SinosphereDynastyNames.Min => new MinInfo(),
-                SinosphereDynastyNames.Chu => new SouthernChuInfo(),
-                SinosphereDynastyNames.SouthernHan => new SouthernHanInfo(),
-                SinosphereDynastyNames.Jingnan => new JingnanInfo(),
-                SinosphereDynastyNames.NorthernHan => new NorthernHanInfo(),
-                SinosphereDynastyNames.NorthernSong => new NorthernSongInfo(),
-                SinosphereDynastyNames.SouthernSong => new SouthernSongInfo(),
-                SinosphereDynastyNames.Liao => new LiaoInfo(),
-                SinosphereDynastyNames.WesternLiao => new WesternLiaoInfo(),
-                SinosphereDynastyNames.Goryeo => new KoreanDynastyInfo("고려", "高丽", "Goryeo", "高丽", 918, 1392, [KoreanPeriods.Goryeo]),
-                SinosphereDynastyNames.Dali => new SinosphereDynastyInfo("大理", "Dali", "大理", 937, 1253, [ImperialChinaPeriods.FiveDynastiesAndTenKingdoms, ImperialChinaPeriods.SongAndContemporaries]),
-                SinosphereDynastyNames.Ngo => new VietnameseDynastyInfo("Nhà Ngô", "吴朝", "Ngo", "静海军", 939, 965, [ImperialChinaPeriods.FiveDynastiesAndTenKingdoms, ImperialChinaPeriods.SongAndContemporaries]),
-                SinosphereDynastyNames.Dinh => new DinhInfo(),
-                SinosphereDynastyNames.EarlyLe => new EarlyLeInfo(),
-                SinosphereDynastyNames.Ly => new LyInfo(),
-                SinosphereDynastyNames.WesternXia => new WesternXiaInfo(),
-                SinosphereDynastyNames.Jin => new JinInfo(),
-                SinosphereDynastyNames.Tran => new TranInfo(),
-                SinosphereDynastyNames.Yuan => new YuanInfo(),
-                SinosphereDynastyNames.GoldenHorde => new MongolUlusInfo("金帐汗国", "钦察汗国", "Golden Horde", "Алтан Орд", "اردوی زرین", "术赤兀鲁思", "Jochi Ulus", "Зүчийн улс", "اُلوسِ جوجی", "Ulūs-i Jūchī", 1242, 1502, [ImperialChinaPeriods.Yuan, ImperialChinaPeriods.Ming]),
-                SinosphereDynastyNames.ChagataiKhanate => new MongolUlusInfo("察合台汗国", null, "Chagatai Khanate", "Цагаадайн ханлиг", "خانات جغتای", "察合台兀鲁思", "Chagatai Ulus", "Цагадайн улс", "اُلوسِ جغتای", "Ulūs-i Chaghatāy", 1225, 1347, [ImperialChinaPeriods.Yuan, ImperialChinaPeriods.Ming]),
-                SinosphereDynastyNames.Ilkhanate => new MongolUlusInfo("伊利汗国", "旭烈兀汗国", "Ilkhanate", "Ил хаант улс", "ایلخانان", "旭烈兀兀鲁思", "Hülegü Ulus", "Хүлэгүгийн улс", "اُلوسِ هولاکو", "Ulūs-i Hūlākū", 1256, 1335, [ImperialChinaPeriods.Yuan]),
-                SinosphereDynastyNames.NorthernYuan => new NorthernYuanInfo(),
-                SinosphereDynastyNames.HanSong => new SinosphereDynastyInfo("韩宋", "Han Song", "宋", 1355, 1366, [ImperialChinaPeriods.Yuan]),
-                SinosphereDynastyNames.Ming => new MingInfo(),
-                SinosphereDynastyNames.Joseon => new KoreanDynastyInfo("조선", "朝鲜", "Joseon", "朝鲜", 1392, 1910, [KoreanPeriods.Joseon, KoreanPeriods.KoreanEmpire, ImperialChinaPeriods.Ming, ImperialChinaPeriods.Qing]),
-                SinosphereDynastyNames.Ho => new HoInfo(),
-                SinosphereDynastyNames.LaterTran => new LaterTranInfo(),
-                SinosphereDynastyNames.PrimitiveLe => new PrimitiveLeInfo(),
-                SinosphereDynastyNames.Mac => new MacInfo(),
-                SinosphereDynastyNames.RestoredLe => new RestoredLeInfo(),
-                SinosphereDynastyNames.GreatShun => new SinosphereDynastyInfo("大顺", "Great Shun", "大顺", 1644, 1645, [ImperialChinaPeriods.Ming, ImperialChinaPeriods.Qing]),
-                SinosphereDynastyNames.GreatXi => new SinosphereDynastyInfo("大西", "Great Xi", "大西", 1644, 1647, [ImperialChinaPeriods.Ming, ImperialChinaPeriods.Qing]),
-                SinosphereDynastyNames.SouthernMing => new SinosphereDynastyInfo("南明", "Southern Ming", "明", 1644, 1662, [ImperialChinaPeriods.Ming, ImperialChinaPeriods.Qing]),
-                SinosphereDynastyNames.ZhengMing => new SinosphereDynastyInfo("郑明", "Zheng Ming (Ming-Zheng regime)", "郑氏", 1661, 1683, [ImperialChinaPeriods.Ming, ImperialChinaPeriods.Qing]),
-                SinosphereDynastyNames.LaterJin => new LaterJinInfo(),
-                SinosphereDynastyNames.Qing => new QingInfo(),
-                SinosphereDynastyNames.TaipingHeavenlyKingdom => new SinosphereDynastyInfo("太平天国", "Taiping Heavenly Kingdom", "太平天国", 1851, 1864, [ImperialChinaPeriods.Qing]),
-                SinosphereDynastyNames.DzungarKhanate => new MongolKhanateInfo("准噶尔汗国", "Dzungar Khanate", "Зүүнгарын хаант улс", "准噶尔汗国", "Зүүнгарын хаант улс", 1634, 1758, [ImperialChinaPeriods.Ming, ImperialChinaPeriods.Qing]),
-                SinosphereDynastyNames.TaySon => new TaySonInfo(),
-                SinosphereDynastyNames.Nguyen => new NguyenInfo(),
-                SinosphereDynastyNames.Hongxian => new HongxianInfo(),
-                SinosphereDynastyNames.Manchukuo => new ManchukuoInfo(),
-                _ => throw new NotSupportedException($"The dynasty {name} is not supported."),
-            };
-    }
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="WesternHanReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this WesternHanReignTitles key) => WesternHan.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="XinReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this XinReignTitles key) => Xin.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="XuanhanReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this XuanhanReignTitles key) => Xuanhan.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="EasternHanReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this EasternHanReignTitles key) => EasternHan.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="CaoWeiReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this CaoWeiReignTitles key) => CaoWei.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="ShuHanReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this ShuHanReignTitles key) => ShuHan.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="EasternWuReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this EasternWuReignTitles key) => EasternWu.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="WesternJinReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this WesternJinReignTitles key) => WesternJin.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="EasternJinReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this EasternJinReignTitles key) => EasternJin.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="FormerLiangReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this FormerLiangReignTitles key) => FormerLiang.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="LaterLiangReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this LaterLiangReignTitles key) => LaterLiang.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="SouthernLiangReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this SouthernLiangReignTitles key) => SouthernLiang.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="WesternLiangReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this WesternLiangReignTitles key) => WesternLiang.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="NorthernLiangReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this NorthernLiangReignTitles key) => NorthernLiang.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="FormerYanReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this FormerYanReignTitles key) => FormerYan.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="LaterYanReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this LaterYanReignTitles key) => LaterYan.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="SouthernYanReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this SouthernYanReignTitles key) => SouthernYan.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="NorthernYanReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this NorthernYanReignTitles key) => NorthernYan.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="FormerQinReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this FormerQinReignTitles key) => FormerQin.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="LaterQinReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this LaterQinReignTitles key) => LaterQin.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="WesternQinReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this WesternQinReignTitles key) => WesternQin.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="FormerZhaoReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this FormerZhaoReignTitles key) => FormerZhao.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="LaterZhaoReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this LaterZhaoReignTitles key) => LaterZhao.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="ChengHanReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this ChengHanReignTitles key) => ChengHan.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="XiaOfSixteenKingdomsReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this XiaOfSixteenKingdomsReignTitles key) => XiaOfSixteenKingdoms.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="LiuSongReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this LiuSongReignTitles key) => LiuSong.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="SouthernQiReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this SouthernQiReignTitles key) => SouthernQi.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="LiangReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this LiangReignTitles key) => Liang.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="ChenReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this ChenReignTitles key) => Chen.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="NorthernWeiReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this NorthernWeiReignTitles key) => NorthernWei.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="EasternWeiReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this EasternWeiReignTitles key) => EasternWei.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="WesternWeiReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this WesternWeiReignTitles key) => WesternWei.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="NorthernQiReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this NorthernQiReignTitles key) => NorthernQi.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="NorthernZhouReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this NorthernZhouReignTitles key) => NorthernZhou.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the Early Lý reign-title information.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this EarlyLyReignTitles key) => EarlyLy.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="SuiReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this SuiReignTitles key) => Sui.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="TangReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this TangReignTitles key) => Tang.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="LaterLiangOfFiveDynastiesReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this LaterLiangOfFiveDynastiesReignTitles key) => LaterLiangOfFiveDynasties.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="LaterTangReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this LaterTangReignTitles key) => LaterTang.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="LaterJinOfFiveDynastiesReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this LaterJinOfFiveDynastiesReignTitles key) => LaterJinOfFiveDynasties.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="LaterHanReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this LaterHanReignTitles key) => LaterHan.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="LaterZhouReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this LaterZhouReignTitles key) => LaterZhou.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="WuOfTenKingdomsReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this WuOfTenKingdomsReignTitles key) => WuOfTenKingdoms.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="SouthernTangReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this SouthernTangReignTitles key) => SouthernTang.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="FormerShuReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this FormerShuReignTitles key) => FormerShu.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="LaterShuReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this LaterShuReignTitles key) => LaterShu.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="WuyueReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this WuyueReignTitles key) => Wuyue.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="MinReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this MinReignTitles key) => Min.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="SouthernChuReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this SouthernChuReignTitles key) => SouthernChu.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="SouthernHanReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this SouthernHanReignTitles key) => SouthernHan.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="JingnanReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this JingnanReignTitles key) => Jingnan.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="NorthernHanReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this NorthernHanReignTitles key) => NorthernHan.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="NorthernSongReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this NorthernSongReignTitles key) => NorthernSong.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="SouthernSongReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this SouthernSongReignTitles key) => SouthernSong.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="LiaoReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this LiaoReignTitles key) => Liao.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="WesternLiaoReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this WesternLiaoReignTitles key) => WesternLiao.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the Đinh reign-title information.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this DinhReignTitles key) => Dinh.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the Early Lê reign-title information.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this EarlyLeReignTitles key) => EarlyLe.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the Lý reign-title information.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this LyReignTitles key) => Ly.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="WesternXiaReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this WesternXiaReignTitles key) => WesternXia.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="JinReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this JinReignTitles key) => Jin.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the Trần reign-title information.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this TranReignTitles key) => Tran.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="YuanReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this YuanReignTitles key) => Yuan.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="MingReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this MingReignTitles key)
-        => Ming.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the Hồ reign-title information.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this HoReignTitles key) => Ho.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the Later Trần reign-title information.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this LaterTranReignTitles key) => LaterTran.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the initial Later Lê reign-title information.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this PrimitiveLeReignTitles key) => PrimitiveLe.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the Mạc reign-title information.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this MacReignTitles key) => Mac.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the restored Later Lê reign-title information.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this RestoredLeReignTitles key) => RestoredLe.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="LaterJinReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this LaterJinReignTitles key) => LaterJin.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the reign-title information for the specified <see cref="QingReignTitles"/> value.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this QingReignTitles key)
-        => Qing.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the Tây Sơn reign-title information.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this TaySonReignTitles key) => TaySon.GetReignTitle(key);
-
-    /// <summary>
-    /// Gets the Nguyễn reign-title information.
-    /// </summary>
-    /// <param name="key">The reign title to look up.</param>
-    /// <returns>The requested reign-title information.</returns>
-    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
-    public static ReignTitleInfo GetReignTitle(this NguyenReignTitles key) => Nguyen.GetReignTitle(key);
+                ["mn"] = "Ся улс",
+                ["ru"] = "Ся",
+                ["ko"] = "하나라",
+                ["vi"] = "Nhà Hạ",
+                ["th"] = "ราชวงศ์เซี่ย",
+            }, "夏", -2070, -1600, [ImperialChinaPeriods.Xia]),
+            SinosphereDynastyNames.Shang => new SinosphereDynastyInfo("商", "Shang", new Dictionary<string, string>()
+            {
+                ["mn"] = "Шан улс",
+                ["ru"] = "Шан",
+                ["ko"] = "상나라",
+                ["vi"] = "Nhà Thương",
+                ["th"] = "ราชวงศ์ซาง",
+            }, "商", -1600, -1046, [ImperialChinaPeriods.Shang]),
+            SinosphereDynastyNames.GijaJoseon => new KoreanDynastyInfo("기자조선", "箕子朝鲜", "Gija Joseon", "朝鲜", -1122, -194, [KoreanPeriods.EarlyStates]),
+            SinosphereDynastyNames.WesternZhou => new SinosphereDynastyInfo("西周", "Western Zhou", new Dictionary<string, string>()
+            {
+                ["mn"] = "Баруун Жоу",
+                ["ru"] = "Западная Чжоу",
+                ["ko"] = "서주",
+                ["vi"] = "Tây Chu",
+                ["th"] = "ราชวงศ์โจวตะวันตก",
+            }, "周", -1046, -771, [ImperialChinaPeriods.Zhou]),
+            SinosphereDynastyNames.EasternZhou => new SinosphereDynastyInfo("东周", "Eastern Zhou", new Dictionary<string, string>()
+            {
+                ["mn"] = "Зүүн Жоу",
+                ["ru"] = "Восточная Чжоу",
+                ["ko"] = "동주",
+                ["ja"] = "東周",
+                ["vi"] = "Đông Chu",
+                ["th"] = "ราชวงศ์โจวตะวันออก",
+            }, "周", -770, -256, [ImperialChinaPeriods.Zhou]),
+            SinosphereDynastyNames.Qin => new SinosphereDynastyInfo("秦", "Qin", new Dictionary<string, string>()
+            {
+                ["mn"] = "Цинь улс",
+                ["ru"] = "Цинь",
+                ["ko"] = "진나라",
+                ["vi"] = "Nhà Tần",
+                ["th"] = "ราชวงศ์ฉิน",
+            }, "秦", -221, -206, [ImperialChinaPeriods.Qin]),
+            SinosphereDynastyNames.ZhangChu => new SinosphereDynastyInfo("张楚", "Zhang Chu", "楚", -209, -208, [ImperialChinaPeriods.Qin]),
+            SinosphereDynastyNames.WesternChu => new SinosphereDynastyInfo("西楚", "Western Chu", "楚", -206, -202, [ImperialChinaPeriods.Qin, ImperialChinaPeriods.Han]),
+            SinosphereDynastyNames.WesternHan => new WesternHanInfo(),
+            SinosphereDynastyNames.Xin => new XinInfo(),
+            SinosphereDynastyNames.GengshiHan => new XuanhanInfo(),
+            SinosphereDynastyNames.EasternHan => new EasternHanInfo(),
+            SinosphereDynastyNames.WimanJoseon => new KoreanDynastyInfo("위만조선", "卫满朝鲜", "Wiman Joseon", "朝鲜", -194, -108, [KoreanPeriods.EarlyStates]),
+            SinosphereDynastyNames.Goguryeo => new KoreanDynastyInfo("고구려", "高句丽", "Goguryeo", "高句丽", -37, 668, [KoreanPeriods.ThreeKingdoms]),
+            SinosphereDynastyNames.Baekje => new KoreanDynastyInfo("백제", "百济", "Baekje", "百济", -18, 660, [KoreanPeriods.ThreeKingdoms]),
+            SinosphereDynastyNames.Silla => new KoreanDynastyInfo("신라", "新罗", "Silla", "新罗", -57, 935, [KoreanPeriods.ThreeKingdoms, KoreanPeriods.NorthernAndSouthernStates]),
+            SinosphereDynastyNames.Gaya => new KoreanDynastyInfo("가야", "伽倻", "Gaya Confederacy", "伽倻", 42, 562, [KoreanPeriods.ThreeKingdoms]),
+            SinosphereDynastyNames.TrungSisters => new VietnameseDynastyInfo("Hai Bà Trưng", "征氏政权", "Trung sisters", "征", 40, 43, [ImperialChinaPeriods.Han]),
+            SinosphereDynastyNames.CaoWei => new CaoWeiInfo(),
+            SinosphereDynastyNames.ShuHan => new ShuHanInfo(),
+            SinosphereDynastyNames.EasternWu => new EasternWuInfo(),
+            SinosphereDynastyNames.WesternJin => new WesternJinInfo(),
+            SinosphereDynastyNames.EasternJin => new EasternJinInfo(),
+            SinosphereDynastyNames.FormerLiang => new FormerLiangInfo(),
+            SinosphereDynastyNames.LaterLiangOfSixteenKingdoms => new LaterLiangInfo(),
+            SinosphereDynastyNames.SouthernLiang => new SouthernLiangInfo(),
+            SinosphereDynastyNames.WesternLiang => new WesternLiangInfo(),
+            SinosphereDynastyNames.NorthernLiang => new NorthernLiangInfo(),
+            SinosphereDynastyNames.FormerYan => new FormerYanInfo(),
+            SinosphereDynastyNames.LaterYan => new LaterYanInfo(),
+            SinosphereDynastyNames.WesternYan => new SinosphereDynastyInfo("西燕", "Western Yan", "燕", 384, 394, [ImperialChinaPeriods.Jin]),
+            SinosphereDynastyNames.SouthernYan => new SouthernYanInfo(),
+            SinosphereDynastyNames.NorthernYan => new NorthernYanInfo(),
+            SinosphereDynastyNames.FormerQin => new FormerQinInfo(),
+            SinosphereDynastyNames.LaterQin => new LaterQinInfo(),
+            SinosphereDynastyNames.WesternQin => new WesternQinInfo(),
+            SinosphereDynastyNames.FormerZhao => new FormerZhaoInfo(),
+            SinosphereDynastyNames.LaterZhao => new LaterZhaoInfo(),
+            SinosphereDynastyNames.ChengHan => new ChengHanInfo(),
+            SinosphereDynastyNames.HelianXia => new XiaOfSixteenKingdomsInfo(),
+            SinosphereDynastyNames.RanWei => new SinosphereDynastyInfo("冉魏", "Ran Wei", "魏", 350, 352, [ImperialChinaPeriods.Jin]),
+            SinosphereDynastyNames.Dai => new SinosphereDynastyInfo("代", "Dai", "代", 310, 376, [ImperialChinaPeriods.Jin]),
+            SinosphereDynastyNames.LiuSong => new LiuSongInfo(),
+            SinosphereDynastyNames.SouthernQi => new SouthernQiInfo(),
+            SinosphereDynastyNames.Liang => new LiangInfo(),
+            SinosphereDynastyNames.Chen => new ChenInfo(),
+            SinosphereDynastyNames.NorthernWei => new NorthernWeiInfo(),
+            SinosphereDynastyNames.EasternWei => new EasternWeiInfo(),
+            SinosphereDynastyNames.WesternWei => new WesternWeiInfo(),
+            SinosphereDynastyNames.NorthernQi => new NorthernQiInfo(),
+            SinosphereDynastyNames.NorthernZhou => new NorthernZhouInfo(),
+            SinosphereDynastyNames.EarlyLy => new EarlyLyInfo(),
+            SinosphereDynastyNames.Sui => new SuiInfo(),
+            SinosphereDynastyNames.Tang => new TangInfo(),
+            SinosphereDynastyNames.WuZhou => new WuZhouInfo(),
+            SinosphereDynastyNames.Tibetan => new SinosphereDynastyInfo("吐蕃", "Tibetan", new Dictionary<string, string>()
+            {
+                ["mn"] = "Төвөдийн эзэнт гүрэн",
+                ["ru"] = "Тибетская империя",
+                ["ko"] = "토번",
+                ["vi"] = "Thổ Phồn",
+                ["th"] = "จักรวรรดิทิเบต",
+            }, "吐蕃", 618, 842, [ImperialChinaPeriods.Tang]),
+            SinosphereDynastyNames.Balhae => new KoreanDynastyInfo("발해", "渤海", "Balhae", "渤海", 698, 926, [KoreanPeriods.NorthernAndSouthernStates]),
+            SinosphereDynastyNames.Nanzhao => new SinosphereDynastyInfo("南诏", "Nanzhao", new Dictionary<string, string>()
+            {
+                ["mn"] = "Наньжао",
+                ["ru"] = "Наньчжао",
+                ["ko"] = "남조",
+                ["ja"] = "南詔",
+                ["vi"] = "Nam Chiếu",
+                ["th"] = "อาณาจักรน่านเจ้า",
+            }, "南诏", 738, 902, [ImperialChinaPeriods.Tang]),
+            SinosphereDynastyNames.LaterBaekje => new KoreanDynastyInfo("후백제", "后百济", "Later Baekje", "백제", 900, 936, [KoreanPeriods.LaterThreeKingdoms]),
+            SinosphereDynastyNames.LaterGoguryeo => new KoreanDynastyInfo("후고구려", "后高句丽", "Later Goguryeo", "태봉", 901, 918, [KoreanPeriods.LaterThreeKingdoms]),
+            SinosphereDynastyNames.LaterLiang => new LaterLiangOfFiveDynastiesInfo(),
+            SinosphereDynastyNames.LaterTang => new LaterTangInfo(),
+            SinosphereDynastyNames.LaterJinOfFiveDynasties => new LaterJinOfFiveDynastiesInfo(),
+            SinosphereDynastyNames.LaterHan => new LaterHanInfo(),
+            SinosphereDynastyNames.LaterZhou => new LaterZhouInfo(),
+            SinosphereDynastyNames.YangWu => new WuOfTenKingdomsInfo(),
+            SinosphereDynastyNames.SouthernTang => new SouthernTangInfo(),
+            SinosphereDynastyNames.FormerShu => new FormerShuInfo(),
+            SinosphereDynastyNames.LaterShu => new LaterShuInfo(),
+            SinosphereDynastyNames.Wuyue => new WuyueInfo(),
+            SinosphereDynastyNames.Min => new MinInfo(),
+            SinosphereDynastyNames.Chu => new SouthernChuInfo(),
+            SinosphereDynastyNames.SouthernHan => new SouthernHanInfo(),
+            SinosphereDynastyNames.Jingnan => new JingnanInfo(),
+            SinosphereDynastyNames.NorthernHan => new NorthernHanInfo(),
+            SinosphereDynastyNames.NorthernSong => new NorthernSongInfo(),
+            SinosphereDynastyNames.SouthernSong => new SouthernSongInfo(),
+            SinosphereDynastyNames.Liao => new LiaoInfo(),
+            SinosphereDynastyNames.WesternLiao => new WesternLiaoInfo(),
+            SinosphereDynastyNames.Goryeo => new KoreanDynastyInfo("고려", "高丽", "Goryeo", "高丽", 918, 1392, [KoreanPeriods.Goryeo]),
+            SinosphereDynastyNames.Dali => new SinosphereDynastyInfo("大理", "Dali", new Dictionary<string, string>()
+            {
+                ["mn"] = "Дали улс",
+                ["ru"] = "Дали",
+                ["ko"] = "대리국",
+                ["vi"] = "Đại Lý",
+                ["th"] = "อาณาจักรต้าหลี่",
+            }, "大理", 937, 1253, [ImperialChinaPeriods.FiveDynastiesAndTenKingdoms, ImperialChinaPeriods.SongAndContemporaries]),
+            SinosphereDynastyNames.Ngo => new VietnameseDynastyInfo("Nhà Ngô", "吴朝", "Ngo", "静海军", 939, 965, [ImperialChinaPeriods.FiveDynastiesAndTenKingdoms, ImperialChinaPeriods.SongAndContemporaries]),
+            SinosphereDynastyNames.Dinh => new DinhInfo(),
+            SinosphereDynastyNames.EarlyLe => new EarlyLeInfo(),
+            SinosphereDynastyNames.Ly => new LyInfo(),
+            SinosphereDynastyNames.WesternXia => new WesternXiaInfo(),
+            SinosphereDynastyNames.Jin => new JinInfo(),
+            SinosphereDynastyNames.Tran => new TranInfo(),
+            SinosphereDynastyNames.Yuan => new YuanInfo(),
+            SinosphereDynastyNames.GoldenHorde => new MongolUlusInfo("金帐汗国", "钦察汗国", "Golden Horde", "Алтан Орд", "اردوی زرین", "术赤兀鲁思", "Jochi Ulus", "Зүчийн улс", "اُلوسِ جوجی", "Ulūs-i Jūchī", 1242, 1502, [ImperialChinaPeriods.Yuan, ImperialChinaPeriods.Ming]),
+            SinosphereDynastyNames.ChagataiKhanate => new MongolUlusInfo("察合台汗国", null, "Chagatai Khanate", "Цагаадайн ханлиг", "خانات جغتای", "察合台兀鲁思", "Chagatai Ulus", "Цагадайн улс", "اُلوسِ جغتای", "Ulūs-i Chaghatāy", 1225, 1347, [ImperialChinaPeriods.Yuan, ImperialChinaPeriods.Ming]),
+            SinosphereDynastyNames.Ilkhanate => new MongolUlusInfo("伊利汗国", "旭烈兀汗国", "Ilkhanate", "Ил хаант улс", "ایلخانان", "旭烈兀兀鲁思", "Hülegü Ulus", "Хүлэгүгийн улс", "اُلوسِ هولاکو", "Ulūs-i Hūlākū", 1256, 1335, [ImperialChinaPeriods.Yuan]),
+            SinosphereDynastyNames.NorthernYuan => new NorthernYuanInfo(),
+            SinosphereDynastyNames.HanSong => new SinosphereDynastyInfo("韩宋", "Han Song", "宋", 1355, 1366, [ImperialChinaPeriods.Yuan]),
+            SinosphereDynastyNames.Ming => new MingInfo(),
+            SinosphereDynastyNames.Joseon => new KoreanDynastyInfo("조선", "朝鲜", "Joseon", "朝鲜", 1392, 1910, [KoreanPeriods.Joseon, KoreanPeriods.KoreanEmpire, ImperialChinaPeriods.Ming, ImperialChinaPeriods.Qing]),
+            SinosphereDynastyNames.Ho => new HoInfo(),
+            SinosphereDynastyNames.LaterTran => new LaterTranInfo(),
+            SinosphereDynastyNames.PrimitiveLe => new PrimitiveLeInfo(),
+            SinosphereDynastyNames.Mac => new MacInfo(),
+            SinosphereDynastyNames.RestoredLe => new RestoredLeInfo(),
+            SinosphereDynastyNames.GreatShun => new SinosphereDynastyInfo("大顺", "Great Shun", "大顺", 1644, 1645, [ImperialChinaPeriods.Ming, ImperialChinaPeriods.Qing]),
+            SinosphereDynastyNames.GreatXi => new SinosphereDynastyInfo("大西", "Great Xi", "大西", 1644, 1647, [ImperialChinaPeriods.Ming, ImperialChinaPeriods.Qing]),
+            SinosphereDynastyNames.SouthernMing => new SinosphereDynastyInfo("南明", "Southern Ming", "明", 1644, 1662, [ImperialChinaPeriods.Ming, ImperialChinaPeriods.Qing]),
+            SinosphereDynastyNames.ZhengMing => new SinosphereDynastyInfo("郑明", "Zheng Ming (Ming-Zheng regime)", "郑氏", 1661, 1683, [ImperialChinaPeriods.Ming, ImperialChinaPeriods.Qing]),
+            SinosphereDynastyNames.LaterJin => new LaterJinInfo(),
+            SinosphereDynastyNames.Qing => new QingInfo(),
+            SinosphereDynastyNames.TaipingHeavenlyKingdom => new SinosphereDynastyInfo("太平天国", "Taiping Heavenly Kingdom", "太平天国", 1851, 1864, [ImperialChinaPeriods.Qing]),
+            SinosphereDynastyNames.DzungarKhanate => new MongolKhanateInfo("准噶尔汗国", "Dzungar Khanate", "Зүүнгарын хаант улс", "准噶尔汗国", "Зүүнгарын хаант улс", 1634, 1758, [ImperialChinaPeriods.Ming, ImperialChinaPeriods.Qing]),
+            SinosphereDynastyNames.TaySon => new TaySonInfo(),
+            SinosphereDynastyNames.Nguyen => new NguyenInfo(),
+            SinosphereDynastyNames.Hongxian => new HongxianInfo(),
+            SinosphereDynastyNames.Manchukuo => new ManchukuoInfo(),
+            _ => throw new NotSupportedException($"The dynasty {name} is not supported."),
+        };
 }

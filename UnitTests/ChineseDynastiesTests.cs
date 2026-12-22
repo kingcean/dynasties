@@ -452,6 +452,194 @@ public sealed class DynastyTests
     }
 
     [TestMethod]
+    public void TypedChineseDynastyKeysMatchFactoryNames()
+    {
+        Assert.AreEqual(SinosphereDynastyNames.WesternHan, Dynasties.WesternHan.Key);
+        Assert.AreEqual(SinosphereDynastyNames.GengshiHan, Dynasties.Xuanhan.Key);
+        Assert.AreEqual(SinosphereDynastyNames.LaterLiangOfSixteenKingdoms, Dynasties.LaterLiang.Key);
+        Assert.AreEqual(SinosphereDynastyNames.LaterLiang, Dynasties.LaterLiangOfFiveDynasties.Key);
+        Assert.AreEqual(SinosphereDynastyNames.LaterJin, Dynasties.LaterJin.Key);
+        Assert.AreEqual(SinosphereDynastyNames.Qing, Dynasties.Qing.Key);
+
+        var matchedTypes = new HashSet<Type>();
+        foreach (var name in Enum.GetValues<SinosphereDynastyNames>().Distinct())
+        {
+            var dynasty = name.GetDynasty();
+            var concreteType = dynasty.GetType();
+            var baseType = concreteType;
+            while (baseType != null && (!baseType.IsGenericType || baseType.GetGenericTypeDefinition() != typeof(BaseChineseDynastyInfo<>)))
+                baseType = baseType.BaseType;
+            if (baseType == null) continue;
+
+            var key = concreteType.GetField("Key", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.DeclaredOnly);
+            Assert.IsNotNull(key, $"Missing Key field on {concreteType.Name}.");
+            Assert.AreEqual(typeof(SinosphereDynastyNames), key.FieldType);
+            Assert.AreEqual(name, key.GetValue(dynasty), $"Incorrect Key on {concreteType.Name}.");
+            Assert.IsTrue(matchedTypes.Add(concreteType), $"Multiple factory names for {concreteType.Name}.");
+        }
+
+        var declaredTypes = typeof(Dynasties).GetNestedTypes()
+            .Where(type => !type.IsAbstract && type.BaseType != null)
+            .Where(type =>
+            {
+                var baseType = type.BaseType;
+                while (baseType != null && (!baseType.IsGenericType || baseType.GetGenericTypeDefinition() != typeof(BaseChineseDynastyInfo<>)))
+                    baseType = baseType.BaseType;
+                return baseType != null;
+            })
+            .ToArray();
+        Assert.AreEqual(65, matchedTypes.Count);
+        CollectionAssert.AreEquivalent(declaredTypes, matchedTypes.ToArray());
+    }
+
+    [TestMethod]
+    public void ChineseDynastiesExposeVietnameseAndThaiNames()
+    {
+        (SinosphereDynastyInfo Dynasty, string Vietnamese, string Thai)[] cases =
+        [
+            (SinosphereDynastyNames.Xia.GetDynasty(), "Nhà Hạ", "ราชวงศ์เซี่ย"),
+            (SinosphereDynastyNames.Shang.GetDynasty(), "Nhà Thương", "ราชวงศ์ซาง"),
+            (SinosphereDynastyNames.WesternZhou.GetDynasty(), "Tây Chu", "ราชวงศ์โจวตะวันตก"),
+            (SinosphereDynastyNames.EasternZhou.GetDynasty(), "Đông Chu", "ราชวงศ์โจวตะวันออก"),
+            (SinosphereDynastyNames.Qin.GetDynasty(), "Nhà Tần", "ราชวงศ์ฉิน"),
+            (SinosphereDynastyNames.Tibetan.GetDynasty(), "Thổ Phồn", "จักรวรรดิทิเบต"),
+            (SinosphereDynastyNames.Nanzhao.GetDynasty(), "Nam Chiếu", "อาณาจักรน่านเจ้า"),
+            (SinosphereDynastyNames.Dali.GetDynasty(), "Đại Lý", "อาณาจักรต้าหลี่"),
+            (Dynasties.WesternHan, "Tây Hán", "ราชวงศ์ฮั่นตะวันตก"),
+            (Dynasties.Xuanhan, "Huyền Hán", "เสวียนฮั่น"),
+            (Dynasties.CaoWei, "Tào Ngụy", "วุยก๊ก"),
+            (Dynasties.ShuHan, "Thục Hán", "จ๊กก๊ก"),
+            (Dynasties.FormerLiang, "Tiền Lương", "เฉียนเหลียง"),
+            (Dynasties.LaterLiang, "Hậu Lương", "โฮ่วเหลียง"),
+            (Dynasties.LaterLiangOfFiveDynasties, "Hậu Lương", "ราชวงศ์เหลียงยุคหลัง"),
+            (Dynasties.LiuSong, "Lưu Tống", "ราชวงศ์หลิวซ่ง"),
+            (Dynasties.Tang, "Nhà Đường", "ราชวงศ์ถัง"),
+            (Dynasties.Yuan, "Nhà Nguyên", "ราชวงศ์หยวน"),
+            (Dynasties.LaterJin, "Hậu Kim", "ราชวงศ์จินยุคหลัง"),
+            (Dynasties.Qing, "Nhà Thanh", "ราชวงศ์ชิง"),
+        ];
+        var original = System.Globalization.CultureInfo.CurrentUICulture;
+        try
+        {
+            foreach (var (dynasty, vietnamese, thai) in cases)
+            {
+                foreach (var (culture, expected) in new[]
+                {
+                    ("vi-VN", vietnamese), ("th-TH", thai),
+                    ("zh-CN", dynasty.HistoriographicalDesignationChinese),
+                    ("en-US", dynasty.HistoriographicalDesignationEnglish),
+                })
+                {
+                    System.Globalization.CultureInfo.CurrentUICulture = System.Globalization.CultureInfo.GetCultureInfo(culture);
+                    Assert.AreEqual(expected, dynasty.HistoriographicalDesignation, $"Unexpected {culture} name for {dynasty.HistoriographicalDesignationChinese}.");
+                }
+            }
+
+            var count = 0;
+            foreach (var name in Enum.GetValues<SinosphereDynastyNames>().Distinct())
+            {
+                var dynasty = name.GetDynasty();
+                var type = dynasty.GetType();
+                while (type != null && (!type.IsGenericType || type.GetGenericTypeDefinition() != typeof(BaseChineseDynastyInfo<>)))
+                    type = type.BaseType;
+                if (type == null) continue;
+                count++;
+                foreach (var culture in new[] { "vi-VN", "th-TH" })
+                {
+                    System.Globalization.CultureInfo.CurrentUICulture = System.Globalization.CultureInfo.GetCultureInfo(culture);
+                    var actual = dynasty.HistoriographicalDesignation;
+                    Assert.IsFalse(string.IsNullOrWhiteSpace(actual), $"Missing {culture} name for {name}.");
+                    Assert.AreNotEqual(dynasty.HistoriographicalDesignationChinese, actual, $"Chinese fallback for {name} in {culture}.");
+                    Assert.AreNotEqual(dynasty.HistoriographicalDesignationEnglish, actual, $"English fallback for {name} in {culture}.");
+                }
+            }
+
+            Assert.AreEqual(65, count);
+        }
+        finally
+        {
+            System.Globalization.CultureInfo.CurrentUICulture = original;
+        }
+    }
+
+    [TestMethod]
+    public void TypedChineseDynastiesRegisterEveryRequestedLanguage()
+    {
+        var field = typeof(BaseSinosphereDynastyInfo).GetField("localizedHistoriographicalDesignationMap", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic);
+        Assert.IsNotNull(field);
+        var original = System.Globalization.CultureInfo.CurrentUICulture;
+        try
+        {
+            var count = 0;
+            foreach (var name in Enum.GetValues<SinosphereDynastyNames>().Distinct())
+            {
+                var dynasty = name.GetDynasty();
+                var type = dynasty.GetType();
+                while (type != null && (!type.IsGenericType || type.GetGenericTypeDefinition() != typeof(BaseChineseDynastyInfo<>)))
+                    type = type.BaseType;
+                if (type == null) continue;
+                count++;
+                var names = field.GetValue(dynasty) as IDictionary<string, string>;
+                Assert.IsNotNull(names, $"Missing name map for {name}.");
+                foreach (var (language, culture) in new[]
+                {
+                    ("ko", "ko-KR"), ("mn", "mn-MN"), ("th", "th-TH"),
+                    ("vi", "vi-VN"), ("ja", "ja-JP"), ("ru", "ru-RU"),
+                })
+                {
+                    Assert.IsTrue(names.TryGetValue(language, out var expected), $"Missing {language} name for {name}.");
+                    Assert.IsFalse(string.IsNullOrWhiteSpace(expected), $"Empty {language} name for {name}.");
+                    System.Globalization.CultureInfo.CurrentUICulture = System.Globalization.CultureInfo.GetCultureInfo(culture);
+                    Assert.AreEqual(expected, dynasty.HistoriographicalDesignation, $"Unexpected {culture} name for {name}.");
+                }
+            }
+
+            Assert.AreEqual(65, count);
+        }
+        finally
+        {
+            System.Globalization.CultureInfo.CurrentUICulture = original;
+        }
+    }
+
+    [TestMethod]
+    public void EarlyAndRegionalStatesExposeLocalizedHistoriographicalNames()
+    {
+        (SinosphereDynastyNames Name, string Chinese, string English, string Mongolian, string Russian, string Korean, string Japanese)[] cases =
+        [
+            (SinosphereDynastyNames.Xia, "夏", "Xia", "Ся улс", "Ся", "하나라", "夏"),
+            (SinosphereDynastyNames.Shang, "商", "Shang", "Шан улс", "Шан", "상나라", "商"),
+            (SinosphereDynastyNames.WesternZhou, "西周", "Western Zhou", "Баруун Жоу", "Западная Чжоу", "서주", "西周"),
+            (SinosphereDynastyNames.EasternZhou, "东周", "Eastern Zhou", "Зүүн Жоу", "Восточная Чжоу", "동주", "東周"),
+            (SinosphereDynastyNames.Qin, "秦", "Qin", "Цинь улс", "Цинь", "진나라", "秦"),
+            (SinosphereDynastyNames.Tibetan, "吐蕃", "Tibetan", "Төвөдийн эзэнт гүрэн", "Тибетская империя", "토번", "吐蕃"),
+            (SinosphereDynastyNames.Nanzhao, "南诏", "Nanzhao", "Наньжао", "Наньчжао", "남조", "南詔"),
+            (SinosphereDynastyNames.Dali, "大理", "Dali", "Дали улс", "Дали", "대리국", "大理"),
+        ];
+        var original = System.Globalization.CultureInfo.CurrentUICulture;
+        try
+        {
+            foreach (var (name, chinese, english, mongolian, russian, korean, japanese) in cases)
+            {
+                var dynasty = name.GetDynasty();
+                foreach (var (culture, expected) in new[]
+                {
+                    ("mn-MN", mongolian), ("ru-RU", russian), ("ko-KR", korean), ("ja-JP", japanese),
+                    ("zh-CN", chinese), ("en-US", english), ("fr-FR", english),
+                })
+                {
+                    System.Globalization.CultureInfo.CurrentUICulture = System.Globalization.CultureInfo.GetCultureInfo(culture);
+                    Assert.AreEqual(expected, dynasty.HistoriographicalDesignation, $"Unexpected {culture} name for {name}.");
+                }
+            }
+        }
+        finally
+        {
+            System.Globalization.CultureInfo.CurrentUICulture = original;
+        }
+    }
+
+    [TestMethod]
     public void SelectedDynastiesExposeLocalizedHistoriographicalNames()
     {
         (SinosphereDynastyInfo Dynasty, string Russian, string Japanese, string Korean, string Mongolian)[] cases =
@@ -463,6 +651,19 @@ public sealed class DynastyTests
             (Dynasties.EasternWu, "Восточное У", "東呉", "동오", "Зүүн У"),
             (Dynasties.WesternJin, "Западная Цзинь", "西晋", "서진", "Баруун Жинь"),
             (Dynasties.EasternJin, "Восточная Цзинь", "東晋", "동진", "Зүүн Жинь"),
+            (Dynasties.Xin, "Синь", "新", "신나라", "Шинь улс"),
+            (Dynasties.Xuanhan, "Сюань Хань", "玄漢", "현한", "Сюань Хань"),
+            (Dynasties.FormerLiang, "Ранняя Лян", "前涼", "전량", "Түрүү Лян"),
+            (Dynasties.LaterYan, "Поздняя Янь", "後燕", "후연", "Хожуу Янь"),
+            (Dynasties.WesternQin, "Западная Цинь", "西秦", "서진", "Баруун Цинь"),
+            (Dynasties.HelianXia, "Ся Хэлянь", "胡夏", "호하", "Хэлянь Ся"),
+            (Dynasties.LiuSong, "Лю Сун", "劉宋", "유송", "Лю Сүн"),
+            (Dynasties.SouthernQi, "Южная Ци", "南斉", "남제", "Өмнөд Ци"),
+            (Dynasties.NorthernWei, "Северная Вэй", "北魏", "북위", "Умард Вэй"),
+            (Dynasties.WuZhou, "У Чжоу", "武周", "무주", "У Жоу"),
+            (Dynasties.LaterLiangOfFiveDynasties, "Поздняя Лян", "後梁", "후량", "Хожуу Лян"),
+            (Dynasties.Wuyue, "У Юэ", "呉越", "오월", "Уюэ"),
+            (Dynasties.Jingnan, "Цзиннань", "荊南", "형남", "Жиннан"),
             (Dynasties.Sui, "Суй", "隋", "수나라", "Сүй"),
             (Dynasties.Tang, "Тан", "唐", "당나라", "Тан"),
             (Dynasties.WesternLiao, "Западное Ляо", "西遼", "서요", "Баруун Ляо"),
@@ -476,6 +677,8 @@ public sealed class DynastyTests
             (Dynasties.Ming, "Мин", "明", "명나라", "Мин улс"),
             (Dynasties.LaterJin, "Поздняя Цзинь", "後金", "후금", "Хожуу Алтан улс"),
             (Dynasties.Qing, "Цин", "清", "청나라", "Чин улс"),
+            (SinosphereDynastyNames.Hongxian.GetDynasty(), "Империя Хунсянь", "洪憲帝制", "홍헌제제", "Хунсяний эзэнт улс"),
+            (SinosphereDynastyNames.Manchukuo.GetDynasty(), "Маньчжоу-го", "満洲国", "만주국", "Манж-го"),
         ];
         var original = System.Globalization.CultureInfo.CurrentUICulture;
         try

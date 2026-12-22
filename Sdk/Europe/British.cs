@@ -153,9 +153,9 @@ public static partial class Dynasties
     /// <exception cref="NotSupportedException">The dynasty is not supported.</exception>
     /// <remarks>Dates are inclusive year ranges and may include interruptions or overlapping branches.</remarks>
     public static BritishDynastyInfo GetDynasty(this BritishDynastyNames name)
-        => britishDynastyCache.GetOrAdd(name, CreateBritishDynasty);
+        => britishDynastyCache.GetOrAdd(name, CreateDynasty);
 
-    private static BritishDynastyInfo CreateBritishDynasty(BritishDynastyNames name)
+    private static BritishDynastyInfo CreateDynasty(BritishDynastyNames name)
         => name switch
         {
             BritishDynastyNames.Wessex => new("Domus Westsaxonum", "Οίκος του Ουέσσεξ", "House of Wessex", "maison de Wessex", "Haus Wessex", "casato di Wessex", "Уэссекская династия", "威塞克斯王朝", "Teach Wessex", "Tŷ Wessex", 927, 1066, [BritishPolityNames.England]),

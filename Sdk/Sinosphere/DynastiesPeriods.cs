@@ -10,6 +10,11 @@ namespace Violty.Globalization;
 public class ImperialChinaDynastiesPeriodCollection
 {
     /// <summary>
+    /// Gets the Five Emperors period (五帝; c. 2698–2205 BCE).
+    /// </summary>
+    public SinosphereDynastiesPeriodInfo FiveEmperors { get; } = new("五帝", "Five Emperors", -2698, -2205);
+
+    /// <summary>
     /// Gets the Xia period (夏; c. 2070–1600 BCE).
     /// </summary>
     public SinosphereDynastiesPeriodInfo Xia { get; } = new("夏", "Xia", -2070, -1600);

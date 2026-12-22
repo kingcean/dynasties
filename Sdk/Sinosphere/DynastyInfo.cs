@@ -93,6 +93,47 @@ public class SinosphereDynastyInfo : BaseSinosphereDynastyInfo
     }
 
     /// <summary>
+    /// Initializes a new instance of the <see cref="SinosphereDynastyInfo"/> class.
+    /// </summary>
+    /// <remarks>The dynasty or state continues to the present.</remarks>
+    /// <param name="chineseName">The Chinese historiographical designation.</param>
+    /// <param name="englishName">The English historiographical designation.</param>
+    /// <param name="otherLanguageNames">The historiographical designations in other languages.</param>
+    /// <param name="officialName">The official state or dynasty name.</param>
+    /// <param name="startYear">The starting year; negative values represent BCE.</param>
+    /// <param name="periods">The historical periods associated with this dynasty or state.</param>
+    public SinosphereDynastyInfo(string chineseName, string englishName, IDictionary<string, string> otherLanguageNames, string officialName, int startYear, IReadOnlyList<SinosphereDynastiesPeriodInfo> periods)
+    {
+        HistoriographicalDesignationChinese = chineseName;
+        HistoriographicalDesignationEnglish = englishName;
+        OfficialName = officialName;
+        StartYear = startYear;
+        Periods = periods ?? [];
+        if (otherLanguageNames is null) return;
+        foreach (var kv in otherLanguageNames)
+        {
+            if (!string.IsNullOrWhiteSpace(kv.Key) && !string.IsNullOrWhiteSpace(kv.Value))
+                RegisterHistoriographicalDesignation(kv.Key, kv.Value);
+        }
+    }
+
+    /// <summary>
+    /// Initializes a new instance of the <see cref="SinosphereDynastyInfo"/> class.
+    /// </summary>
+    /// <param name="chineseName">The Chinese historiographical designation.</param>
+    /// <param name="englishName">The English historiographical designation.</param>
+    /// <param name="otherLanguageNames">The historiographical designations in other languages.</param>
+    /// <param name="officialName">The official state or dynasty name.</param>
+    /// <param name="startYear">The starting year; negative values represent BCE.</param>
+    /// <param name="endYear">The ending year; negative values represent BCE.</param>
+    /// <param name="periods">The historical periods associated with this dynasty or state.</param>
+    public SinosphereDynastyInfo(string chineseName, string englishName, IDictionary<string, string> otherLanguageNames, string officialName, int startYear, int endYear, IReadOnlyList<SinosphereDynastiesPeriodInfo> periods)
+        : this(chineseName, englishName, otherLanguageNames, officialName, startYear, periods)
+    {
+        EndYear = endYear;
+    }
+
+    /// <summary>
     /// Gets the historical periods associated with this dynasty or state.
     /// </summary>
     public IReadOnlyList<SinosphereDynastiesPeriodInfo> Periods { get; }
@@ -532,25 +573,16 @@ public class MongolUlusInfo(string chineseName, string? chineseName2, string eng
 /// <summary>
 /// Provides dynasty information and Zhou-era phase details for a feudal state.
 /// </summary>
-public class ZhouFeudalStateInfo : SinosphereDynastyInfo
+/// <param name="chineseName">The Chinese historiographical designation.</param>
+/// <param name="englishName">The English historiographical designation.</param>
+/// <param name="officialName">The official state name.</param>
+/// <param name="startYear">The starting year; negative values represent BCE.</param>
+/// <param name="endYear">The ending year; negative values represent BCE.</param>
+/// <param name="period">The Zhou phases associated with the state.</param>
+public class ZhouFeudalStateInfo(string chineseName, string englishName, string officialName, int startYear, int endYear, IReadOnlyList<ZhouPeriod> period) : SinosphereDynastyInfo(chineseName, englishName, officialName, startYear, endYear, [Dynasties.ImperialChinaPeriods.Zhou])
 {
-    /// <summary>
-    /// Initializes a new instance of the <see cref="ZhouFeudalStateInfo"/> class.
-    /// </summary>
-    /// <param name="chineseName">The Chinese historiographical designation.</param>
-    /// <param name="englishName">The English historiographical designation.</param>
-    /// <param name="officialName">The official state name.</param>
-    /// <param name="startYear">The starting year; negative values represent BCE.</param>
-    /// <param name="endYear">The ending year; negative values represent BCE.</param>
-    /// <param name="period">The Zhou phases associated with the state.</param>
-    public ZhouFeudalStateInfo(string chineseName, string englishName, string officialName, int startYear, int endYear, IReadOnlyList<ZhouPeriod> period)
-        : base(chineseName, englishName, officialName, startYear, endYear, [Dynasties.ImperialChinaPeriods.Zhou])
-    {
-        ZhouPeriods = period ?? [];
-    }
-
     /// <summary>
     /// Gets the Zhou historical phases associated with this state.
     /// </summary>
-    public IReadOnlyList<ZhouPeriod> ZhouPeriods { get; }
+    public IReadOnlyList<ZhouPeriod> ZhouPeriods { get; } = period ?? [];
 }

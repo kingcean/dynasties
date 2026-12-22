@@ -4,14 +4,24 @@ using System.Collections.Generic;
 namespace Violty.Globalization;
 
 /// <summary>
-/// Identifies dynasties and historical states of Chinese empire sphere.
+/// <para>Identifies dynasties and historical states of Sinosphere.</para>
+/// <para>The dynasties and regimes listed at the outset include:</para>
+/// <list type="bullet">
+/// <item>China’s unified dynasties (such as the Tang dynasty);</item>
+/// <item>Major Korean dynasties, such as Joseon;</item>
+/// <item>Major Vietnamese dynasties, such as the Nguyễn dynasty);</item>
+/// <item>Major regimes on various sides during periods of division, such as the Three Kingdoms;</item>
+/// <item>Local separatist and regional regimes, such as Later Jin;</item>
+/// <item>Important rebel regimes, such as the Taiping Heavenly Kingdom;</item>
+/// <item>Some special regimes that were not considered legitimate, such as Manchukuo.</item>
+/// </list>
 /// </summary>
 public enum SinosphereDynastyNames
 {
     /// <summary>
     /// Shun (舜虞; c. 2255–2205 BCE).
     /// </summary>
-    Shun = 0x1000,
+    Shun = 0x1500,
 
     /// <summary>
     /// Xia (夏; c. 2070–1600 BCE).
@@ -106,22 +116,22 @@ public enum SinosphereDynastyNames
     /// <summary>
     /// Cao Wei (曹魏; 220–265 CE).
     /// </summary>
-    CaoWei = 0x6710,
+    CaoWei = 0x7010,
 
     /// <summary>
     /// Shu Han (蜀汉; 221–263 CE).
     /// </summary>
-    ShuHan = 0x6720,
+    ShuHan = 0x7020,
 
     /// <summary>
     /// Eastern Wu (东吴; 222–280 CE).
     /// </summary>
-    EasternWu = 0x6730,
+    EasternWu = 0x7030,
 
     /// <summary>
     /// Western Jin (西晋; 265–316 CE).
     /// </summary>
-    WesternJin = 0x7000,
+    WesternJin = 0x7100,
 
     /// <summary>
     /// Eastern Jin (东晋; 317–420 CE).
@@ -131,452 +141,452 @@ public enum SinosphereDynastyNames
     /// <summary>
     /// Former Liang (前凉; 320–376 CE).
     /// </summary>
-    FormerLiang = 0x7401,
+    FormerLiang = 0x7301,
 
     /// <summary>
     /// Later Liang (后凉; one of the Sixteen Kingdoms; 386–403 CE).
     /// </summary>
-    LaterLiangOfSixteenKingdoms = 0x7402,
+    LaterLiangOfSixteenKingdoms = 0x7302,
 
     /// <summary>
     /// Southern Liang (南凉; 397–414 CE).
     /// </summary>
-    SouthernLiang = 0x7403,
+    SouthernLiang = 0x7303,
 
     /// <summary>
     /// Western Liang (西凉; 400–421 CE).
     /// </summary>
-    WesternLiang = 0x7404,
+    WesternLiang = 0x7304,
 
     /// <summary>
     /// Northern Liang (北凉; 397–439 CE).
     /// </summary>
-    NorthernLiang = 0x7405,
+    NorthernLiang = 0x7305,
 
     /// <summary>
     /// Former Yan (前燕; 337–370 CE).
     /// </summary>
-    FormerYan = 0x7411,
+    FormerYan = 0x7311,
 
     /// <summary>
     /// Later Yan (后燕; 384–407 CE).
     /// </summary>
-    LaterYan = 0x7412,
+    LaterYan = 0x7312,
 
     /// <summary>
     /// Western Yan (西燕; 384–394 CE).
     /// </summary>
-    WesternYan = 0x7413,
+    WesternYan = 0x7313,
 
     /// <summary>
     /// Southern Yan (南燕; 398–410 CE).
     /// </summary>
-    SouthernYan = 0x7414,
+    SouthernYan = 0x7314,
 
     /// <summary>
     /// Northern Yan (北燕; 407–436 CE).
     /// </summary>
-    NorthernYan = 0x7415,
+    NorthernYan = 0x7315,
 
     /// <summary>
     /// Former Qin (前秦; 351–394 CE).
     /// </summary>
-    FormerQin = 0x7421,
+    FormerQin = 0x7321,
 
     /// <summary>
     /// Later Qin (后秦; 384–417 CE).
     /// </summary>
-    LaterQin = 0x7422,
+    LaterQin = 0x7322,
 
     /// <summary>
     /// Western Qin (西秦; 385–431 CE).
     /// </summary>
-    WesternQin = 0x7423,
+    WesternQin = 0x7323,
 
     /// <summary>
     /// Former Zhao (前赵; 304–329 CE).
     /// </summary>
-    FormerZhao = 0x7431,
+    FormerZhao = 0x7331,
 
     /// <summary>
     /// Later Zhao (后赵; 319–351 CE).
     /// </summary>
-    LaterZhao = 0x7432,
+    LaterZhao = 0x7332,
 
     /// <summary>
     /// Cheng Han (成汉; 304–347 CE).
     /// </summary>
-    ChengHan = 0x7441,
+    ChengHan = 0x7341,
 
     /// <summary>
     /// Helian Xia (胡夏; 407–431 CE).
     /// </summary>
-    HelianXia = 0x7451,
+    HelianXia = 0x7351,
 
     /// <summary>
     /// Ran Wei (冉魏; 350–352 CE).
     /// </summary>
-    RanWei = 0x7461,
+    RanWei = 0x7361,
 
     /// <summary>
     /// Dai (代国; 310–376 CE).
     /// </summary>
-    Dai = 0x7471,
+    Dai = 0x7371,
 
     /// <summary>
     /// Liu Song (刘宋; 420–479 CE).
     /// </summary>
-    LiuSong = 0x8001,
+    LiuSong = 0x7401,
 
     /// <summary>
     /// Southern Qi (南齐; 479–502 CE).
     /// </summary>
-    SouthernQi = 0x8002,
+    SouthernQi = 0x7402,
 
     /// <summary>
     /// Liang (梁; 502–557 CE).
     /// </summary>
-    Liang = 0x8003,
+    Liang = 0x7403,
 
     /// <summary>
     /// Chen (陈; 557–589 CE).
     /// </summary>
-    Chen = 0x8004,
+    Chen = 0x7404,
 
     /// <summary>
     /// Northern Wei (北魏; 386–534 CE).
     /// </summary>
-    NorthernWei = 0x8011,
+    NorthernWei = 0x7411,
 
     /// <summary>
     /// Eastern Wei (东魏; 534–550 CE).
     /// </summary>
-    EasternWei = 0x8012,
+    EasternWei = 0x7412,
 
     /// <summary>
     /// Western Wei (西魏; 535–557 CE).
     /// </summary>
-    WesternWei = 0x8013,
+    WesternWei = 0x7413,
 
     /// <summary>
     /// Northern Qi (北齐; 550–577 CE).
     /// </summary>
-    NorthernQi = 0x8014,
+    NorthernQi = 0x7414,
 
     /// <summary>
     /// Northern Zhou (北周; 557–581 CE).
     /// </summary>
-    NorthernZhou = 0x8015,
+    NorthernZhou = 0x7415,
 
     /// <summary>
     /// Early Ly (前李朝 / 万春 / Nhà Tiền Lý; 544-602 CE).
     /// </summary>
-    EarlyLy = 0x8100,
+    EarlyLy = 0x7500,
 
     /// <summary>
     /// Sui (隋; 581–618 CE).
     /// </summary>
-    Sui = 0x9000,
+    Sui = 0x8000,
 
     /// <summary>
     /// Tang (唐; 618–907 CE).
     /// </summary>
-    Tang = 0xA000,
+    Tang = 0x9000,
 
     /// <summary>
     /// Wu Zhou (武周; 690–705 CE).
     /// </summary>
-    WuZhou = 0xA010,
+    WuZhou = 0x9010,
 
     /// <summary>
     /// Tibetan (吐蕃; 618-842 CE).
     /// </summary>
-    Tibetan = 0xA100,
+    Tibetan = 0x9100,
 
     /// <summary>
     /// Balhae (渤海 / 振國 / 발해 / Bohai; 698–926 CE).
     /// </summary>
-    Balhae = 0xA200,
+    Balhae = 0x9200,
 
     /// <summary>
     /// Nanzhao (南诏; 738–902 CE).
     /// </summary>
-    Nanzhao = 0xA300,
+    Nanzhao = 0x9300,
 
     /// <summary>
     /// Later Baekje (后百济 / 후백제; 900-936 CE).
     /// </summary>
-    LaterBaekje = 0xA410,
+    LaterBaekje = 0x9410,
 
     /// <summary>
     /// Later Goguryeo (后高句丽 / 후고구려; 901-918 CE).
     /// </summary>
-    LaterGoguryeo = 0xA420,
+    LaterGoguryeo = 0x9420,
 
     /// <summary>
     /// Later Liang (后梁; 907–923 CE).
     /// </summary>
-    LaterLiang = 0xB001,
+    LaterLiang = 0xA001,
 
     /// <summary>
     /// Later Tang (后唐; 923–936 CE).
     /// </summary>
-    LaterTang = 0xB002,
+    LaterTang = 0xA002,
 
     /// <summary>
     /// Later Jin (后晋; one of the Five Dynasties; 936–947 CE).
     /// </summary>
-    LaterJinOfFiveDynasties = 0xB003,
+    LaterJinOfFiveDynasties = 0xA003,
 
     /// <summary>
     /// Later Han (后汉; 947–951 CE).
     /// </summary>
-    LaterHan = 0xB004,
+    LaterHan = 0xA004,
 
     /// <summary>
     /// Later Zhou (后周; 951–960 CE).
     /// </summary>
-    LaterZhou = 0xB005,
+    LaterZhou = 0xA005,
 
     /// <summary>
     /// Yang Wu (杨吴; 902–937 CE).
     /// </summary>
-    YangWu = 0xB011,
+    YangWu = 0xA011,
 
     /// <summary>
     /// Southern Tang (南唐; 937–975 CE).
     /// </summary>
-    SouthernTang = 0xB012,
+    SouthernTang = 0xA012,
 
     /// <summary>
     /// Former Shu (前蜀; 907–925 CE).
     /// </summary>
-    FormerShu = 0xB013,
+    FormerShu = 0xA013,
 
     /// <summary>
     /// Later Shu (后蜀; 934–965 CE).
     /// </summary>
-    LaterShu = 0xB014,
+    LaterShu = 0xA014,
 
     /// <summary>
     /// Wuyue (吴越; 907–978 CE).
     /// </summary>
-    Wuyue = 0xB015,
+    Wuyue = 0xA015,
 
     /// <summary>
     /// Min (闽; 909–945 CE).
     /// </summary>
-    Min = 0xB016,
+    Min = 0xA016,
 
     /// <summary>
     /// Ma Chu (马楚; 907–951 CE).
     /// </summary>
-    Chu = 0xB017,
+    Chu = 0xA017,
 
     /// <summary>
     /// Southern Han (南汉; 917–971 CE).
     /// </summary>
-    SouthernHan = 0xB018,
+    SouthernHan = 0xA018,
 
     /// <summary>
     /// Jingnan (荆南; also known as Nanping 南平; 924–963 CE).
     /// </summary>
-    Jingnan = 0xB019,
+    Jingnan = 0xA019,
 
     /// <summary>
     /// Northern Han (北汉; 951–979 CE).
     /// </summary>
-    NorthernHan = 0xB01A,
-
-    /// <summary>
-    /// Northern Song (北宋; 960–1127 CE).
-    /// </summary>
-    NorthernSong = 0xC000,
-
-    /// <summary>
-    /// Southern Song (南宋; 1127–1279 CE).
-    /// </summary>
-    SouthernSong = 0xC100,
+    NorthernHan = 0xA01A,
 
     /// <summary>
     /// Khitan (契丹; 916–947 CE) and Liao (辽; 9476–1125 CE).
     /// </summary>
-    Liao = 0xC200,
+    Liao = 0xA200,
 
     /// <summary>
     /// Western Liao (西辽 / Qara Khitai; 1124–1218 CE).
     /// </summary>
-    WesternLiao = 0xC201,
+    WesternLiao = 0xA201,
 
     /// <summary>
     /// Goryeo (高丽 / 고려; 918-1392 CE).
     /// </summary>
-    Goryeo = 0xC300,
+    Goryeo = 0xA300,
 
     /// <summary>
     /// Dali (大理; 937–1253 CE).
     /// </summary>
-    Dali = 0xC400,
+    Dali = 0xA400,
 
     /// <summary>
     /// Ngo (吴 / Nhà Ngô; 939-965 CE).
     /// </summary>
-    Ngo = 0xC500,
+    Ngo = 0xA500,
 
     /// <summary>
     /// Dinh (丁 / Nhà Đinh; 968-980 CE).
     /// </summary>
-    Dinh = 0xC510,
+    Dinh = 0xA510,
 
     /// <summary>
     /// Early Le (前黎 / Nhà Tiền Lê; 980-1009 CE).
     /// </summary>
-    EarlyLe = 0xC520,
+    EarlyLe = 0xA520,
+
+    /// <summary>
+    /// Northern Song (北宋; 960–1127 CE).
+    /// </summary>
+    NorthernSong = 0xA600,
+
+    /// <summary>
+    /// Southern Song (南宋; 1127–1279 CE).
+    /// </summary>
+    SouthernSong = 0xA700,
 
     /// <summary>
     /// Ly (李 / Nhà Lý; 1009-1225 CE).
     /// </summary>
-    Ly = 0xC600,
+    Ly = 0xA800,
 
     /// <summary>
     /// Western Xia (西夏; 1038–1227 CE).
     /// </summary>
-    WesternXia = 0xC700,
+    WesternXia = 0xA900,
 
     /// <summary>
     /// Jin (金; 1115–1234 CE).
     /// </summary>
-    Jin = 0xC800,
+    Jin = 0xAA00,
 
     /// <summary>
     /// Tran (陈 / Nhà Trần; 1225-1400 CE).
     /// </summary>
-    Tran = 0xC900,
+    Tran = 0xAB00,
 
     /// <summary>
     /// Yuan (元; 1271–1368 CE).
     /// </summary>
-    Yuan = 0xD000,
+    Yuan = 0xB000,
 
     /// <summary>
     /// Golden Horde (钦察汗国 / 金帐汗国; c. 1240–1502 CE), one of the Mongol khanates.
     /// </summary>
-    GoldenHorde = 0xD010,
+    GoldenHorde = 0xB010,
 
     /// <summary>
     /// Chagatai Khanate (察合台汗国; 1225–1347 CE), one of the Mongol khanates before its division.
     /// </summary>
-    ChagataiKhanate = 0xD020,
+    ChagataiKhanate = 0xB020,
 
     /// <summary>
     /// Ilkhanate (伊儿汗国; 1256–1335 CE), one of the Mongol khanates.
     /// </summary>
-    Ilkhanate = 0xD030,
+    Ilkhanate = 0xB030,
 
     /// <summary>
     /// Han Song (韩宋; 1355–1366 CE), a Red Turban state established during the late Yuan rebellion.
     /// </summary>
-    HanSong = 0xDE01,
+    HanSong = 0xBE01,
 
     /// <summary>
     /// Northern Yuan (北元; 1368–1635 CE), the Mongol regime that continued after the fall of the Yuan dynasty in China.
     /// </summary>
-    NorthernYuan = 0xDF00,
+    NorthernYuan = 0xBF00,
 
     /// <summary>
     /// Ming (明; 1368–1644 CE).
     /// </summary>
-    Ming = 0xE000,
+    Ming = 0xC000,
 
     /// <summary>
     /// Joseon (朝鲜 / 조선; 1392-1897 CE) and Korea Empire (大韩帝国 / 대한제국; 1897-1910 CE)
     /// </summary>
-    Joseon = 0xE100,
+    Joseon = 0xC100,
 
     /// <summary>
     /// Ho (胡 / Nhà Hồ; 1400-1407 CE).
     /// </summary>
-    Ho = 0xE200,
+    Ho = 0xC200,
 
     /// <summary>
     /// Later Tran (后陈 / Nhà Hậu Trần; 1407-1413 CE).
     /// </summary>
-    LaterTran = 0xE210,
+    LaterTran = 0xC210,
 
     /// <summary>
     /// Primitive Le (后黎前期 / 初黎 / Nhà Lê sơ; 1428-1527 CE).
     /// </summary>
-    PrimitiveLe = 0xE300,
+    PrimitiveLe = 0xC300,
 
     /// <summary>
     /// Mac (莫 / Nhà Mạc; 1527-1592 CE).
     /// </summary>
-    Mac = 0xE310,
+    Mac = 0xC310,
 
     /// <summary>
     /// Restored Le (后黎后期 / 黎中兴 / Nhà Lê trung hưng; 1533-1789 CE).
     /// </summary>
-    RestoredLe = 0xE320,
+    RestoredLe = 0xC320,
 
     /// <summary>
     /// Great Shun (大顺; 1644–1645 CE), established by Li Zicheng, whose forces captured the Ming capital.
     /// </summary>
-    GreatShun = 0xEE01,
+    GreatShun = 0xCE01,
 
     /// <summary>
     /// Great Xi (大西; 1644–1647 CE), established by Zhang Xianzhong during the late Ming uprisings.
     /// </summary>
-    GreatXi = 0xEE02,
+    GreatXi = 0xCE02,
 
     /// <summary>
     /// Southern Ming (南明; 1644–1662 CE), the Ming loyalist regimes established after the fall of Beijing.
     /// </summary>
-    SouthernMing = 0xEF00,
+    SouthernMing = 0xCF00,
 
     /// <summary>
-    /// Zheng Ming (郑明 / 明郑; 1661–1683 CE), the Zheng family regime in Taiwan.
+    /// Zheng Ming (郑明 / 明郑 / 东宁; 1661–1683 CE), the Zheng family regime in Taiwan.
     /// </summary>
-    ZhengMing = 0xEF10,
+    ZhengMing = 0xCF10,
 
     /// <summary>
     /// Later Jin (后金; 1616–1636 CE), the Jurchen state that preceded the Qing dynasty; distinct from the Later Jin (后晋) of 936–947 CE.
     /// </summary>
-    LaterJin = 0xEFFF,
+    LaterJin = 0xCFFF,
 
     /// <summary>
     /// Qing (清; 1636–1912 CE).
     /// </summary>
-    Qing = 0xF000,
+    Qing = 0xD000,
 
     /// <summary>
     /// Taiping Heavenly Kingdom (太平天国; 1851–1864 CE), an anti-Qing rebel state.
     /// </summary>
-    TaipingHeavenlyKingdom = 0xF010,
+    TaipingHeavenlyKingdom = 0xD010,
 
     /// <summary>
     /// Dzungar Khanate (准噶尔汗国; 1634–1758 CE).
     /// </summary>
-    DzungarKhanate = 0xF100,
+    DzungarKhanate = 0xD100,
 
     /// <summary>
     /// Tay Son (西山 / Nhà Tây Sơn; 1778-1802 CE).
     /// </summary>
-    TaySon = 0xF200,
+    TaySon = 0xD200,
 
     /// <summary>
     /// Nguyen (阮 / Nhà Nguyễn; 1802-1945 CE).
     /// </summary>
-    Nguyen = 0xF300,
+    Nguyen = 0xD300,
 
     /// <summary>
     /// Yuan Shikai’s monarchy (洪宪帝制复辟; 1915–1916 CE), a brief attempt to restore monarchy in the Republic of China.
     /// </summary>
-    Hongxian = 0xFA00,
+    Hongxian = 0xDA00,
 
     /// <summary>
     /// Manchukuo (满洲国 / Manchurian State; 1932–1945 CE), a puppet state established by Japan in Northeast China.
     /// </summary>
-    Manchukuo = 0xFB10,
+    Manchukuo = 0xDB10,
 }
 
 /// <summary>

@@ -260,9 +260,9 @@ public static partial class Dynasties
     /// <exception cref="NotSupportedException">The dynasty is not supported.</exception>
     /// <remarks>Dates are inclusive year ranges and may include interruptions.</remarks>
     public static GermaniDynastyInfo GetDynasty(this GermaniDynastyNames name)
-        => germaniDynastyCache.GetOrAdd(name, CreateGermaniDynasty);
+        => germaniDynastyCache.GetOrAdd(name, CreateDynasty);
 
-    private static GermaniDynastyInfo CreateGermaniDynasty(GermaniDynastyNames name)
+    private static GermaniDynastyInfo CreateDynasty(GermaniDynastyNames name)
         => name switch
         {
             GermaniDynastyNames.Merovingian => new("Dynastia Merovingorum", "Δυναστεία των Μεροβιγγείων", "Merovingian dynasty", "dynastie mérovingienne", "Dynastie der Merowinger", "dinastia merovingia", "династия Меровингов", "墨洛温王朝", 481, 751, [GermaniPolityNames.FrankishKingdom]),

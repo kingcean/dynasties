@@ -68,9 +68,9 @@ public static partial class Dynasties
     /// <exception cref="NotSupportedException">The dynasty is not supported.</exception>
     /// <remarks>Dates are inclusive year ranges and may include interruptions.</remarks>
     public static FrenchDynastyInfo GetDynasty(this FrenchDynastyNames name)
-        => frenchDynastyCache.GetOrAdd(name, CreateFrenchDynasty);
+        => frenchDynastyCache.GetOrAdd(name, CreateDynasty);
 
-    private static FrenchDynastyInfo CreateFrenchDynasty(FrenchDynastyNames name)
+    private static FrenchDynastyInfo CreateDynasty(FrenchDynastyNames name)
         => name switch
         {
             FrenchDynastyNames.Capetian => new("Dynastia Capetiana directa", "Άμεσοι Καπετίδες", "Direct Capetian dynasty", "Capétiens directs", "direkte Kapetinger", "Capetingi diretti", "прямые Капетинги", "卡佩直系王朝", 987, 1328, [FrenchPolityNames.KingdomOfFrance]),

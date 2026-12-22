@@ -154,9 +154,9 @@ public static partial class Dynasties
     /// <exception cref="NotSupportedException">The dynasty is not supported.</exception>
     /// <remarks>Year ranges are inclusive and may include interruptions or uncertain boundaries.</remarks>
     public static NordicDynastyInfo GetDynasty(this NordicDynastyNames name)
-        => nordicDynastyCache.GetOrAdd(name, CreateNordicDynasty);
+        => nordicDynastyCache.GetOrAdd(name, CreateDynasty);
 
-    private static NordicDynastyInfo CreateNordicDynasty(NordicDynastyNames name)
+    private static NordicDynastyInfo CreateDynasty(NordicDynastyNames name)
         => name switch
         {
             NordicDynastyNames.Jelling => new("Domus Iellingensis", "Οίκος του Γιέλινγκ", "House of Jelling", "maison de Jelling", "Haus Jelling", "casato di Jelling", "Йеллингская династия", "耶灵王朝", "Jellingdynastiet", "Jellingdynastiet", "Jellingdynastiet", "Jellingätten", "Jellingin suku", "Jellingættin", 936, 1042, [NordicPolityNames.Denmark, NordicPolityNames.Norway]),
