@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="256" height="256" viewBox="0 0 256 256"
+     role="img">
+  <defs>
+    <clipPath id="qiniandian-silhouette">
+      <path d="
+        M128 12
+        C132 12 135 15 135 19
+        C135 22 133 24 131 25
+        L132 31
+        C143 54 158 72 181 78
+        C185 79 188 78 191 76
+        C190 84 180 89 166 90
+        V101
+        C180 108 194 116 207 118
+        C211 119 215 118 218 116
+        C216 124 205 129 188 130
+        V144
+        C202 152 215 159 225 160
+        C229 161 232 160 235 158
+        C231 169 217 175 195 176
+        V205
+        H207 V214 H218 V223 H229 V232
+        H27 V223 H38 V214 H49 V205 H61
+        V176
+        C39 175 25 169 21 158
+        C24 160 27 161 31 160
+        C41 159 54 152 68 144
+        V130
+        C51 129 40 124 38 116
+        C41 118 45 119 49 118
+        C62 116 76 108 90 101
+        V90
+        C76 89 66 84 65 76
+        C68 78 71 79 75 78
+        C98 72 113 54 124 31
+        L125 25
+        C123 24 121 22 121 19
+        C121 15 124 12 128 12
+        Z"/>
+    </clipPath>
+
+    <linearGradient id="qiniandian-blue" gradientUnits="userSpaceOnUse"
+                    x1="128" y1="15" x2="128" y2="123">
+      <stop offset="0" stop-color="#28D5FF"/>
+      <stop offset=".50" stop-color="#2488FF"/>
+      <stop offset="1" stop-color="#534DFF"/>
+    </linearGradient>
+
+    <linearGradient id="qiniandian-purple" gradientUnits="userSpaceOnUse"
+                    x1="106" y1="103" x2="145" y2="178">
+      <stop offset="0" stop-color="#6F32F5"/>
+      <stop offset=".48" stop-color="#A629EF"/>
+      <stop offset="1" stop-color="#C725B9"/>
+    </linearGradient>
+
+    <linearGradient id="qiniandian-red" gradientUnits="userSpaceOnUse"
+                    x1="159" y1="148" x2="190" y2="224">
+      <stop offset="0" stop-color="#EB338D"/>
+      <stop offset=".49" stop-color="#F82F5F"/>
+      <stop offset="1" stop-color="#FF362F"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#qiniandian-silhouette)">
+    <rect width="256" height="256" fill="url(#qiniandian-red)"/>
+    <path d="M0 0 H256 V68 Q128 155 0 380 Z"
+          fill="url(#qiniandian-purple)"/>
+    <path d="M0 0 H256 V63 Q128 74 0 176 Z"
+          fill="url(#qiniandian-blue)"/>
+  </g>
+</svg>

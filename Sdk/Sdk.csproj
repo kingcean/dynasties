@@ -8,7 +8,9 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <RootNamespace>Violty.Globalization</RootNamespace>
-    <AssemblyName>Violty.Dynasties</AssemblyName>
+    <AssemblyName>Dynasties</AssemblyName>
+    <PackageIcon>logo.png</PackageIcon>
+    <PackageIconUrl>https://github.com/kingcean/dynasties/raw/main/assets/images/logos/logo-m.png</PackageIconUrl>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
   </PropertyGroup>
 
@@ -16,6 +18,10 @@
 
   <ItemGroup>
     <PackageReference Include="Trivial.Console" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\assets\images\logos\logo-m.png" Pack="true" PackagePath="logo.png" />
   </ItemGroup>
 
 </Project>
