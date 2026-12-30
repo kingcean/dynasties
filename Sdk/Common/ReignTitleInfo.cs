@@ -1,16 +1,18 @@
 ﻿using System;
+using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.Data;
 using System.Text;
 using Trivial.Data;
 using Trivial.Reflection;
+using Trivial.Text;
 
 namespace Violty.Globalization;
 
 /// <summary>
 /// Represents a reign title and its historical year range.
 /// </summary>
-public class ReignTitleInfo : INamedYearsPeriodInfo
+public class ReignTitleInfo : INamedYearsPeriodInfo, IJsonObjectHost
 {
     /// <summary>
     /// Initializes a new instance of the <see cref="ReignTitleInfo"/> class.
@@ -45,6 +47,19 @@ public class ReignTitleInfo : INamedYearsPeriodInfo
     /// Gets the ending year, or <see langword="null"/> if the reign title continues to the present.
     /// </summary>
     public int? EndYear { get; }
+
+    /// <summary>
+    /// Converts to JSON object.
+    /// </summary>
+    /// <returns>A JSON object.</returns>
+    public virtual JsonObjectNode ToJson()
+    {
+        var obj = new JsonObjectNode();
+        obj.SetValue("title", Name);
+        obj.SetValue("startYear", StartYear);
+        if (EndYear.HasValue) obj.SetValue("endYear", EndYear.Value);
+        return obj;
+    }
 }
 
 /// <summary>
@@ -70,8 +85,7 @@ public class ReignTitleInfo<T>(T key, string name, int startYear, int? endYear) 
 public abstract class BaseReignTitleInfoFactory<T> : IReignTitleFactory<T>
     where T : struct, Enum
 {
-    private readonly Lock locker = new();
-    private readonly Dictionary<T, ReignTitleInfo<T>> cache = [];
+    private readonly ConcurrentDictionary<T, ReignTitleInfo<T>> cache = new();
 
     /// <summary>
     /// Gets all reign-title values supported by this dynasty.
@@ -87,7 +101,7 @@ public abstract class BaseReignTitleInfoFactory<T> : IReignTitleFactory<T>
     /// <returns>The requested reign-title information.</returns>
     /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
     public ReignTitleInfo<T> GetReignTitle(T key)
-        => Dynasties.GetReignTitle(cache, locker, CreateReignTitle, key);
+        => Dynasties.GetReignTitle(cache, CreateReignTitle, key);
 
     /// <summary>
     /// Gets information for a reign title.
@@ -96,7 +110,7 @@ public abstract class BaseReignTitleInfoFactory<T> : IReignTitleFactory<T>
     /// <returns>The requested reign-title information.</returns>
     /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
     public virtual ReignTitleInfo<T> GetReignTitle(string title)
-        => Dynasties.GetReignTitle(cache, locker, CreateReignTitle, GetReignTitles, title);
+        => Dynasties.GetReignTitle(cache, CreateReignTitle, GetReignTitles, title);
 
     /// <summary>
     /// Creates information for a supported reign title.

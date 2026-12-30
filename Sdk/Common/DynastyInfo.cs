@@ -2,14 +2,16 @@
 using System.Collections.Generic;
 using System.Globalization;
 using System.Text;
+using System.Text.Json.Serialization;
 using Trivial.Data;
+using Trivial.Text;
 
 namespace Violty.Globalization;
 
 /// <summary>
 /// The dynasty information.
 /// </summary>
-public abstract class BaseDynastyInfo : INamedYearsPeriodInfo
+public abstract class BaseDynastyInfo : INamedYearsPeriodInfo, IJsonObjectHost
 {
     /// <summary>
     /// Gets the name in the current UI language.
@@ -30,6 +32,19 @@ public abstract class BaseDynastyInfo : INamedYearsPeriodInfo
     /// Gets the ending year, or <see langword="null"/> if it continues to the present.
     /// </summary>
     public abstract int? EndYear { get; }
+
+    /// <summary>
+    /// Converts to JSON object.
+    /// </summary>
+    /// <returns>A JSON object.</returns>
+    public virtual JsonObjectNode ToJson()
+    {
+        var obj = new JsonObjectNode();
+        obj.SetValue("title", HistoriographicalDesignation);
+        obj.SetValue("startYear", StartYear);
+        if (EndYear.HasValue) obj.SetValue("endYear", EndYear.Value);
+        return obj;
+    }
 }
 
 /// <summary>

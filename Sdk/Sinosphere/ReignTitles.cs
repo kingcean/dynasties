@@ -1715,7 +1715,7 @@ public enum TangReignTitles : byte
     /// </summary>
     Yanzai,
     /// <summary>
-    /// Zhengsheng (证圣; 694–695).
+    /// Zhengsheng (证圣; 695).
     /// </summary>
     Zhengsheng,
     /// <summary>
@@ -1742,6 +1742,10 @@ public enum TangReignTitles : byte
     /// Jiushi (久视; 700–701).
     /// </summary>
     Jiushi,
+    /// <summary>
+    /// Dazu (大足; 701).
+    /// </summary>
+    Dazu,
     /// <summary>
     /// Chang'an (长安; 701–705).
     /// </summary>
@@ -1906,6 +1910,69 @@ public enum TangReignTitles : byte
     /// Tianyou (天祐; 904–907).
     /// </summary>
     Tianyou,
+}
+
+/// <summary>
+/// Wu Zhou reign eras from Tianshou through Shenlong, also included in the Tang catalog. Zero is reserved for <see cref="System.Globalization.Calendar.CurrentEra"/>.
+/// </summary>
+public enum WuZhouReignTitles : byte
+{
+    /// <summary>
+    /// 天授 (690–692).
+    /// </summary>
+    Tianshou = 1,
+    /// <summary>
+    /// 如意 (692).
+    /// </summary>
+    Ruyi,
+    /// <summary>
+    /// 长寿 (692–694).
+    /// </summary>
+    Changshou,
+    /// <summary>
+    /// 延载 (694).
+    /// </summary>
+    Yanzai,
+    /// <summary>
+    /// 证圣 (695).
+    /// </summary>
+    Zhengsheng,
+    /// <summary>
+    /// 天册万岁 (695–696).
+    /// </summary>
+    TianceWansui,
+    /// <summary>
+    /// 万岁登封 (696).
+    /// </summary>
+    WansuiDengfeng,
+    /// <summary>
+    /// 万岁通天 (696–697).
+    /// </summary>
+    WansuiTongtian,
+    /// <summary>
+    /// 神功 (697).
+    /// </summary>
+    Shengong,
+    /// <summary>
+    /// 圣历 (698–700).
+    /// </summary>
+    Shengli,
+    /// <summary>
+    /// 久视 (700–701).
+    /// </summary>
+    Jiushi,
+    /// <summary>
+    /// 大足 (701).
+    /// </summary>
+    Dazu,
+    /// <summary>
+    /// 长安 (701–705).
+    /// </summary>
+    ChangAn,
+    /// <summary>
+    /// 神龙 (705–707). Continued under the restored Tang.
+    /// </summary>
+    Shenlong,
 }
 
 /// <summary>
@@ -3045,7 +3112,7 @@ public enum DaliReignTitles : byte
 }
 
 /// <summary>
-/// Yuan reign eras from Zhongtong onward, including Northern Yuan. Zero is reserved for <see cref="System.Globalization.Calendar.CurrentEra"/>.
+/// Yuan reign eras from Zhongtong through Zhizheng, excluding eras introduced by Northern Yuan. Zero is reserved for <see cref="System.Globalization.Calendar.CurrentEra"/>.
 /// </summary>
 public enum YuanReignTitles : byte
 {
@@ -3113,12 +3180,23 @@ public enum YuanReignTitles : byte
     /// Zhizheng (至正; 1341–1370).
     /// </summary>
     Zhizheng,
+}
+
+/// <summary>
+/// Northern Yuan reign eras, including the inherited Zhizheng era. Later continuation of the polity does not imply continuous era coverage. Zero is reserved for <see cref="System.Globalization.Calendar.CurrentEra"/>.
+/// </summary>
+public enum NorthernYuanReignTitles : byte
+{
     /// <summary>
-    /// Xuanguang (宣光; Northern Yuan, 1371–1378).
+    /// 至正 (1341–1370). Began before the Yuan court withdrew north in 1368.
+    /// </summary>
+    Zhizheng = 1,
+    /// <summary>
+    /// 宣光 (1371–1378).
     /// </summary>
     Xuanguang,
     /// <summary>
-    /// Tianyuan (天元; Northern Yuan, 1379–1388).
+    /// 天元 (1379–1388).
     /// </summary>
     Tianyuan,
 }

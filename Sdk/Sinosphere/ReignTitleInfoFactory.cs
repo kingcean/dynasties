@@ -308,6 +308,14 @@ public static partial class Dynasties
     public static ReignTitleInfo GetReignTitle(this TangReignTitles key) => Tang.GetReignTitle(key);
 
     /// <summary>
+    /// Gets the reign-title information for the specified <see cref="WuZhouReignTitles"/> value.
+    /// </summary>
+    /// <param name="key">The reign title to look up.</param>
+    /// <returns>The requested reign-title information.</returns>
+    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
+    public static ReignTitleInfo GetReignTitle(this WuZhouReignTitles key) => WuZhou.GetReignTitle(key);
+
+    /// <summary>
     /// Gets the reign-title information for the specified <see cref="LaterLiangOfFiveDynastiesReignTitles"/> value.
     /// </summary>
     /// <param name="key">The reign title to look up.</param>
@@ -514,6 +522,14 @@ public static partial class Dynasties
     /// <returns>The requested reign-title information.</returns>
     /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
     public static ReignTitleInfo GetReignTitle(this YuanReignTitles key) => Yuan.GetReignTitle(key);
+
+    /// <summary>
+    /// Gets the reign-title information for the specified <see cref="NorthernYuanReignTitles"/> value.
+    /// </summary>
+    /// <param name="key">The reign title to look up.</param>
+    /// <returns>The requested reign-title information.</returns>
+    /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
+    public static ReignTitleInfo GetReignTitle(this NorthernYuanReignTitles key) => NorthernYuan.GetReignTitle(key);
 
     /// <summary>
     /// Gets the reign-title information for the specified <see cref="MingReignTitles"/> value.

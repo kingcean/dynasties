@@ -1,6 +1,8 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.Text;
+using Trivial.Text;
 
 namespace Violty.Globalization;
 
@@ -90,10 +92,34 @@ public class KoreanDynastiesPeriodInfo : SinosphereDynastiesPeriodInfo
         HistoriographicalDesignationKorean = koreanName;
     }
 
+    /// <inheritdoc />
+    public override string HistoriographicalDesignation
+    {
+        get
+        {
+            var lang = (CultureInfo.CurrentUICulture ?? CultureInfo.CurrentCulture).TwoLetterISOLanguageName;
+            return lang switch
+            {
+                "ko" => HistoriographicalDesignationKorean,
+                "zh" or "ja" or "mn" or "vi" or "ii" or "bod" => HistoriographicalDesignationChinese,
+                _ => HistoriographicalDesignationEnglish,
+            };
+        }
+    }
+
     /// <summary>
     /// Gets the Korean historiographical designation.
     /// </summary>
     public string HistoriographicalDesignationKorean { get; }
+
+    /// <inheritdoc />
+    public override JsonObjectNode ToJson()
+    {
+        var obj = base.ToJson();
+        if (!string.IsNullOrWhiteSpace(HistoriographicalDesignationKorean))
+            obj.SetValue("title#ko", HistoriographicalDesignationKorean);
+        return obj;
+    }
 }
 
 /// <summary>
@@ -129,8 +155,36 @@ public class VietnameseDynastiesPeriodInfo : SinosphereDynastiesPeriodInfo
         HistoriographicalDesignationVietnamese = vietnameseName;
     }
 
+    /// <inheritdoc />
+    public override string HistoriographicalDesignation
+    {
+        get
+        {
+            var lang = (CultureInfo.CurrentUICulture ?? CultureInfo.CurrentCulture).TwoLetterISOLanguageName;
+            return lang switch
+            {
+                "vi" or "fr" => HistoriographicalDesignationVietnamese,
+                "zh" or "ja" or "ko" or "mn" or "ii" or "bod" => HistoriographicalDesignationChinese,
+                _ => HistoriographicalDesignationEnglish,
+            };
+        }
+    }
+
     /// <summary>
     /// Gets the Vietnamese historiographical designation.
     /// </summary>
     public string HistoriographicalDesignationVietnamese { get; }
+
+    /// <inheritdoc />
+    public override JsonObjectNode ToJson()
+    {
+        var obj = base.ToJson();
+        if (!string.IsNullOrWhiteSpace(HistoriographicalDesignationVietnamese))
+        {
+            obj.SetValue("title#vi", HistoriographicalDesignationVietnamese);
+            obj.SetValue("title#fr", HistoriographicalDesignationVietnamese);
+        }
+
+        return obj;
+    }
 }

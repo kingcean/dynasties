@@ -1,0 +1,8624 @@
+{
+  "periods": {
+    "imperialChina": [
+      {
+        "key": "fiveEmperors",
+        "title": "五帝",
+        "startYear": -2698,
+        "endYear": -2205,
+        "title#zh": "五帝",
+        "title#en": "Five Emperors"
+      },
+      {
+        "key": "xia",
+        "title": "夏",
+        "startYear": -2070,
+        "endYear": -1600,
+        "title#zh": "夏",
+        "title#en": "Xia"
+      },
+      {
+        "key": "shang",
+        "title": "商",
+        "startYear": -1600,
+        "endYear": -1046,
+        "title#zh": "商",
+        "title#en": "Shang"
+      },
+      {
+        "key": "zhou",
+        "title": "周",
+        "startYear": -1046,
+        "endYear": -221,
+        "title#zh": "周",
+        "title#en": "Zhou"
+      },
+      {
+        "key": "qin",
+        "title": "秦",
+        "startYear": -221,
+        "endYear": -206,
+        "title#zh": "秦",
+        "title#en": "Qin"
+      },
+      {
+        "key": "han",
+        "title": "汉",
+        "startYear": -202,
+        "endYear": 220,
+        "title#zh": "汉",
+        "title#en": "Han"
+      },
+      {
+        "key": "threeKingdoms",
+        "title": "三国",
+        "startYear": 220,
+        "endYear": 280,
+        "title#zh": "三国",
+        "title#en": "Three Kingdoms"
+      },
+      {
+        "key": "jin",
+        "title": "晋与十六国",
+        "startYear": 265,
+        "endYear": 439,
+        "title#zh": "晋与十六国",
+        "title#en": "Jin and Sixteen Kingdoms"
+      },
+      {
+        "key": "northernAndSouthern",
+        "title": "南北朝",
+        "startYear": 420,
+        "endYear": 589,
+        "title#zh": "南北朝",
+        "title#en": "Northern and Southern Dynasties"
+      },
+      {
+        "key": "sui",
+        "title": "隋",
+        "startYear": 581,
+        "endYear": 618,
+        "title#zh": "隋",
+        "title#en": "Sui"
+      },
+      {
+        "key": "tang",
+        "title": "唐",
+        "startYear": 618,
+        "endYear": 907,
+        "title#zh": "唐",
+        "title#en": "Tang"
+      },
+      {
+        "key": "fiveDynastiesAndTenKingdoms",
+        "title": "五代十国",
+        "startYear": 907,
+        "endYear": 979,
+        "title#zh": "五代十国",
+        "title#en": "Five Dynasties and Ten Kingdoms"
+      },
+      {
+        "key": "songAndContemporaries",
+        "title": "辽宋夏金",
+        "startYear": 960,
+        "endYear": 1279,
+        "title#zh": "辽宋夏金",
+        "title#en": "The Song and Its Contemporaries"
+      },
+      {
+        "key": "yuan",
+        "title": "元",
+        "startYear": 1271,
+        "endYear": 1368,
+        "title#zh": "元",
+        "title#en": "Yuan"
+      },
+      {
+        "key": "ming",
+        "title": "明",
+        "startYear": 1368,
+        "endYear": 1644,
+        "title#zh": "明",
+        "title#en": "Ming"
+      },
+      {
+        "key": "qing",
+        "title": "清",
+        "startYear": 1644,
+        "endYear": 1912,
+        "title#zh": "清",
+        "title#en": "Qing"
+      }
+    ],
+    "postImperialChina": [
+      {
+        "key": "republican",
+        "title": "民国",
+        "startYear": 1912,
+        "endYear": 1949,
+        "title#zh": "民国",
+        "title#en": "Republic"
+      },
+      {
+        "key": "prc",
+        "title": "新中国",
+        "startYear": 1949,
+        "title#zh": "新中国",
+        "title#en": "PRC"
+      }
+    ],
+    "korea": [
+      {
+        "key": "earlyStates",
+        "title": "早期国家时期",
+        "startYear": -1122,
+        "endYear": -57,
+        "title#zh": "早期国家时期",
+        "title#en": "Early States",
+        "title#ko": "초기 국가"
+      },
+      {
+        "key": "threeKingdoms",
+        "title": "三国时期",
+        "startYear": -57,
+        "endYear": 668,
+        "title#zh": "三国时期",
+        "title#en": "Three Kingdoms",
+        "title#ko": "삼국"
+      },
+      {
+        "key": "northernAndSouthernStates",
+        "title": "南北国时期",
+        "startYear": 698,
+        "endYear": 935,
+        "title#zh": "南北国时期",
+        "title#en": "Northern and Southern States",
+        "title#ko": "남북국"
+      },
+      {
+        "key": "laterThreeKingdoms",
+        "title": "后三国时期",
+        "startYear": 900,
+        "endYear": 936,
+        "title#zh": "后三国时期",
+        "title#en": "Later Three Kingdoms",
+        "title#ko": "후삼국"
+      },
+      {
+        "key": "goryeo",
+        "title": "高丽王朝",
+        "startYear": 918,
+        "endYear": 1392,
+        "title#zh": "高丽王朝",
+        "title#en": "Goryeo",
+        "title#ko": "고려"
+      },
+      {
+        "key": "joseon",
+        "title": "朝鲜王朝",
+        "startYear": 1392,
+        "endYear": 1897,
+        "title#zh": "朝鲜王朝",
+        "title#en": "Joseon",
+        "title#ko": "조선"
+      },
+      {
+        "key": "koreanEmpire",
+        "title": "大韩帝国时期",
+        "startYear": 1897,
+        "endYear": 1910,
+        "title#zh": "大韩帝国时期",
+        "title#en": "Korean Empire",
+        "title#ko": "대한제국"
+      },
+      {
+        "key": "japanese",
+        "title": "日本殖民时期",
+        "startYear": 1910,
+        "endYear": 1945,
+        "title#zh": "日本殖民时期",
+        "title#en": "Japanese Colonial Period",
+        "title#ko": "일제강점기"
+      }
+    ],
+    "vietnam": [
+      {
+        "key": "earlyStates",
+        "title": "早期国家时期",
+        "startYear": -1000,
+        "endYear": -111,
+        "title#zh": "早期国家时期",
+        "title#en": "Early States",
+        "title#vi": "Thời kỳ các quốc gia sơ kỳ",
+        "title#fr": "Thời kỳ các quốc gia sơ kỳ"
+      },
+      {
+        "key": "northernDomination",
+        "title": "北属时期",
+        "startYear": -111,
+        "endYear": 939,
+        "title#zh": "北属时期",
+        "title#en": "Northern Domination",
+        "title#vi": "Thời kỳ Bắc thuộc",
+        "title#fr": "Thời kỳ Bắc thuộc"
+      },
+      {
+        "key": "independence",
+        "title": "自主时期",
+        "startYear": 939,
+        "endYear": 1858,
+        "title#zh": "自主时期",
+        "title#en": "Independent and Autonomous Period",
+        "title#vi": "Thời kỳ độc lập tự chủ",
+        "title#fr": "Thời kỳ độc lập tự chủ"
+      },
+      {
+        "key": "frenchColonial",
+        "title": "法国殖民统治时期",
+        "startYear": 1858,
+        "endYear": 1945,
+        "title#zh": "法国殖民统治时期",
+        "title#en": "French Colonial Period",
+        "title#vi": "Thời kỳ Pháp thuộc",
+        "title#fr": "Thời kỳ Pháp thuộc"
+      }
+    ]
+  },
+  "dynasties": [
+    {
+      "title": "舜",
+      "startYear": -2255,
+      "endYear": -2205,
+      "title#zh": "舜",
+      "title#en": "Shun",
+      "officialName": "虞",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "fiveEmperors"
+        }
+      ]
+    },
+    {
+      "title": "夏",
+      "startYear": -2070,
+      "endYear": -1600,
+      "title#mn": "Ся улс",
+      "title#ru": "Ся",
+      "title#ko": "하나라",
+      "title#vi": "Nhà Hạ",
+      "title#th": "ราชวงศ์เซี่ย",
+      "title#zh": "夏",
+      "title#en": "Xia",
+      "officialName": "夏",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "xia"
+        }
+      ]
+    },
+    {
+      "title": "商",
+      "startYear": -1600,
+      "endYear": -1046,
+      "title#mn": "Шан улс",
+      "title#ru": "Шан",
+      "title#ko": "상나라",
+      "title#vi": "Nhà Thương",
+      "title#th": "ราชวงศ์ซาง",
+      "title#zh": "商",
+      "title#en": "Shang",
+      "officialName": "商",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "shang"
+        }
+      ]
+    },
+    {
+      "title": "箕子朝鲜",
+      "startYear": -1122,
+      "endYear": -194,
+      "title#zh": "箕子朝鲜",
+      "title#en": "Gija Joseon",
+      "title#ko": "기자조선",
+      "officialName": "朝鲜",
+      "period": [
+        {
+          "scope": "korea",
+          "key": "earlyStates"
+        }
+      ]
+    },
+    {
+      "title": "西周",
+      "startYear": -1046,
+      "endYear": -771,
+      "title#mn": "Баруун Жоу",
+      "title#ru": "Западная Чжоу",
+      "title#ko": "서주",
+      "title#vi": "Tây Chu",
+      "title#th": "ราชวงศ์โจวตะวันตก",
+      "title#zh": "西周",
+      "title#en": "Western Zhou",
+      "officialName": "周",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "zhou"
+        }
+      ]
+    },
+    {
+      "title": "东周",
+      "startYear": -770,
+      "endYear": -256,
+      "title#mn": "Зүүн Жоу",
+      "title#ru": "Восточная Чжоу",
+      "title#ko": "동주",
+      "title#ja": "東周",
+      "title#vi": "Đông Chu",
+      "title#th": "ราชวงศ์โจวตะวันออก",
+      "title#zh": "东周",
+      "title#en": "Eastern Zhou",
+      "officialName": "周",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "zhou"
+        }
+      ]
+    },
+    {
+      "title": "秦",
+      "startYear": -221,
+      "endYear": -206,
+      "title#mn": "Цинь улс",
+      "title#ru": "Цинь",
+      "title#ko": "진나라",
+      "title#vi": "Nhà Tần",
+      "title#th": "ราชวงศ์ฉิน",
+      "title#zh": "秦",
+      "title#en": "Qin",
+      "officialName": "秦",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "qin"
+        }
+      ]
+    },
+    {
+      "title": "张楚",
+      "startYear": -209,
+      "endYear": -208,
+      "title#zh": "张楚",
+      "title#en": "Zhang Chu",
+      "officialName": "楚",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "qin"
+        }
+      ]
+    },
+    {
+      "title": "西楚",
+      "startYear": -206,
+      "endYear": -202,
+      "title#zh": "西楚",
+      "title#en": "Western Chu",
+      "officialName": "楚",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "qin"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "han"
+        }
+      ]
+    },
+    {
+      "title": "西汉",
+      "startYear": -202,
+      "endYear": 9,
+      "title#ko": "전한",
+      "title#mn": "Баруун Хань",
+      "title#th": "ราชวงศ์ฮั่นตะวันตก",
+      "title#vi": "Tây Hán",
+      "title#ja": "前漢",
+      "title#ru": "Западная Хань",
+      "title#zh": "西汉",
+      "title#en": "Western Han",
+      "officialName": "汉",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "han"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "建元",
+          "startYear": -140,
+          "endYear": -135
+        },
+        {
+          "title": "元光",
+          "startYear": -134,
+          "endYear": -129
+        },
+        {
+          "title": "元朔",
+          "startYear": -128,
+          "endYear": -123
+        },
+        {
+          "title": "元狩",
+          "startYear": -122,
+          "endYear": -117
+        },
+        {
+          "title": "元鼎",
+          "startYear": -116,
+          "endYear": -111
+        },
+        {
+          "title": "元封",
+          "startYear": -110,
+          "endYear": -105
+        },
+        {
+          "title": "太初",
+          "startYear": -104,
+          "endYear": -101
+        },
+        {
+          "title": "天汉",
+          "startYear": -100,
+          "endYear": -97
+        },
+        {
+          "title": "太始",
+          "startYear": -96,
+          "endYear": -93
+        },
+        {
+          "title": "征和",
+          "startYear": -92,
+          "endYear": -89
+        },
+        {
+          "title": "后元",
+          "startYear": -88,
+          "endYear": -87
+        },
+        {
+          "title": "始元",
+          "startYear": -86,
+          "endYear": -80
+        },
+        {
+          "title": "元凤",
+          "startYear": -80,
+          "endYear": -75
+        },
+        {
+          "title": "元平",
+          "startYear": -74,
+          "endYear": -74
+        },
+        {
+          "title": "本始",
+          "startYear": -73,
+          "endYear": -70
+        },
+        {
+          "title": "地节",
+          "startYear": -69,
+          "endYear": -66
+        },
+        {
+          "title": "元康",
+          "startYear": -65,
+          "endYear": -62
+        },
+        {
+          "title": "神爵",
+          "startYear": -61,
+          "endYear": -58
+        },
+        {
+          "title": "五凤",
+          "startYear": -57,
+          "endYear": -54
+        },
+        {
+          "title": "甘露",
+          "startYear": -53,
+          "endYear": -50
+        },
+        {
+          "title": "黄龙",
+          "startYear": -49,
+          "endYear": -49
+        },
+        {
+          "title": "初元",
+          "startYear": -48,
+          "endYear": -44
+        },
+        {
+          "title": "永光",
+          "startYear": -43,
+          "endYear": -39
+        },
+        {
+          "title": "建昭",
+          "startYear": -38,
+          "endYear": -34
+        },
+        {
+          "title": "竟宁",
+          "startYear": -33,
+          "endYear": -33
+        },
+        {
+          "title": "建始",
+          "startYear": -32,
+          "endYear": -29
+        },
+        {
+          "title": "河平",
+          "startYear": -28,
+          "endYear": -25
+        },
+        {
+          "title": "阳朔",
+          "startYear": -24,
+          "endYear": -21
+        },
+        {
+          "title": "鸿嘉",
+          "startYear": -20,
+          "endYear": -17
+        },
+        {
+          "title": "永始",
+          "startYear": -16,
+          "endYear": -13
+        },
+        {
+          "title": "元延",
+          "startYear": -12,
+          "endYear": -9
+        },
+        {
+          "title": "绥和",
+          "startYear": -8,
+          "endYear": -7
+        },
+        {
+          "title": "建平",
+          "startYear": -6,
+          "endYear": -3
+        },
+        {
+          "title": "元寿",
+          "startYear": -2,
+          "endYear": -1
+        },
+        {
+          "title": "元始",
+          "startYear": 1,
+          "endYear": 5
+        },
+        {
+          "title": "居摄",
+          "startYear": 6,
+          "endYear": 8
+        },
+        {
+          "title": "初始",
+          "startYear": 8,
+          "endYear": 8
+        }
+      ]
+    },
+    {
+      "title": "新",
+      "startYear": 9,
+      "endYear": 23,
+      "title#ko": "신나라",
+      "title#mn": "Шинь улс",
+      "title#th": "ราชวงศ์ซิน",
+      "title#vi": "Nhà Tân",
+      "title#ja": "新",
+      "title#ru": "Синь",
+      "title#zh": "新",
+      "title#en": "Xin",
+      "officialName": "新",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "han"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "始建国",
+          "startYear": 9,
+          "endYear": 13
+        },
+        {
+          "title": "天凤",
+          "startYear": 14,
+          "endYear": 19
+        },
+        {
+          "title": "地皇",
+          "startYear": 20,
+          "endYear": 23
+        }
+      ]
+    },
+    {
+      "title": "玄汉",
+      "startYear": 23,
+      "endYear": 25,
+      "title#ko": "현한",
+      "title#mn": "Сюань Хань",
+      "title#th": "เสวียนฮั่น",
+      "title#vi": "Huyền Hán",
+      "title#ja": "玄漢",
+      "title#ru": "Сюань Хань",
+      "title#zh": "玄汉",
+      "title#en": "Xuanhan",
+      "officialName": "汉",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "han"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "更始",
+          "startYear": 23,
+          "endYear": 25
+        }
+      ]
+    },
+    {
+      "title": "东汉",
+      "startYear": 25,
+      "endYear": 220,
+      "title#ko": "후한",
+      "title#mn": "Зүүн Хань",
+      "title#th": "ราชวงศ์ฮั่นตะวันออก",
+      "title#vi": "Đông Hán",
+      "title#ja": "後漢",
+      "title#ru": "Восточная Хань",
+      "title#zh": "东汉",
+      "title#en": "Eastern Han",
+      "officialName": "汉",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "han"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "建武",
+          "startYear": 25,
+          "endYear": 56
+        },
+        {
+          "title": "建武中元",
+          "startYear": 56,
+          "endYear": 57
+        },
+        {
+          "title": "永平",
+          "startYear": 58,
+          "endYear": 75
+        },
+        {
+          "title": "建初",
+          "startYear": 76,
+          "endYear": 84
+        },
+        {
+          "title": "元和",
+          "startYear": 84,
+          "endYear": 87
+        },
+        {
+          "title": "章和",
+          "startYear": 87,
+          "endYear": 88
+        },
+        {
+          "title": "永元",
+          "startYear": 89,
+          "endYear": 105
+        },
+        {
+          "title": "元兴",
+          "startYear": 105,
+          "endYear": 105
+        },
+        {
+          "title": "延平",
+          "startYear": 106,
+          "endYear": 106
+        },
+        {
+          "title": "永初",
+          "startYear": 107,
+          "endYear": 113
+        },
+        {
+          "title": "元初",
+          "startYear": 114,
+          "endYear": 120
+        },
+        {
+          "title": "永宁",
+          "startYear": 120,
+          "endYear": 121
+        },
+        {
+          "title": "建光",
+          "startYear": 121,
+          "endYear": 122
+        },
+        {
+          "title": "延光",
+          "startYear": 122,
+          "endYear": 125
+        },
+        {
+          "title": "永建",
+          "startYear": 126,
+          "endYear": 132
+        },
+        {
+          "title": "阳嘉",
+          "startYear": 132,
+          "endYear": 135
+        },
+        {
+          "title": "永和",
+          "startYear": 136,
+          "endYear": 141
+        },
+        {
+          "title": "汉安",
+          "startYear": 142,
+          "endYear": 144
+        },
+        {
+          "title": "建康",
+          "startYear": 144,
+          "endYear": 144
+        },
+        {
+          "title": "永嘉",
+          "startYear": 145,
+          "endYear": 145
+        },
+        {
+          "title": "本初",
+          "startYear": 146,
+          "endYear": 146
+        },
+        {
+          "title": "建和",
+          "startYear": 147,
+          "endYear": 149
+        },
+        {
+          "title": "和平",
+          "startYear": 150,
+          "endYear": 150
+        },
+        {
+          "title": "元嘉",
+          "startYear": 151,
+          "endYear": 152
+        },
+        {
+          "title": "永兴",
+          "startYear": 153,
+          "endYear": 154
+        },
+        {
+          "title": "永寿",
+          "startYear": 155,
+          "endYear": 158
+        },
+        {
+          "title": "延熹",
+          "startYear": 158,
+          "endYear": 167
+        },
+        {
+          "title": "永康",
+          "startYear": 167,
+          "endYear": 167
+        },
+        {
+          "title": "建宁",
+          "startYear": 168,
+          "endYear": 172
+        },
+        {
+          "title": "熹平",
+          "startYear": 172,
+          "endYear": 178
+        },
+        {
+          "title": "光和",
+          "startYear": 178,
+          "endYear": 184
+        },
+        {
+          "title": "中平",
+          "startYear": 184,
+          "endYear": 189
+        },
+        {
+          "title": "光熹",
+          "startYear": 189,
+          "endYear": 189
+        },
+        {
+          "title": "昭宁",
+          "startYear": 189,
+          "endYear": 189
+        },
+        {
+          "title": "永汉",
+          "startYear": 189,
+          "endYear": 189
+        },
+        {
+          "title": "初平",
+          "startYear": 190,
+          "endYear": 193
+        },
+        {
+          "title": "兴平",
+          "startYear": 194,
+          "endYear": 195
+        },
+        {
+          "title": "建安",
+          "startYear": 196,
+          "endYear": 220
+        },
+        {
+          "title": "延康",
+          "startYear": 220,
+          "endYear": 220
+        }
+      ]
+    },
+    {
+      "title": "卫满朝鲜",
+      "startYear": -194,
+      "endYear": -108,
+      "title#zh": "卫满朝鲜",
+      "title#en": "Wiman Joseon",
+      "title#ko": "위만조선",
+      "officialName": "朝鲜",
+      "period": [
+        {
+          "scope": "korea",
+          "key": "earlyStates"
+        }
+      ]
+    },
+    {
+      "title": "高句丽",
+      "startYear": -37,
+      "endYear": 668,
+      "title#zh": "高句丽",
+      "title#en": "Goguryeo",
+      "title#ko": "고구려",
+      "officialName": "高句丽",
+      "period": [
+        {
+          "scope": "korea",
+          "key": "threeKingdoms"
+        }
+      ]
+    },
+    {
+      "title": "百济",
+      "startYear": -18,
+      "endYear": 660,
+      "title#zh": "百济",
+      "title#en": "Baekje",
+      "title#ko": "백제",
+      "officialName": "百济",
+      "period": [
+        {
+          "scope": "korea",
+          "key": "threeKingdoms"
+        }
+      ]
+    },
+    {
+      "title": "新罗",
+      "startYear": -57,
+      "endYear": 935,
+      "title#zh": "新罗",
+      "title#en": "Silla",
+      "title#ko": "신라",
+      "officialName": "新罗",
+      "period": [
+        {
+          "scope": "korea",
+          "key": "threeKingdoms"
+        },
+        {
+          "scope": "korea",
+          "key": "northernAndSouthernStates"
+        }
+      ]
+    },
+    {
+      "title": "伽倻",
+      "startYear": 42,
+      "endYear": 562,
+      "title#zh": "伽倻",
+      "title#en": "Gaya Confederacy",
+      "title#ko": "가야",
+      "officialName": "伽倻",
+      "period": [
+        {
+          "scope": "korea",
+          "key": "threeKingdoms"
+        }
+      ]
+    },
+    {
+      "title": "征氏政权",
+      "startYear": 40,
+      "endYear": 43,
+      "title#zh": "征氏政权",
+      "title#en": "Trung sisters",
+      "title#vi": "Hai Bà Trưng",
+      "title#fr": "Hai Bà Trưng",
+      "officialName": "征",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "han"
+        }
+      ]
+    },
+    {
+      "title": "曹魏",
+      "startYear": 220,
+      "endYear": 265,
+      "title#ko": "조위",
+      "title#mn": "Цао Вэй",
+      "title#th": "วุยก๊ก",
+      "title#vi": "Tào Ngụy",
+      "title#ja": "曹魏",
+      "title#ru": "Цао Вэй",
+      "title#zh": "曹魏",
+      "title#en": "Cao Wei",
+      "officialName": "魏",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "threeKingdoms"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "黄初",
+          "startYear": 220,
+          "endYear": 226
+        },
+        {
+          "title": "太和",
+          "startYear": 227,
+          "endYear": 233
+        },
+        {
+          "title": "青龙",
+          "startYear": 233,
+          "endYear": 237
+        },
+        {
+          "title": "景初",
+          "startYear": 237,
+          "endYear": 239
+        },
+        {
+          "title": "正始",
+          "startYear": 240,
+          "endYear": 249
+        },
+        {
+          "title": "嘉平",
+          "startYear": 249,
+          "endYear": 254
+        },
+        {
+          "title": "正元",
+          "startYear": 254,
+          "endYear": 256
+        },
+        {
+          "title": "甘露",
+          "startYear": 256,
+          "endYear": 260
+        },
+        {
+          "title": "景元",
+          "startYear": 260,
+          "endYear": 264
+        },
+        {
+          "title": "咸熙",
+          "startYear": 264,
+          "endYear": 265
+        }
+      ]
+    },
+    {
+      "title": "蜀汉",
+      "startYear": 221,
+      "endYear": 263,
+      "title#ko": "촉한",
+      "title#mn": "Шу Хань",
+      "title#th": "จ๊กก๊ก",
+      "title#vi": "Thục Hán",
+      "title#ja": "蜀漢",
+      "title#ru": "Шу Хань",
+      "title#zh": "蜀汉",
+      "title#en": "Shu Han",
+      "officialName": "汉",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "threeKingdoms"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "章武",
+          "startYear": 221,
+          "endYear": 223
+        },
+        {
+          "title": "建兴",
+          "startYear": 223,
+          "endYear": 237
+        },
+        {
+          "title": "延熙",
+          "startYear": 238,
+          "endYear": 257
+        },
+        {
+          "title": "景耀",
+          "startYear": 258,
+          "endYear": 263
+        },
+        {
+          "title": "炎兴",
+          "startYear": 263,
+          "endYear": 263
+        }
+      ]
+    },
+    {
+      "title": "东吴",
+      "startYear": 222,
+      "endYear": 280,
+      "title#ko": "동오",
+      "title#mn": "Зүүн У",
+      "title#th": "ง่อก๊ก",
+      "title#vi": "Đông Ngô",
+      "title#ja": "東呉",
+      "title#ru": "Восточное У",
+      "title#zh": "东吴",
+      "title#en": "Eastern Wu",
+      "officialName": "吴",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "threeKingdoms"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "黄武",
+          "startYear": 222,
+          "endYear": 229
+        },
+        {
+          "title": "黄龙",
+          "startYear": 229,
+          "endYear": 231
+        },
+        {
+          "title": "嘉禾",
+          "startYear": 232,
+          "endYear": 238
+        },
+        {
+          "title": "赤乌",
+          "startYear": 238,
+          "endYear": 251
+        },
+        {
+          "title": "太元",
+          "startYear": 251,
+          "endYear": 252
+        },
+        {
+          "title": "神凤",
+          "startYear": 252,
+          "endYear": 252
+        },
+        {
+          "title": "建兴",
+          "startYear": 252,
+          "endYear": 253
+        },
+        {
+          "title": "五凤",
+          "startYear": 254,
+          "endYear": 256
+        },
+        {
+          "title": "太平",
+          "startYear": 256,
+          "endYear": 258
+        },
+        {
+          "title": "永安",
+          "startYear": 258,
+          "endYear": 264
+        },
+        {
+          "title": "元兴",
+          "startYear": 264,
+          "endYear": 265
+        },
+        {
+          "title": "甘露",
+          "startYear": 265,
+          "endYear": 265
+        },
+        {
+          "title": "宝鼎",
+          "startYear": 266,
+          "endYear": 269
+        },
+        {
+          "title": "建衡",
+          "startYear": 269,
+          "endYear": 271
+        },
+        {
+          "title": "凤凰",
+          "startYear": 272,
+          "endYear": 274
+        },
+        {
+          "title": "天册",
+          "startYear": 275,
+          "endYear": 275
+        },
+        {
+          "title": "天玺",
+          "startYear": 276,
+          "endYear": 276
+        },
+        {
+          "title": "天纪",
+          "startYear": 277,
+          "endYear": 280
+        }
+      ]
+    },
+    {
+      "title": "西晋",
+      "startYear": 265,
+      "endYear": 316,
+      "title#ko": "서진",
+      "title#mn": "Баруун Жинь",
+      "title#th": "ราชวงศ์จิ้นตะวันตก",
+      "title#vi": "Tây Tấn",
+      "title#ja": "西晋",
+      "title#ru": "Западная Цзинь",
+      "title#zh": "西晋",
+      "title#en": "Western Jin",
+      "officialName": "晋",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "jin"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "泰始",
+          "startYear": 265,
+          "endYear": 274
+        },
+        {
+          "title": "咸宁",
+          "startYear": 275,
+          "endYear": 280
+        },
+        {
+          "title": "太康",
+          "startYear": 280,
+          "endYear": 289
+        },
+        {
+          "title": "太熙",
+          "startYear": 290,
+          "endYear": 290
+        },
+        {
+          "title": "永熙",
+          "startYear": 290,
+          "endYear": 290
+        },
+        {
+          "title": "永平",
+          "startYear": 291,
+          "endYear": 291
+        },
+        {
+          "title": "元康",
+          "startYear": 291,
+          "endYear": 299
+        },
+        {
+          "title": "永康",
+          "startYear": 300,
+          "endYear": 300
+        },
+        {
+          "title": "永宁",
+          "startYear": 301,
+          "endYear": 301
+        },
+        {
+          "title": "太安",
+          "startYear": 302,
+          "endYear": 303
+        },
+        {
+          "title": "永安",
+          "startYear": 304,
+          "endYear": 304
+        },
+        {
+          "title": "建武",
+          "startYear": 304,
+          "endYear": 307
+        },
+        {
+          "title": "永兴",
+          "startYear": 304,
+          "endYear": 306
+        },
+        {
+          "title": "光熙",
+          "startYear": 306,
+          "endYear": 306
+        },
+        {
+          "title": "永嘉",
+          "startYear": 307,
+          "endYear": 313
+        },
+        {
+          "title": "建兴",
+          "startYear": 313,
+          "endYear": 317
+        }
+      ]
+    },
+    {
+      "title": "东晋",
+      "startYear": 317,
+      "endYear": 420,
+      "title#ko": "동진",
+      "title#mn": "Зүүн Жинь",
+      "title#th": "ราชวงศ์จิ้นตะวันออก",
+      "title#vi": "Đông Tấn",
+      "title#ja": "東晋",
+      "title#ru": "Восточная Цзинь",
+      "title#zh": "东晋",
+      "title#en": "Eastern Jin",
+      "officialName": "晋",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "jin"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "建武",
+          "startYear": 317,
+          "endYear": 318
+        },
+        {
+          "title": "大兴",
+          "startYear": 318,
+          "endYear": 321
+        },
+        {
+          "title": "永昌",
+          "startYear": 322,
+          "endYear": 322
+        },
+        {
+          "title": "太宁",
+          "startYear": 323,
+          "endYear": 326
+        },
+        {
+          "title": "咸和",
+          "startYear": 326,
+          "endYear": 334
+        },
+        {
+          "title": "咸康",
+          "startYear": 335,
+          "endYear": 342
+        },
+        {
+          "title": "建元",
+          "startYear": 343,
+          "endYear": 344
+        },
+        {
+          "title": "永和",
+          "startYear": 345,
+          "endYear": 356
+        },
+        {
+          "title": "升平",
+          "startYear": 357,
+          "endYear": 361
+        },
+        {
+          "title": "隆和",
+          "startYear": 362,
+          "endYear": 363
+        },
+        {
+          "title": "兴宁",
+          "startYear": 363,
+          "endYear": 365
+        },
+        {
+          "title": "太和",
+          "startYear": 366,
+          "endYear": 371
+        },
+        {
+          "title": "咸安",
+          "startYear": 371,
+          "endYear": 372
+        },
+        {
+          "title": "宁康",
+          "startYear": 373,
+          "endYear": 375
+        },
+        {
+          "title": "太元",
+          "startYear": 376,
+          "endYear": 396
+        },
+        {
+          "title": "隆安",
+          "startYear": 397,
+          "endYear": 401
+        },
+        {
+          "title": "元兴",
+          "startYear": 402,
+          "endYear": 404
+        },
+        {
+          "title": "义熙",
+          "startYear": 405,
+          "endYear": 418
+        },
+        {
+          "title": "元熙",
+          "startYear": 419,
+          "endYear": 420
+        }
+      ]
+    },
+    {
+      "title": "前凉",
+      "startYear": 320,
+      "endYear": 376,
+      "title#ko": "전량",
+      "title#mn": "Түрүү Лян",
+      "title#th": "เฉียนเหลียง",
+      "title#vi": "Tiền Lương",
+      "title#ja": "前涼",
+      "title#ru": "Ранняя Лян",
+      "title#zh": "前凉",
+      "title#en": "Former Liang",
+      "officialName": "凉",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "jin"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "建兴",
+          "startYear": 317,
+          "endYear": 353
+        },
+        {
+          "title": "和平",
+          "startYear": 354,
+          "endYear": 355
+        },
+        {
+          "title": "升平",
+          "startYear": 361,
+          "endYear": 376
+        }
+      ]
+    },
+    {
+      "title": "后凉",
+      "startYear": 386,
+      "endYear": 403,
+      "title#ko": "후량",
+      "title#mn": "Хожуу Лян",
+      "title#th": "โฮ่วเหลียง",
+      "title#vi": "Hậu Lương",
+      "title#ja": "後涼",
+      "title#ru": "Поздняя Лян",
+      "title#zh": "后凉",
+      "title#en": "Later Liang",
+      "officialName": "凉",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "jin"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "太安",
+          "startYear": 386,
+          "endYear": 389
+        },
+        {
+          "title": "麟嘉",
+          "startYear": 389,
+          "endYear": 396
+        },
+        {
+          "title": "龙飞",
+          "startYear": 396,
+          "endYear": 399
+        },
+        {
+          "title": "神鼎",
+          "startYear": 401,
+          "endYear": 403
+        }
+      ]
+    },
+    {
+      "title": "南凉",
+      "startYear": 397,
+      "endYear": 414,
+      "title#ko": "남량",
+      "title#mn": "Өмнөд Лян",
+      "title#th": "หนันเหลียง",
+      "title#vi": "Nam Lương",
+      "title#ja": "南涼",
+      "title#ru": "Южная Лян",
+      "title#zh": "南凉",
+      "title#en": "Southern Liang",
+      "officialName": "凉",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "jin"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "太初",
+          "startYear": 397,
+          "endYear": 399
+        },
+        {
+          "title": "建和",
+          "startYear": 400,
+          "endYear": 401
+        },
+        {
+          "title": "弘昌",
+          "startYear": 402,
+          "endYear": 404
+        },
+        {
+          "title": "嘉平",
+          "startYear": 408,
+          "endYear": 414
+        }
+      ]
+    },
+    {
+      "title": "西凉",
+      "startYear": 400,
+      "endYear": 421,
+      "title#ko": "서량",
+      "title#mn": "Баруун Лян",
+      "title#th": "ซีเหลียง",
+      "title#vi": "Tây Lương",
+      "title#ja": "西涼",
+      "title#ru": "Западная Лян",
+      "title#zh": "西凉",
+      "title#en": "Western Liang",
+      "officialName": "凉",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "jin"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "庚子",
+          "startYear": 400,
+          "endYear": 404
+        },
+        {
+          "title": "建初",
+          "startYear": 405,
+          "endYear": 417
+        },
+        {
+          "title": "嘉兴",
+          "startYear": 417,
+          "endYear": 420
+        }
+      ]
+    },
+    {
+      "title": "北凉",
+      "startYear": 397,
+      "endYear": 439,
+      "title#ko": "북량",
+      "title#mn": "Умард Лян",
+      "title#th": "เป่ยเหลียง",
+      "title#vi": "Bắc Lương",
+      "title#ja": "北涼",
+      "title#ru": "Северная Лян",
+      "title#zh": "北凉",
+      "title#en": "Northern Liang",
+      "officialName": "凉",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "jin"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "神玺",
+          "startYear": 397,
+          "endYear": 399
+        },
+        {
+          "title": "天玺",
+          "startYear": 399,
+          "endYear": 401
+        },
+        {
+          "title": "永安",
+          "startYear": 401,
+          "endYear": 412
+        },
+        {
+          "title": "玄始",
+          "startYear": 412,
+          "endYear": 428
+        },
+        {
+          "title": "承玄",
+          "startYear": 428,
+          "endYear": 430
+        },
+        {
+          "title": "义和",
+          "startYear": 431,
+          "endYear": 433
+        },
+        {
+          "title": "永和",
+          "startYear": 433,
+          "endYear": 439
+        },
+        {
+          "title": "承平",
+          "startYear": 443,
+          "endYear": 460
+        }
+      ]
+    },
+    {
+      "title": "前燕",
+      "startYear": 337,
+      "endYear": 370,
+      "title#ko": "전연",
+      "title#mn": "Түрүү Янь",
+      "title#th": "เฉียนเอี้ยน",
+      "title#vi": "Tiền Yên",
+      "title#ja": "前燕",
+      "title#ru": "Ранняя Янь",
+      "title#zh": "前燕",
+      "title#en": "Former Yan",
+      "officialName": "燕",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "jin"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "元玺",
+          "startYear": 352,
+          "endYear": 357
+        },
+        {
+          "title": "光寿",
+          "startYear": 357,
+          "endYear": 359
+        },
+        {
+          "title": "建熙",
+          "startYear": 360,
+          "endYear": 370
+        }
+      ]
+    },
+    {
+      "title": "后燕",
+      "startYear": 384,
+      "endYear": 407,
+      "title#ko": "후연",
+      "title#mn": "Хожуу Янь",
+      "title#th": "โฮ่วเอี้ยน",
+      "title#vi": "Hậu Yên",
+      "title#ja": "後燕",
+      "title#ru": "Поздняя Янь",
+      "title#zh": "后燕",
+      "title#en": "Later Yan",
+      "officialName": "燕",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "jin"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "燕元",
+          "startYear": 384,
+          "endYear": 386
+        },
+        {
+          "title": "建兴",
+          "startYear": 386,
+          "endYear": 396
+        },
+        {
+          "title": "永康",
+          "startYear": 396,
+          "endYear": 398
+        },
+        {
+          "title": "建平",
+          "startYear": 398,
+          "endYear": 398
+        },
+        {
+          "title": "长乐",
+          "startYear": 399,
+          "endYear": 401
+        },
+        {
+          "title": "光始",
+          "startYear": 401,
+          "endYear": 406
+        },
+        {
+          "title": "建始",
+          "startYear": 407,
+          "endYear": 407
+        }
+      ]
+    },
+    {
+      "title": "西燕",
+      "startYear": 384,
+      "endYear": 394,
+      "title#zh": "西燕",
+      "title#en": "Western Yan",
+      "officialName": "燕",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "jin"
+        }
+      ]
+    },
+    {
+      "title": "南燕",
+      "startYear": 398,
+      "endYear": 410,
+      "title#ko": "남연",
+      "title#mn": "Өмнөд Янь",
+      "title#th": "หนันเอี้ยน",
+      "title#vi": "Nam Yên",
+      "title#ja": "南燕",
+      "title#ru": "Южная Янь",
+      "title#zh": "南燕",
+      "title#en": "Southern Yan",
+      "officialName": "燕",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "jin"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "燕平",
+          "startYear": 398,
+          "endYear": 399
+        },
+        {
+          "title": "建平",
+          "startYear": 400,
+          "endYear": 404
+        },
+        {
+          "title": "太上",
+          "startYear": 405,
+          "endYear": 410
+        }
+      ]
+    },
+    {
+      "title": "北燕",
+      "startYear": 407,
+      "endYear": 436,
+      "title#ko": "북연",
+      "title#mn": "Умард Янь",
+      "title#th": "เป่ยเอี้ยน",
+      "title#vi": "Bắc Yên",
+      "title#ja": "北燕",
+      "title#ru": "Северная Янь",
+      "title#zh": "北燕",
+      "title#en": "Northern Yan",
+      "officialName": "燕",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "jin"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "正始",
+          "startYear": 407,
+          "endYear": 409
+        },
+        {
+          "title": "太平",
+          "startYear": 409,
+          "endYear": 430
+        },
+        {
+          "title": "太兴",
+          "startYear": 431,
+          "endYear": 436
+        }
+      ]
+    },
+    {
+      "title": "前秦",
+      "startYear": 351,
+      "endYear": 394,
+      "title#ko": "전진",
+      "title#mn": "Түрүү Цинь",
+      "title#th": "เฉียนฉิน",
+      "title#vi": "Tiền Tần",
+      "title#ja": "前秦",
+      "title#ru": "Ранняя Цинь",
+      "title#zh": "前秦",
+      "title#en": "Former Qin",
+      "officialName": "秦",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "jin"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "皇始",
+          "startYear": 351,
+          "endYear": 355
+        },
+        {
+          "title": "寿光",
+          "startYear": 355,
+          "endYear": 357
+        },
+        {
+          "title": "永兴",
+          "startYear": 357,
+          "endYear": 359
+        },
+        {
+          "title": "甘露",
+          "startYear": 359,
+          "endYear": 364
+        },
+        {
+          "title": "建元",
+          "startYear": 365,
+          "endYear": 385
+        },
+        {
+          "title": "太安",
+          "startYear": 385,
+          "endYear": 386
+        },
+        {
+          "title": "太初",
+          "startYear": 386,
+          "endYear": 394
+        },
+        {
+          "title": "延初",
+          "startYear": 394,
+          "endYear": 394
+        }
+      ]
+    },
+    {
+      "title": "后秦",
+      "startYear": 384,
+      "endYear": 417,
+      "title#ko": "후진",
+      "title#mn": "Хожуу Цинь",
+      "title#th": "โฮ่วฉิน",
+      "title#vi": "Hậu Tần",
+      "title#ja": "後秦",
+      "title#ru": "Поздняя Цинь",
+      "title#zh": "后秦",
+      "title#en": "Later Qin",
+      "officialName": "秦",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "jin"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "白雀",
+          "startYear": 384,
+          "endYear": 386
+        },
+        {
+          "title": "建初",
+          "startYear": 386,
+          "endYear": 394
+        },
+        {
+          "title": "皇初",
+          "startYear": 394,
+          "endYear": 399
+        },
+        {
+          "title": "弘始",
+          "startYear": 399,
+          "endYear": 416
+        },
+        {
+          "title": "永和",
+          "startYear": 416,
+          "endYear": 417
+        }
+      ]
+    },
+    {
+      "title": "西秦",
+      "startYear": 385,
+      "endYear": 431,
+      "title#ko": "서진",
+      "title#mn": "Баруун Цинь",
+      "title#th": "ซีฉิน",
+      "title#vi": "Tây Tần",
+      "title#ja": "西秦",
+      "title#ru": "Западная Цинь",
+      "title#zh": "西秦",
+      "title#en": "Western Qin",
+      "officialName": "秦",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "jin"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "建义",
+          "startYear": 385,
+          "endYear": 388
+        },
+        {
+          "title": "太初",
+          "startYear": 388,
+          "endYear": 400
+        },
+        {
+          "title": "更始",
+          "startYear": 409,
+          "endYear": 412
+        },
+        {
+          "title": "永康",
+          "startYear": 412,
+          "endYear": 419
+        },
+        {
+          "title": "建弘",
+          "startYear": 420,
+          "endYear": 428
+        },
+        {
+          "title": "永弘",
+          "startYear": 428,
+          "endYear": 431
+        }
+      ]
+    },
+    {
+      "title": "前赵",
+      "startYear": 304,
+      "endYear": 329,
+      "title#ko": "전조",
+      "title#mn": "Хань Жао",
+      "title#th": "ฮั่นเจ้า",
+      "title#vi": "Tiền Triệu",
+      "title#ja": "前趙",
+      "title#ru": "Ранняя Чжао",
+      "title#zh": "前赵",
+      "title#en": "Former Zhao",
+      "officialName": "赵",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "jin"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "元熙",
+          "startYear": 304,
+          "endYear": 308
+        },
+        {
+          "title": "永凤",
+          "startYear": 308,
+          "endYear": 309
+        },
+        {
+          "title": "河瑞",
+          "startYear": 309,
+          "endYear": 310
+        },
+        {
+          "title": "光兴",
+          "startYear": 310,
+          "endYear": 311
+        },
+        {
+          "title": "嘉平",
+          "startYear": 311,
+          "endYear": 315
+        },
+        {
+          "title": "建元",
+          "startYear": 315,
+          "endYear": 316
+        },
+        {
+          "title": "麟嘉",
+          "startYear": 316,
+          "endYear": 318
+        },
+        {
+          "title": "汉昌",
+          "startYear": 318,
+          "endYear": 318
+        },
+        {
+          "title": "光初",
+          "startYear": 318,
+          "endYear": 329
+        }
+      ]
+    },
+    {
+      "title": "后赵",
+      "startYear": 319,
+      "endYear": 351,
+      "title#ko": "후조",
+      "title#mn": "Хожуу Жао",
+      "title#th": "สือเจ้า",
+      "title#vi": "Hậu Triệu",
+      "title#ja": "後趙",
+      "title#ru": "Поздняя Чжао",
+      "title#zh": "后赵",
+      "title#en": "Later Zhao",
+      "officialName": "赵",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "jin"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "太和",
+          "startYear": 328,
+          "endYear": 330
+        },
+        {
+          "title": "建平",
+          "startYear": 330,
+          "endYear": 333
+        },
+        {
+          "title": "延熙",
+          "startYear": 334,
+          "endYear": 334
+        },
+        {
+          "title": "建武",
+          "startYear": 335,
+          "endYear": 348
+        },
+        {
+          "title": "太宁",
+          "startYear": 349,
+          "endYear": 349
+        },
+        {
+          "title": "青龙",
+          "startYear": 350,
+          "endYear": 350
+        },
+        {
+          "title": "永宁",
+          "startYear": 350,
+          "endYear": 351
+        }
+      ]
+    },
+    {
+      "title": "成汉",
+      "startYear": 304,
+      "endYear": 347,
+      "title#ko": "성한",
+      "title#mn": "Чэн Хань",
+      "title#th": "เฉิงฮั่น",
+      "title#vi": "Thành Hán",
+      "title#ja": "成漢",
+      "title#ru": "Чэн Хань",
+      "title#zh": "成汉",
+      "title#en": "Cheng Han",
+      "officialName": "汉",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "jin"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "建初",
+          "startYear": 303,
+          "endYear": 304
+        },
+        {
+          "title": "建兴",
+          "startYear": 304,
+          "endYear": 306
+        },
+        {
+          "title": "晏平",
+          "startYear": 306,
+          "endYear": 310
+        },
+        {
+          "title": "玉衡",
+          "startYear": 311,
+          "endYear": 334
+        },
+        {
+          "title": "玉恒",
+          "startYear": 335,
+          "endYear": 338
+        },
+        {
+          "title": "汉兴",
+          "startYear": 338,
+          "endYear": 343
+        },
+        {
+          "title": "太和",
+          "startYear": 344,
+          "endYear": 346
+        },
+        {
+          "title": "嘉宁",
+          "startYear": 346,
+          "endYear": 347
+        }
+      ]
+    },
+    {
+      "title": "胡夏",
+      "startYear": 407,
+      "endYear": 431,
+      "title#ko": "호하",
+      "title#mn": "Хэлянь Ся",
+      "title#th": "หูเซี่ย",
+      "title#vi": "Hồ Hạ",
+      "title#ja": "胡夏",
+      "title#ru": "Ся Хэлянь",
+      "title#zh": "胡夏",
+      "title#en": "Helian Xia",
+      "officialName": "夏",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "jin"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "龙升",
+          "startYear": 407,
+          "endYear": 413
+        },
+        {
+          "title": "凤翔",
+          "startYear": 413,
+          "endYear": 418
+        },
+        {
+          "title": "昌武",
+          "startYear": 418,
+          "endYear": 418
+        },
+        {
+          "title": "真兴",
+          "startYear": 419,
+          "endYear": 425
+        },
+        {
+          "title": "承光",
+          "startYear": 425,
+          "endYear": 428
+        },
+        {
+          "title": "胜光",
+          "startYear": 428,
+          "endYear": 431
+        }
+      ]
+    },
+    {
+      "title": "冉魏",
+      "startYear": 350,
+      "endYear": 352,
+      "title#zh": "冉魏",
+      "title#en": "Ran Wei",
+      "officialName": "魏",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "jin"
+        }
+      ]
+    },
+    {
+      "title": "代",
+      "startYear": 310,
+      "endYear": 376,
+      "title#zh": "代",
+      "title#en": "Dai",
+      "officialName": "代",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "jin"
+        }
+      ]
+    },
+    {
+      "title": "刘宋",
+      "startYear": 420,
+      "endYear": 479,
+      "title#ko": "유송",
+      "title#mn": "Лю Сүн",
+      "title#th": "ราชวงศ์หลิวซ่ง",
+      "title#vi": "Lưu Tống",
+      "title#ja": "劉宋",
+      "title#ru": "Лю Сун",
+      "title#zh": "刘宋",
+      "title#en": "Liu Song",
+      "officialName": "宋",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "northernAndSouthern"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "永初",
+          "startYear": 420,
+          "endYear": 422
+        },
+        {
+          "title": "景平",
+          "startYear": 423,
+          "endYear": 423
+        },
+        {
+          "title": "元嘉",
+          "startYear": 424,
+          "endYear": 453
+        },
+        {
+          "title": "太初",
+          "startYear": 453,
+          "endYear": 453
+        },
+        {
+          "title": "孝建",
+          "startYear": 454,
+          "endYear": 456
+        },
+        {
+          "title": "大明",
+          "startYear": 457,
+          "endYear": 464
+        },
+        {
+          "title": "永光",
+          "startYear": 465,
+          "endYear": 465
+        },
+        {
+          "title": "景和",
+          "startYear": 465,
+          "endYear": 465
+        },
+        {
+          "title": "泰始",
+          "startYear": 465,
+          "endYear": 471
+        },
+        {
+          "title": "泰豫",
+          "startYear": 472,
+          "endYear": 472
+        },
+        {
+          "title": "元徽",
+          "startYear": 473,
+          "endYear": 477
+        },
+        {
+          "title": "昇明",
+          "startYear": 477,
+          "endYear": 479
+        }
+      ]
+    },
+    {
+      "title": "南齐",
+      "startYear": 479,
+      "endYear": 502,
+      "title#ko": "남제",
+      "title#mn": "Өмнөд Ци",
+      "title#th": "ราชวงศ์ฉีใต้",
+      "title#vi": "Nam Tề",
+      "title#ja": "南斉",
+      "title#ru": "Южная Ци",
+      "title#zh": "南齐",
+      "title#en": "Southern Qi",
+      "officialName": "齐",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "northernAndSouthern"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "建元",
+          "startYear": 479,
+          "endYear": 482
+        },
+        {
+          "title": "永明",
+          "startYear": 483,
+          "endYear": 493
+        },
+        {
+          "title": "隆昌",
+          "startYear": 494,
+          "endYear": 494
+        },
+        {
+          "title": "延兴",
+          "startYear": 494,
+          "endYear": 494
+        },
+        {
+          "title": "建武",
+          "startYear": 494,
+          "endYear": 498
+        },
+        {
+          "title": "永泰",
+          "startYear": 498,
+          "endYear": 498
+        },
+        {
+          "title": "永元",
+          "startYear": 499,
+          "endYear": 501
+        },
+        {
+          "title": "中兴",
+          "startYear": 501,
+          "endYear": 502
+        }
+      ]
+    },
+    {
+      "title": "梁",
+      "startYear": 502,
+      "endYear": 557,
+      "title#ko": "양나라",
+      "title#mn": "Лян улс",
+      "title#th": "ราชวงศ์เหลียง",
+      "title#vi": "Nhà Lương",
+      "title#ja": "梁",
+      "title#ru": "Лян",
+      "title#zh": "梁",
+      "title#en": "Liang",
+      "officialName": "梁",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "northernAndSouthern"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "天监",
+          "startYear": 502,
+          "endYear": 519
+        },
+        {
+          "title": "普通",
+          "startYear": 520,
+          "endYear": 527
+        },
+        {
+          "title": "大通",
+          "startYear": 527,
+          "endYear": 529
+        },
+        {
+          "title": "中大通",
+          "startYear": 529,
+          "endYear": 534
+        },
+        {
+          "title": "大同",
+          "startYear": 535,
+          "endYear": 546
+        },
+        {
+          "title": "中大同",
+          "startYear": 546,
+          "endYear": 547
+        },
+        {
+          "title": "太清",
+          "startYear": 547,
+          "endYear": 549
+        },
+        {
+          "title": "大宝",
+          "startYear": 550,
+          "endYear": 551
+        },
+        {
+          "title": "天正",
+          "startYear": 552,
+          "endYear": 553
+        },
+        {
+          "title": "承圣",
+          "startYear": 552,
+          "endYear": 555
+        },
+        {
+          "title": "天成",
+          "startYear": 555,
+          "endYear": 555
+        },
+        {
+          "title": "绍泰",
+          "startYear": 555,
+          "endYear": 556
+        },
+        {
+          "title": "太平",
+          "startYear": 556,
+          "endYear": 557
+        },
+        {
+          "title": "天启",
+          "startYear": 558,
+          "endYear": 560
+        }
+      ]
+    },
+    {
+      "title": "陈",
+      "startYear": 557,
+      "endYear": 589,
+      "title#ko": "진나라",
+      "title#mn": "Чэнь улс",
+      "title#th": "ราชวงศ์เฉิน",
+      "title#vi": "Nhà Trần",
+      "title#ja": "陳",
+      "title#ru": "Чэнь",
+      "title#zh": "陈",
+      "title#en": "Chen",
+      "officialName": "陈",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "northernAndSouthern"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "永定",
+          "startYear": 557,
+          "endYear": 559
+        },
+        {
+          "title": "天嘉",
+          "startYear": 560,
+          "endYear": 566
+        },
+        {
+          "title": "天康",
+          "startYear": 566,
+          "endYear": 566
+        },
+        {
+          "title": "光大",
+          "startYear": 567,
+          "endYear": 568
+        },
+        {
+          "title": "太建",
+          "startYear": 569,
+          "endYear": 582
+        },
+        {
+          "title": "至德",
+          "startYear": 583,
+          "endYear": 586
+        },
+        {
+          "title": "祯明",
+          "startYear": 587,
+          "endYear": 589
+        }
+      ]
+    },
+    {
+      "title": "北魏",
+      "startYear": 386,
+      "endYear": 534,
+      "title#ko": "북위",
+      "title#mn": "Умард Вэй",
+      "title#th": "ราชวงศ์เว่ย์เหนือ",
+      "title#vi": "Bắc Ngụy",
+      "title#ja": "北魏",
+      "title#ru": "Северная Вэй",
+      "title#zh": "北魏",
+      "title#en": "Northern Wei",
+      "officialName": "魏",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "jin"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "northernAndSouthern"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "登国",
+          "startYear": 386,
+          "endYear": 396
+        },
+        {
+          "title": "皇始",
+          "startYear": 396,
+          "endYear": 398
+        },
+        {
+          "title": "天兴",
+          "startYear": 398,
+          "endYear": 404
+        },
+        {
+          "title": "天赐",
+          "startYear": 404,
+          "endYear": 409
+        },
+        {
+          "title": "永兴",
+          "startYear": 409,
+          "endYear": 413
+        },
+        {
+          "title": "神瑞",
+          "startYear": 414,
+          "endYear": 415
+        },
+        {
+          "title": "泰常",
+          "startYear": 416,
+          "endYear": 423
+        },
+        {
+          "title": "始光",
+          "startYear": 424,
+          "endYear": 428
+        },
+        {
+          "title": "神䴥",
+          "startYear": 428,
+          "endYear": 431
+        },
+        {
+          "title": "延和",
+          "startYear": 432,
+          "endYear": 434
+        },
+        {
+          "title": "太延",
+          "startYear": 435,
+          "endYear": 440
+        },
+        {
+          "title": "太平真君",
+          "startYear": 440,
+          "endYear": 451
+        },
+        {
+          "title": "正平",
+          "startYear": 451,
+          "endYear": 452
+        },
+        {
+          "title": "承平",
+          "startYear": 452,
+          "endYear": 452
+        },
+        {
+          "title": "兴安",
+          "startYear": 452,
+          "endYear": 454
+        },
+        {
+          "title": "兴光",
+          "startYear": 454,
+          "endYear": 455
+        },
+        {
+          "title": "太安",
+          "startYear": 455,
+          "endYear": 459
+        },
+        {
+          "title": "和平",
+          "startYear": 460,
+          "endYear": 465
+        },
+        {
+          "title": "天安",
+          "startYear": 466,
+          "endYear": 467
+        },
+        {
+          "title": "皇兴",
+          "startYear": 467,
+          "endYear": 471
+        },
+        {
+          "title": "延兴",
+          "startYear": 471,
+          "endYear": 476
+        },
+        {
+          "title": "承明",
+          "startYear": 476,
+          "endYear": 476
+        },
+        {
+          "title": "太和",
+          "startYear": 477,
+          "endYear": 499
+        },
+        {
+          "title": "景明",
+          "startYear": 500,
+          "endYear": 503
+        },
+        {
+          "title": "正始",
+          "startYear": 504,
+          "endYear": 508
+        },
+        {
+          "title": "永平",
+          "startYear": 508,
+          "endYear": 512
+        },
+        {
+          "title": "延昌",
+          "startYear": 512,
+          "endYear": 515
+        },
+        {
+          "title": "熙平",
+          "startYear": 516,
+          "endYear": 518
+        },
+        {
+          "title": "神龟",
+          "startYear": 518,
+          "endYear": 520
+        },
+        {
+          "title": "正光",
+          "startYear": 520,
+          "endYear": 525
+        },
+        {
+          "title": "孝昌",
+          "startYear": 525,
+          "endYear": 528
+        },
+        {
+          "title": "武泰",
+          "startYear": 528,
+          "endYear": 528
+        },
+        {
+          "title": "建义",
+          "startYear": 528,
+          "endYear": 528
+        },
+        {
+          "title": "永安",
+          "startYear": 528,
+          "endYear": 530
+        },
+        {
+          "title": "建明",
+          "startYear": 530,
+          "endYear": 531
+        },
+        {
+          "title": "普泰",
+          "startYear": 531,
+          "endYear": 532
+        },
+        {
+          "title": "中兴",
+          "startYear": 531,
+          "endYear": 532
+        },
+        {
+          "title": "永兴",
+          "startYear": 532,
+          "endYear": 532
+        },
+        {
+          "title": "永熙",
+          "startYear": 532,
+          "endYear": 534
+        }
+      ]
+    },
+    {
+      "title": "东魏",
+      "startYear": 534,
+      "endYear": 550,
+      "title#ko": "동위",
+      "title#mn": "Зүүн Вэй",
+      "title#th": "ราชวงศ์เว่ย์ตะวันออก",
+      "title#vi": "Đông Ngụy",
+      "title#ja": "東魏",
+      "title#ru": "Восточная Вэй",
+      "title#zh": "东魏",
+      "title#en": "Eastern Wei",
+      "officialName": "魏",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "northernAndSouthern"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "天平",
+          "startYear": 534,
+          "endYear": 537
+        },
+        {
+          "title": "元象",
+          "startYear": 538,
+          "endYear": 539
+        },
+        {
+          "title": "兴和",
+          "startYear": 539,
+          "endYear": 542
+        },
+        {
+          "title": "武定",
+          "startYear": 543,
+          "endYear": 550
+        }
+      ]
+    },
+    {
+      "title": "西魏",
+      "startYear": 535,
+      "endYear": 557,
+      "title#ko": "서위",
+      "title#mn": "Баруун Вэй",
+      "title#th": "ราชวงศ์เว่ย์ตะวันตก",
+      "title#vi": "Tây Ngụy",
+      "title#ja": "西魏",
+      "title#ru": "Западная Вэй",
+      "title#zh": "西魏",
+      "title#en": "Western Wei",
+      "officialName": "魏",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "northernAndSouthern"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "大统",
+          "startYear": 535,
+          "endYear": 556
+        }
+      ]
+    },
+    {
+      "title": "北齐",
+      "startYear": 550,
+      "endYear": 577,
+      "title#ko": "북제",
+      "title#mn": "Умард Ци",
+      "title#th": "ราชวงศ์ฉีเหนือ",
+      "title#vi": "Bắc Tề",
+      "title#ja": "北斉",
+      "title#ru": "Северная Ци",
+      "title#zh": "北齐",
+      "title#en": "Northern Qi",
+      "officialName": "齐",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "northernAndSouthern"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "天保",
+          "startYear": 550,
+          "endYear": 559
+        },
+        {
+          "title": "乾明",
+          "startYear": 560,
+          "endYear": 560
+        },
+        {
+          "title": "皇建",
+          "startYear": 560,
+          "endYear": 561
+        },
+        {
+          "title": "太宁",
+          "startYear": 561,
+          "endYear": 562
+        },
+        {
+          "title": "河清",
+          "startYear": 562,
+          "endYear": 565
+        },
+        {
+          "title": "天统",
+          "startYear": 565,
+          "endYear": 569
+        },
+        {
+          "title": "武平",
+          "startYear": 570,
+          "endYear": 576
+        },
+        {
+          "title": "隆化",
+          "startYear": 576,
+          "endYear": 576
+        },
+        {
+          "title": "承光",
+          "startYear": 577,
+          "endYear": 577
+        }
+      ]
+    },
+    {
+      "title": "北周",
+      "startYear": 557,
+      "endYear": 581,
+      "title#ko": "북주",
+      "title#mn": "Умард Жоу",
+      "title#th": "ราชวงศ์โจวเหนือ",
+      "title#vi": "Bắc Chu",
+      "title#ja": "北周",
+      "title#ru": "Северная Чжоу",
+      "title#zh": "北周",
+      "title#en": "Northern Zhou",
+      "officialName": "周",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "northernAndSouthern"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "武成",
+          "startYear": 559,
+          "endYear": 560
+        },
+        {
+          "title": "保定",
+          "startYear": 561,
+          "endYear": 565
+        },
+        {
+          "title": "天和",
+          "startYear": 566,
+          "endYear": 572
+        },
+        {
+          "title": "建德",
+          "startYear": 572,
+          "endYear": 578
+        },
+        {
+          "title": "宣政",
+          "startYear": 578,
+          "endYear": 578
+        },
+        {
+          "title": "大象",
+          "startYear": 579,
+          "endYear": 580
+        },
+        {
+          "title": "大定",
+          "startYear": 581,
+          "endYear": 581
+        }
+      ]
+    },
+    {
+      "title": "前李朝",
+      "startYear": 544,
+      "endYear": 602,
+      "title#zh": "前李朝",
+      "title#en": "Early Ly",
+      "title#vi": "Nhà Tiền Lý",
+      "title#fr": "Nhà Tiền Lý",
+      "officialName": "万春",
+      "period": [
+        {
+          "scope": "vietnam",
+          "key": "northernDomination"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "northernAndSouthern"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "sui"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "天德",
+          "startYear": 544,
+          "endYear": 548
+        }
+      ]
+    },
+    {
+      "title": "隋",
+      "startYear": 581,
+      "endYear": 618,
+      "title#ko": "수나라",
+      "title#mn": "Сүй",
+      "title#th": "ราชวงศ์สุย",
+      "title#vi": "Nhà Tùy",
+      "title#ja": "隋",
+      "title#ru": "Суй",
+      "title#zh": "隋",
+      "title#en": "Sui",
+      "officialName": "隋",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "sui"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "开皇",
+          "startYear": 581,
+          "endYear": 600
+        },
+        {
+          "title": "仁寿",
+          "startYear": 601,
+          "endYear": 604
+        },
+        {
+          "title": "大业",
+          "startYear": 605,
+          "endYear": 618
+        },
+        {
+          "title": "义宁",
+          "startYear": 617,
+          "endYear": 618
+        }
+      ]
+    },
+    {
+      "title": "唐",
+      "startYear": 618,
+      "endYear": 907,
+      "title#ko": "당나라",
+      "title#mn": "Тан",
+      "title#th": "ราชวงศ์ถัง",
+      "title#vi": "Nhà Đường",
+      "title#ja": "唐",
+      "title#ru": "Тан",
+      "title#zh": "唐",
+      "title#en": "Tang",
+      "officialName": "唐",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "tang"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "武德",
+          "startYear": 618,
+          "endYear": 626
+        },
+        {
+          "title": "贞观",
+          "startYear": 627,
+          "endYear": 649
+        },
+        {
+          "title": "永徽",
+          "startYear": 650,
+          "endYear": 655
+        },
+        {
+          "title": "显庆",
+          "startYear": 656,
+          "endYear": 661
+        },
+        {
+          "title": "龙朔",
+          "startYear": 661,
+          "endYear": 663
+        },
+        {
+          "title": "麟德",
+          "startYear": 664,
+          "endYear": 665
+        },
+        {
+          "title": "乾封",
+          "startYear": 666,
+          "endYear": 668
+        },
+        {
+          "title": "总章",
+          "startYear": 668,
+          "endYear": 670
+        },
+        {
+          "title": "咸亨",
+          "startYear": 670,
+          "endYear": 674
+        },
+        {
+          "title": "上元",
+          "startYear": 674,
+          "endYear": 676
+        },
+        {
+          "title": "仪凤",
+          "startYear": 676,
+          "endYear": 679
+        },
+        {
+          "title": "调露",
+          "startYear": 679,
+          "endYear": 680
+        },
+        {
+          "title": "永隆",
+          "startYear": 680,
+          "endYear": 681
+        },
+        {
+          "title": "开耀",
+          "startYear": 681,
+          "endYear": 682
+        },
+        {
+          "title": "永淳",
+          "startYear": 682,
+          "endYear": 683
+        },
+        {
+          "title": "弘道",
+          "startYear": 683,
+          "endYear": 684
+        },
+        {
+          "title": "嗣圣",
+          "startYear": 684,
+          "endYear": 684
+        },
+        {
+          "title": "文明",
+          "startYear": 684,
+          "endYear": 684
+        },
+        {
+          "title": "光宅",
+          "startYear": 684,
+          "endYear": 685
+        },
+        {
+          "title": "垂拱",
+          "startYear": 685,
+          "endYear": 689
+        },
+        {
+          "title": "永昌",
+          "startYear": 689,
+          "endYear": 689
+        },
+        {
+          "title": "载初",
+          "startYear": 689,
+          "endYear": 690
+        },
+        {
+          "title": "天授",
+          "startYear": 690,
+          "endYear": 692
+        },
+        {
+          "title": "如意",
+          "startYear": 692,
+          "endYear": 692
+        },
+        {
+          "title": "长寿",
+          "startYear": 692,
+          "endYear": 694
+        },
+        {
+          "title": "延载",
+          "startYear": 694,
+          "endYear": 694
+        },
+        {
+          "title": "证圣",
+          "startYear": 695,
+          "endYear": 695
+        },
+        {
+          "title": "天册万岁",
+          "startYear": 695,
+          "endYear": 696
+        },
+        {
+          "title": "万岁登封",
+          "startYear": 696,
+          "endYear": 696
+        },
+        {
+          "title": "万岁通天",
+          "startYear": 696,
+          "endYear": 697
+        },
+        {
+          "title": "神功",
+          "startYear": 697,
+          "endYear": 697
+        },
+        {
+          "title": "圣历",
+          "startYear": 698,
+          "endYear": 700
+        },
+        {
+          "title": "久视",
+          "startYear": 700,
+          "endYear": 701
+        },
+        {
+          "title": "大足",
+          "startYear": 701,
+          "endYear": 701
+        },
+        {
+          "title": "长安",
+          "startYear": 701,
+          "endYear": 705
+        },
+        {
+          "title": "神龙",
+          "startYear": 705,
+          "endYear": 707
+        },
+        {
+          "title": "景龙",
+          "startYear": 707,
+          "endYear": 710
+        },
+        {
+          "title": "唐隆",
+          "startYear": 710,
+          "endYear": 710
+        },
+        {
+          "title": "景云",
+          "startYear": 710,
+          "endYear": 712
+        },
+        {
+          "title": "太极",
+          "startYear": 712,
+          "endYear": 712
+        },
+        {
+          "title": "延和",
+          "startYear": 712,
+          "endYear": 712
+        },
+        {
+          "title": "先天",
+          "startYear": 712,
+          "endYear": 713
+        },
+        {
+          "title": "开元",
+          "startYear": 713,
+          "endYear": 742
+        },
+        {
+          "title": "天宝",
+          "startYear": 742,
+          "endYear": 756
+        },
+        {
+          "title": "至德",
+          "startYear": 756,
+          "endYear": 758
+        },
+        {
+          "title": "乾元",
+          "startYear": 758,
+          "endYear": 760
+        },
+        {
+          "title": "上元",
+          "startYear": 760,
+          "endYear": 761
+        },
+        {
+          "title": "宝应",
+          "startYear": 762,
+          "endYear": 763
+        },
+        {
+          "title": "广德",
+          "startYear": 763,
+          "endYear": 765
+        },
+        {
+          "title": "永泰",
+          "startYear": 765,
+          "endYear": 766
+        },
+        {
+          "title": "大历",
+          "startYear": 766,
+          "endYear": 780
+        },
+        {
+          "title": "建中",
+          "startYear": 780,
+          "endYear": 784
+        },
+        {
+          "title": "兴元",
+          "startYear": 784,
+          "endYear": 784
+        },
+        {
+          "title": "贞元",
+          "startYear": 785,
+          "endYear": 805
+        },
+        {
+          "title": "永贞",
+          "startYear": 805,
+          "endYear": 805
+        },
+        {
+          "title": "元和",
+          "startYear": 806,
+          "endYear": 821
+        },
+        {
+          "title": "长庆",
+          "startYear": 821,
+          "endYear": 824
+        },
+        {
+          "title": "宝历",
+          "startYear": 825,
+          "endYear": 827
+        },
+        {
+          "title": "大和",
+          "startYear": 827,
+          "endYear": 836
+        },
+        {
+          "title": "开成",
+          "startYear": 836,
+          "endYear": 840
+        },
+        {
+          "title": "会昌",
+          "startYear": 841,
+          "endYear": 846
+        },
+        {
+          "title": "大中",
+          "startYear": 847,
+          "endYear": 860
+        },
+        {
+          "title": "咸通",
+          "startYear": 860,
+          "endYear": 874
+        },
+        {
+          "title": "乾符",
+          "startYear": 874,
+          "endYear": 879
+        },
+        {
+          "title": "广明",
+          "startYear": 880,
+          "endYear": 881
+        },
+        {
+          "title": "中和",
+          "startYear": 881,
+          "endYear": 885
+        },
+        {
+          "title": "光启",
+          "startYear": 885,
+          "endYear": 888
+        },
+        {
+          "title": "文德",
+          "startYear": 888,
+          "endYear": 888
+        },
+        {
+          "title": "龙纪",
+          "startYear": 889,
+          "endYear": 889
+        },
+        {
+          "title": "大顺",
+          "startYear": 890,
+          "endYear": 891
+        },
+        {
+          "title": "景福",
+          "startYear": 892,
+          "endYear": 893
+        },
+        {
+          "title": "乾宁",
+          "startYear": 894,
+          "endYear": 898
+        },
+        {
+          "title": "光化",
+          "startYear": 898,
+          "endYear": 900
+        },
+        {
+          "title": "天复",
+          "startYear": 901,
+          "endYear": 904
+        },
+        {
+          "title": "天祐",
+          "startYear": 904,
+          "endYear": 907
+        }
+      ]
+    },
+    {
+      "title": "武周",
+      "startYear": 690,
+      "endYear": 705,
+      "title#ko": "무주",
+      "title#mn": "У Жоу",
+      "title#th": "ราชวงศ์อู่โจว",
+      "title#vi": "Võ Chu",
+      "title#ja": "武周",
+      "title#ru": "У Чжоу",
+      "title#zh": "武周",
+      "title#en": "Wu Zhou",
+      "officialName": "周",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "tang"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "天授",
+          "startYear": 690,
+          "endYear": 692
+        },
+        {
+          "title": "如意",
+          "startYear": 692,
+          "endYear": 692
+        },
+        {
+          "title": "长寿",
+          "startYear": 692,
+          "endYear": 694
+        },
+        {
+          "title": "延载",
+          "startYear": 694,
+          "endYear": 694
+        },
+        {
+          "title": "证圣",
+          "startYear": 695,
+          "endYear": 695
+        },
+        {
+          "title": "天册万岁",
+          "startYear": 695,
+          "endYear": 696
+        },
+        {
+          "title": "万岁登封",
+          "startYear": 696,
+          "endYear": 696
+        },
+        {
+          "title": "万岁通天",
+          "startYear": 696,
+          "endYear": 697
+        },
+        {
+          "title": "神功",
+          "startYear": 697,
+          "endYear": 697
+        },
+        {
+          "title": "圣历",
+          "startYear": 698,
+          "endYear": 700
+        },
+        {
+          "title": "久视",
+          "startYear": 700,
+          "endYear": 701
+        },
+        {
+          "title": "大足",
+          "startYear": 701,
+          "endYear": 701
+        },
+        {
+          "title": "长安",
+          "startYear": 701,
+          "endYear": 705
+        },
+        {
+          "title": "神龙",
+          "startYear": 705,
+          "endYear": 707
+        }
+      ]
+    },
+    {
+      "title": "吐蕃",
+      "startYear": 618,
+      "endYear": 842,
+      "title#mn": "Төвөдийн эзэнт гүрэн",
+      "title#ru": "Тибетская империя",
+      "title#ko": "토번",
+      "title#vi": "Thổ Phồn",
+      "title#th": "จักรวรรดิทิเบต",
+      "title#zh": "吐蕃",
+      "title#en": "Tibetan",
+      "officialName": "吐蕃",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "tang"
+        }
+      ]
+    },
+    {
+      "title": "渤海",
+      "startYear": 698,
+      "endYear": 926,
+      "title#zh": "渤海",
+      "title#en": "Balhae",
+      "title#ko": "발해",
+      "officialName": "渤海",
+      "period": [
+        {
+          "scope": "korea",
+          "key": "northernAndSouthernStates"
+        }
+      ]
+    },
+    {
+      "title": "南诏",
+      "startYear": 738,
+      "endYear": 902,
+      "title#mn": "Наньжао",
+      "title#ru": "Наньчжао",
+      "title#ko": "남조",
+      "title#ja": "南詔",
+      "title#vi": "Nam Chiếu",
+      "title#th": "อาณาจักรน่านเจ้า",
+      "title#zh": "南诏",
+      "title#en": "Nanzhao",
+      "officialName": "南诏",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "tang"
+        }
+      ]
+    },
+    {
+      "title": "后百济",
+      "startYear": 900,
+      "endYear": 936,
+      "title#zh": "后百济",
+      "title#en": "Later Baekje",
+      "title#ko": "후백제",
+      "officialName": "백제",
+      "period": [
+        {
+          "scope": "korea",
+          "key": "laterThreeKingdoms"
+        }
+      ]
+    },
+    {
+      "title": "后高句丽",
+      "startYear": 901,
+      "endYear": 918,
+      "title#zh": "后高句丽",
+      "title#en": "Later Goguryeo",
+      "title#ko": "후고구려",
+      "officialName": "태봉",
+      "period": [
+        {
+          "scope": "korea",
+          "key": "laterThreeKingdoms"
+        }
+      ]
+    },
+    {
+      "title": "后梁",
+      "startYear": 907,
+      "endYear": 923,
+      "title#ko": "후량",
+      "title#mn": "Хожуу Лян",
+      "title#th": "ราชวงศ์เหลียงยุคหลัง",
+      "title#vi": "Hậu Lương",
+      "title#ja": "後梁",
+      "title#ru": "Поздняя Лян",
+      "title#zh": "后梁",
+      "title#en": "Later Liang",
+      "officialName": "梁",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "fiveDynastiesAndTenKingdoms"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "开平",
+          "startYear": 907,
+          "endYear": 911
+        },
+        {
+          "title": "乾化",
+          "startYear": 911,
+          "endYear": 915
+        },
+        {
+          "title": "凤历",
+          "startYear": 913,
+          "endYear": 913
+        },
+        {
+          "title": "贞明",
+          "startYear": 915,
+          "endYear": 921
+        },
+        {
+          "title": "龙德",
+          "startYear": 921,
+          "endYear": 923
+        }
+      ]
+    },
+    {
+      "title": "后唐",
+      "startYear": 923,
+      "endYear": 936,
+      "title#ko": "후당",
+      "title#mn": "Хожуу Тан",
+      "title#th": "ราชวงศ์ถังยุคหลัง",
+      "title#vi": "Hậu Đường",
+      "title#ja": "後唐",
+      "title#ru": "Поздняя Тан",
+      "title#zh": "后唐",
+      "title#en": "Later Tang",
+      "officialName": "唐",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "fiveDynastiesAndTenKingdoms"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "同光",
+          "startYear": 923,
+          "endYear": 926
+        },
+        {
+          "title": "天成",
+          "startYear": 926,
+          "endYear": 930
+        },
+        {
+          "title": "长兴",
+          "startYear": 930,
+          "endYear": 934
+        },
+        {
+          "title": "应顺",
+          "startYear": 934,
+          "endYear": 934
+        },
+        {
+          "title": "清泰",
+          "startYear": 934,
+          "endYear": 936
+        }
+      ]
+    },
+    {
+      "title": "后晋",
+      "startYear": 936,
+      "endYear": 947,
+      "title#ko": "후진",
+      "title#mn": "Хожуу Жинь",
+      "title#th": "ราชวงศ์จิ้นยุคหลัง",
+      "title#vi": "Hậu Tấn",
+      "title#ja": "後晋",
+      "title#ru": "Поздняя Цзинь",
+      "title#zh": "后晋",
+      "title#en": "Later Jin",
+      "officialName": "晋",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "fiveDynastiesAndTenKingdoms"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "天福",
+          "startYear": 936,
+          "endYear": 944
+        },
+        {
+          "title": "开运",
+          "startYear": 944,
+          "endYear": 947
+        }
+      ]
+    },
+    {
+      "title": "后汉",
+      "startYear": 947,
+      "endYear": 951,
+      "title#ko": "후한",
+      "title#mn": "Хожуу Хань",
+      "title#th": "ราชวงศ์ฮั่นยุคหลัง",
+      "title#vi": "Hậu Hán",
+      "title#ja": "後漢",
+      "title#ru": "Поздняя Хань",
+      "title#zh": "后汉",
+      "title#en": "Later Han",
+      "officialName": "汉",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "fiveDynastiesAndTenKingdoms"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "天福",
+          "startYear": 947,
+          "endYear": 947
+        },
+        {
+          "title": "乾祐",
+          "startYear": 948,
+          "endYear": 951
+        }
+      ]
+    },
+    {
+      "title": "后周",
+      "startYear": 951,
+      "endYear": 960,
+      "title#ko": "후주",
+      "title#mn": "Хожуу Жоу",
+      "title#th": "ราชวงศ์โจวยุคหลัง",
+      "title#vi": "Hậu Chu",
+      "title#ja": "後周",
+      "title#ru": "Поздняя Чжоу",
+      "title#zh": "后周",
+      "title#en": "Later Zhou",
+      "officialName": "周",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "fiveDynastiesAndTenKingdoms"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "广顺",
+          "startYear": 951,
+          "endYear": 953
+        },
+        {
+          "title": "显德",
+          "startYear": 954,
+          "endYear": 960
+        }
+      ]
+    },
+    {
+      "title": "杨吴",
+      "startYear": 902,
+      "endYear": 937,
+      "title#ko": "양오",
+      "title#mn": "Ян У",
+      "title#th": "อู๋ใต้",
+      "title#vi": "Dương Ngô",
+      "title#ja": "楊呉",
+      "title#ru": "Ян У",
+      "title#zh": "杨吴",
+      "title#en": "Yang Wu",
+      "officialName": "吴",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "fiveDynastiesAndTenKingdoms"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "天祐",
+          "startYear": 907,
+          "endYear": 919
+        },
+        {
+          "title": "武义",
+          "startYear": 919,
+          "endYear": 921
+        },
+        {
+          "title": "顺义",
+          "startYear": 921,
+          "endYear": 927
+        },
+        {
+          "title": "乾贞",
+          "startYear": 927,
+          "endYear": 929
+        },
+        {
+          "title": "大和",
+          "startYear": 929,
+          "endYear": 935
+        },
+        {
+          "title": "天祚",
+          "startYear": 935,
+          "endYear": 937
+        }
+      ]
+    },
+    {
+      "title": "南唐",
+      "startYear": 937,
+      "endYear": 975,
+      "title#ko": "남당",
+      "title#mn": "Өмнөд Тан",
+      "title#th": "ถังใต้",
+      "title#vi": "Nam Đường",
+      "title#ja": "南唐",
+      "title#ru": "Южная Тан",
+      "title#zh": "南唐",
+      "title#en": "Southern Tang",
+      "officialName": "唐",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "fiveDynastiesAndTenKingdoms"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "昇元",
+          "startYear": 937,
+          "endYear": 943
+        },
+        {
+          "title": "保大",
+          "startYear": 943,
+          "endYear": 957
+        },
+        {
+          "title": "中兴",
+          "startYear": 958,
+          "endYear": 958
+        },
+        {
+          "title": "交泰",
+          "startYear": 958,
+          "endYear": 958
+        }
+      ]
+    },
+    {
+      "title": "前蜀",
+      "startYear": 907,
+      "endYear": 925,
+      "title#ko": "전촉",
+      "title#mn": "Түрүү Шу",
+      "title#th": "เฉียนสู่",
+      "title#vi": "Tiền Thục",
+      "title#ja": "前蜀",
+      "title#ru": "Ранняя Шу",
+      "title#zh": "前蜀",
+      "title#en": "Former Shu",
+      "officialName": "蜀",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "fiveDynastiesAndTenKingdoms"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "武成",
+          "startYear": 908,
+          "endYear": 910
+        },
+        {
+          "title": "永平",
+          "startYear": 911,
+          "endYear": 915
+        },
+        {
+          "title": "通正",
+          "startYear": 916,
+          "endYear": 916
+        },
+        {
+          "title": "天汉",
+          "startYear": 917,
+          "endYear": 917
+        },
+        {
+          "title": "光天",
+          "startYear": 918,
+          "endYear": 918
+        },
+        {
+          "title": "乾德",
+          "startYear": 919,
+          "endYear": 924
+        },
+        {
+          "title": "咸康",
+          "startYear": 925,
+          "endYear": 925
+        }
+      ]
+    },
+    {
+      "title": "后蜀",
+      "startYear": 934,
+      "endYear": 965,
+      "title#ko": "후촉",
+      "title#mn": "Хожуу Шу",
+      "title#th": "โฮ่วสู่",
+      "title#vi": "Hậu Thục",
+      "title#ja": "後蜀",
+      "title#ru": "Поздняя Шу",
+      "title#zh": "后蜀",
+      "title#en": "Later Shu",
+      "officialName": "蜀",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "fiveDynastiesAndTenKingdoms"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "明德",
+          "startYear": 934,
+          "endYear": 938
+        },
+        {
+          "title": "广政",
+          "startYear": 938,
+          "endYear": 965
+        }
+      ]
+    },
+    {
+      "title": "吴越",
+      "startYear": 907,
+      "endYear": 978,
+      "title#ko": "오월",
+      "title#mn": "Уюэ",
+      "title#th": "อู๋เยฺว่",
+      "title#vi": "Ngô Việt",
+      "title#ja": "呉越",
+      "title#ru": "У Юэ",
+      "title#zh": "吴越",
+      "title#en": "Wuyue",
+      "officialName": "吴越",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "fiveDynastiesAndTenKingdoms"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "天宝",
+          "startYear": 908,
+          "endYear": 912
+        },
+        {
+          "title": "宝大",
+          "startYear": 924,
+          "endYear": 925
+        },
+        {
+          "title": "宝正",
+          "startYear": 926,
+          "endYear": 931
+        }
+      ]
+    },
+    {
+      "title": "闽",
+      "startYear": 909,
+      "endYear": 945,
+      "title#ko": "민",
+      "title#mn": "Минь улс",
+      "title#th": "หมิ่น",
+      "title#vi": "Mân",
+      "title#ja": "閩",
+      "title#ru": "Минь",
+      "title#zh": "闽",
+      "title#en": "Min",
+      "officialName": "闽",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "fiveDynastiesAndTenKingdoms"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "龙启",
+          "startYear": 933,
+          "endYear": 934
+        },
+        {
+          "title": "永和",
+          "startYear": 935,
+          "endYear": 935
+        },
+        {
+          "title": "通文",
+          "startYear": 936,
+          "endYear": 939
+        },
+        {
+          "title": "永隆",
+          "startYear": 939,
+          "endYear": 944
+        },
+        {
+          "title": "天德",
+          "startYear": 943,
+          "endYear": 945
+        }
+      ]
+    },
+    {
+      "title": "马楚",
+      "startYear": 907,
+      "endYear": 951,
+      "title#ko": "마초",
+      "title#mn": "Ма Чу",
+      "title#th": "ฉู่ใต้",
+      "title#vi": "Mã Sở",
+      "title#ja": "馬楚",
+      "title#ru": "Ма Чу",
+      "title#zh": "马楚",
+      "title#en": "Ma Chu",
+      "officialName": "楚",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "fiveDynastiesAndTenKingdoms"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "保大",
+          "startYear": 950,
+          "endYear": 951
+        }
+      ]
+    },
+    {
+      "title": "南汉",
+      "startYear": 917,
+      "endYear": 971,
+      "title#ko": "남한",
+      "title#mn": "Өмнөд Хань",
+      "title#th": "ฮั่นใต้",
+      "title#vi": "Nam Hán",
+      "title#ja": "南漢",
+      "title#ru": "Южная Хань",
+      "title#zh": "南汉",
+      "title#en": "Southern Han",
+      "officialName": "汉",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "fiveDynastiesAndTenKingdoms"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "乾亨",
+          "startYear": 917,
+          "endYear": 925
+        },
+        {
+          "title": "白龙",
+          "startYear": 925,
+          "endYear": 928
+        },
+        {
+          "title": "大有",
+          "startYear": 928,
+          "endYear": 942
+        },
+        {
+          "title": "光天",
+          "startYear": 942,
+          "endYear": 943
+        },
+        {
+          "title": "应乾",
+          "startYear": 943,
+          "endYear": 943
+        },
+        {
+          "title": "乾和",
+          "startYear": 943,
+          "endYear": 958
+        },
+        {
+          "title": "大宝",
+          "startYear": 958,
+          "endYear": 971
+        }
+      ]
+    },
+    {
+      "title": "荆南",
+      "startYear": 924,
+      "endYear": 963,
+      "title#ko": "형남",
+      "title#mn": "Жиннан",
+      "title#th": "จิงหนาน",
+      "title#vi": "Kinh Nam",
+      "title#ja": "荊南",
+      "title#ru": "Цзиннань",
+      "title#zh": "荆南",
+      "title#en": "Jingnan",
+      "officialName": "南平",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "fiveDynastiesAndTenKingdoms"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "乾贞",
+          "startYear": 928,
+          "endYear": 929
+        }
+      ]
+    },
+    {
+      "title": "北汉",
+      "startYear": 951,
+      "endYear": 979,
+      "title#ko": "북한",
+      "title#mn": "Умард Хань",
+      "title#th": "ฮั่นเหนือ",
+      "title#vi": "Bắc Hán",
+      "title#ja": "北漢",
+      "title#ru": "Северная Хань",
+      "title#zh": "北汉",
+      "title#en": "Northern Han",
+      "officialName": "汉",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "fiveDynastiesAndTenKingdoms"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "天会",
+          "startYear": 957,
+          "endYear": 973
+        },
+        {
+          "title": "广运",
+          "startYear": 974,
+          "endYear": 979
+        }
+      ]
+    },
+    {
+      "title": "辽",
+      "startYear": 916,
+      "endYear": 1125,
+      "title#ko": "요나라",
+      "title#mn": "Хятан улс",
+      "title#th": "ราชวงศ์เหลียว",
+      "title#vi": "Nhà Liêu",
+      "title#ja": "遼",
+      "title#ru": "Ляо",
+      "title#zh": "辽",
+      "title#en": "Liao",
+      "officialName": "辽",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "fiveDynastiesAndTenKingdoms"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "songAndContemporaries"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "神册",
+          "startYear": 916,
+          "endYear": 921
+        },
+        {
+          "title": "天赞",
+          "startYear": 922,
+          "endYear": 925
+        },
+        {
+          "title": "天显",
+          "startYear": 926,
+          "endYear": 937
+        },
+        {
+          "title": "会同",
+          "startYear": 938,
+          "endYear": 946
+        },
+        {
+          "title": "大同",
+          "startYear": 947,
+          "endYear": 947
+        },
+        {
+          "title": "天禄",
+          "startYear": 947,
+          "endYear": 950
+        },
+        {
+          "title": "应历",
+          "startYear": 951,
+          "endYear": 968
+        },
+        {
+          "title": "保宁",
+          "startYear": 969,
+          "endYear": 978
+        },
+        {
+          "title": "乾亨",
+          "startYear": 979,
+          "endYear": 982
+        },
+        {
+          "title": "统和",
+          "startYear": 983,
+          "endYear": 1011
+        },
+        {
+          "title": "开泰",
+          "startYear": 1012,
+          "endYear": 1021
+        },
+        {
+          "title": "太平",
+          "startYear": 1021,
+          "endYear": 1030
+        },
+        {
+          "title": "景福",
+          "startYear": 1031,
+          "endYear": 1032
+        },
+        {
+          "title": "重熙",
+          "startYear": 1032,
+          "endYear": 1055
+        },
+        {
+          "title": "清宁",
+          "startYear": 1055,
+          "endYear": 1064
+        },
+        {
+          "title": "咸雍",
+          "startYear": 1065,
+          "endYear": 1074
+        },
+        {
+          "title": "大康",
+          "startYear": 1075,
+          "endYear": 1084
+        },
+        {
+          "title": "大安",
+          "startYear": 1085,
+          "endYear": 1094
+        },
+        {
+          "title": "寿昌",
+          "startYear": 1095,
+          "endYear": 1101
+        },
+        {
+          "title": "乾统",
+          "startYear": 1101,
+          "endYear": 1110
+        },
+        {
+          "title": "天庆",
+          "startYear": 1111,
+          "endYear": 1120
+        },
+        {
+          "title": "保大",
+          "startYear": 1121,
+          "endYear": 1125
+        }
+      ]
+    },
+    {
+      "title": "西辽",
+      "startYear": 1124,
+      "endYear": 1218,
+      "title#ko": "서요",
+      "title#mn": "Баруун Ляо",
+      "title#th": "ราชวงศ์เหลียวตะวันตก",
+      "title#vi": "Tây Liêu",
+      "title#ja": "西遼",
+      "title#ru": "Западное Ляо",
+      "title#zh": "西辽",
+      "title#en": "Western Liao",
+      "officialName": "辽",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "songAndContemporaries"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "延庆",
+          "startYear": 1124,
+          "endYear": 1133
+        },
+        {
+          "title": "康国",
+          "startYear": 1134,
+          "endYear": 1143
+        },
+        {
+          "title": "咸清",
+          "startYear": 1144,
+          "endYear": 1150
+        },
+        {
+          "title": "绍兴",
+          "startYear": 1151,
+          "endYear": 1163
+        },
+        {
+          "title": "崇福",
+          "startYear": 1164,
+          "endYear": 1177
+        },
+        {
+          "title": "天禧",
+          "startYear": 1178,
+          "endYear": 1211
+        }
+      ]
+    },
+    {
+      "title": "高丽",
+      "startYear": 918,
+      "endYear": 1392,
+      "title#zh": "高丽",
+      "title#en": "Goryeo",
+      "title#ko": "고려",
+      "officialName": "高丽",
+      "period": [
+        {
+          "scope": "korea",
+          "key": "goryeo"
+        }
+      ]
+    },
+    {
+      "title": "大理",
+      "startYear": 937,
+      "endYear": 1253,
+      "title#mn": "Дали улс",
+      "title#ru": "Дали",
+      "title#ko": "대리국",
+      "title#vi": "Đại Lý",
+      "title#th": "อาณาจักรต้าหลี่",
+      "title#zh": "大理",
+      "title#en": "Dali",
+      "officialName": "大理",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "fiveDynastiesAndTenKingdoms"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "songAndContemporaries"
+        }
+      ]
+    },
+    {
+      "title": "吴朝",
+      "startYear": 939,
+      "endYear": 965,
+      "title#zh": "吴朝",
+      "title#en": "Ngo",
+      "title#vi": "Nhà Ngô",
+      "title#fr": "Nhà Ngô",
+      "officialName": "静海军",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "fiveDynastiesAndTenKingdoms"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "songAndContemporaries"
+        }
+      ]
+    },
+    {
+      "title": "丁朝",
+      "startYear": 968,
+      "endYear": 980,
+      "title#zh": "丁朝",
+      "title#en": "Dinh",
+      "title#vi": "Nhà Đinh",
+      "title#fr": "Nhà Đinh",
+      "officialName": "大瞿越",
+      "period": [
+        {
+          "scope": "vietnam",
+          "key": "independence"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "fiveDynastiesAndTenKingdoms"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "songAndContemporaries"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "太平",
+          "startYear": 970,
+          "endYear": 980
+        }
+      ]
+    },
+    {
+      "title": "前黎朝",
+      "startYear": 980,
+      "endYear": 1009,
+      "title#zh": "前黎朝",
+      "title#en": "Early Le",
+      "title#vi": "Nhà Tiền Lê",
+      "title#fr": "Nhà Tiền Lê",
+      "officialName": "大瞿越",
+      "period": [
+        {
+          "scope": "vietnam",
+          "key": "independence"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "songAndContemporaries"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "天福",
+          "startYear": 980,
+          "endYear": 988
+        },
+        {
+          "title": "兴统",
+          "startYear": 989,
+          "endYear": 993
+        },
+        {
+          "title": "应天",
+          "startYear": 994,
+          "endYear": 1007
+        },
+        {
+          "title": "景瑞",
+          "startYear": 1008,
+          "endYear": 1009
+        }
+      ]
+    },
+    {
+      "title": "北宋",
+      "startYear": 960,
+      "endYear": 1127,
+      "title#ko": "북송",
+      "title#mn": "Умард Сүн",
+      "title#th": "ราชวงศ์ซ่งเหนือ",
+      "title#vi": "Bắc Tống",
+      "title#ja": "北宋",
+      "title#ru": "Северная Сун",
+      "title#zh": "北宋",
+      "title#en": "Northern Song",
+      "officialName": "宋",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "songAndContemporaries"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "建隆",
+          "startYear": 960,
+          "endYear": 963
+        },
+        {
+          "title": "乾德",
+          "startYear": 963,
+          "endYear": 968
+        },
+        {
+          "title": "开宝",
+          "startYear": 968,
+          "endYear": 976
+        },
+        {
+          "title": "太平兴国",
+          "startYear": 976,
+          "endYear": 984
+        },
+        {
+          "title": "雍熙",
+          "startYear": 984,
+          "endYear": 988
+        },
+        {
+          "title": "端拱",
+          "startYear": 988,
+          "endYear": 990
+        },
+        {
+          "title": "淳化",
+          "startYear": 990,
+          "endYear": 995
+        },
+        {
+          "title": "至道",
+          "startYear": 995,
+          "endYear": 997
+        },
+        {
+          "title": "咸平",
+          "startYear": 998,
+          "endYear": 1003
+        },
+        {
+          "title": "景德",
+          "startYear": 1004,
+          "endYear": 1007
+        },
+        {
+          "title": "大中祥符",
+          "startYear": 1008,
+          "endYear": 1016
+        },
+        {
+          "title": "天禧",
+          "startYear": 1017,
+          "endYear": 1021
+        },
+        {
+          "title": "乾兴",
+          "startYear": 1022,
+          "endYear": 1022
+        },
+        {
+          "title": "天圣",
+          "startYear": 1023,
+          "endYear": 1032
+        },
+        {
+          "title": "明道",
+          "startYear": 1032,
+          "endYear": 1033
+        },
+        {
+          "title": "景祐",
+          "startYear": 1034,
+          "endYear": 1038
+        },
+        {
+          "title": "宝元",
+          "startYear": 1038,
+          "endYear": 1040
+        },
+        {
+          "title": "康定",
+          "startYear": 1040,
+          "endYear": 1041
+        },
+        {
+          "title": "庆历",
+          "startYear": 1041,
+          "endYear": 1048
+        },
+        {
+          "title": "皇祐",
+          "startYear": 1049,
+          "endYear": 1054
+        },
+        {
+          "title": "至和",
+          "startYear": 1054,
+          "endYear": 1056
+        },
+        {
+          "title": "嘉祐",
+          "startYear": 1056,
+          "endYear": 1063
+        },
+        {
+          "title": "治平",
+          "startYear": 1064,
+          "endYear": 1067
+        },
+        {
+          "title": "熙宁",
+          "startYear": 1068,
+          "endYear": 1077
+        },
+        {
+          "title": "元丰",
+          "startYear": 1078,
+          "endYear": 1085
+        },
+        {
+          "title": "元祐",
+          "startYear": 1086,
+          "endYear": 1094
+        },
+        {
+          "title": "绍圣",
+          "startYear": 1094,
+          "endYear": 1098
+        },
+        {
+          "title": "元符",
+          "startYear": 1098,
+          "endYear": 1100
+        },
+        {
+          "title": "建中靖国",
+          "startYear": 1101,
+          "endYear": 1101
+        },
+        {
+          "title": "崇宁",
+          "startYear": 1102,
+          "endYear": 1106
+        },
+        {
+          "title": "大观",
+          "startYear": 1107,
+          "endYear": 1110
+        },
+        {
+          "title": "政和",
+          "startYear": 1111,
+          "endYear": 1118
+        },
+        {
+          "title": "重和",
+          "startYear": 1118,
+          "endYear": 1119
+        },
+        {
+          "title": "宣和",
+          "startYear": 1119,
+          "endYear": 1125
+        },
+        {
+          "title": "靖康",
+          "startYear": 1126,
+          "endYear": 1127
+        }
+      ]
+    },
+    {
+      "title": "南宋",
+      "startYear": 1127,
+      "endYear": 1279,
+      "title#ko": "남송",
+      "title#mn": "Өмнөд Сүн",
+      "title#th": "ราชวงศ์ซ่งใต้",
+      "title#vi": "Nam Tống",
+      "title#ja": "南宋",
+      "title#ru": "Южная Сун",
+      "title#zh": "南宋",
+      "title#en": "Southern Song",
+      "officialName": "宋",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "songAndContemporaries"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "建炎",
+          "startYear": 1127,
+          "endYear": 1130
+        },
+        {
+          "title": "绍兴",
+          "startYear": 1131,
+          "endYear": 1162
+        },
+        {
+          "title": "隆兴",
+          "startYear": 1163,
+          "endYear": 1164
+        },
+        {
+          "title": "乾道",
+          "startYear": 1165,
+          "endYear": 1173
+        },
+        {
+          "title": "淳熙",
+          "startYear": 1174,
+          "endYear": 1189
+        },
+        {
+          "title": "绍熙",
+          "startYear": 1190,
+          "endYear": 1194
+        },
+        {
+          "title": "庆元",
+          "startYear": 1195,
+          "endYear": 1200
+        },
+        {
+          "title": "嘉泰",
+          "startYear": 1201,
+          "endYear": 1204
+        },
+        {
+          "title": "开禧",
+          "startYear": 1205,
+          "endYear": 1207
+        },
+        {
+          "title": "嘉定",
+          "startYear": 1208,
+          "endYear": 1224
+        },
+        {
+          "title": "宝庆",
+          "startYear": 1225,
+          "endYear": 1227
+        },
+        {
+          "title": "绍定",
+          "startYear": 1228,
+          "endYear": 1233
+        },
+        {
+          "title": "端平",
+          "startYear": 1234,
+          "endYear": 1236
+        },
+        {
+          "title": "嘉熙",
+          "startYear": 1237,
+          "endYear": 1240
+        },
+        {
+          "title": "淳祐",
+          "startYear": 1241,
+          "endYear": 1252
+        },
+        {
+          "title": "宝祐",
+          "startYear": 1253,
+          "endYear": 1258
+        },
+        {
+          "title": "开庆",
+          "startYear": 1259,
+          "endYear": 1259
+        },
+        {
+          "title": "景定",
+          "startYear": 1260,
+          "endYear": 1264
+        },
+        {
+          "title": "咸淳",
+          "startYear": 1265,
+          "endYear": 1274
+        },
+        {
+          "title": "德祐",
+          "startYear": 1275,
+          "endYear": 1276
+        },
+        {
+          "title": "景炎",
+          "startYear": 1276,
+          "endYear": 1278
+        },
+        {
+          "title": "祥兴",
+          "startYear": 1278,
+          "endYear": 1279
+        }
+      ]
+    },
+    {
+      "title": "李朝",
+      "startYear": 1009,
+      "endYear": 1225,
+      "title#zh": "李朝",
+      "title#en": "Ly",
+      "title#vi": "Nhà Lý",
+      "title#fr": "Nhà Lý",
+      "officialName": "大越",
+      "period": [
+        {
+          "scope": "vietnam",
+          "key": "independence"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "songAndContemporaries"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "顺天",
+          "startYear": 1010,
+          "endYear": 1028
+        },
+        {
+          "title": "天成",
+          "startYear": 1028,
+          "endYear": 1034
+        },
+        {
+          "title": "通瑞",
+          "startYear": 1034,
+          "endYear": 1039
+        },
+        {
+          "title": "乾符有道",
+          "startYear": 1039,
+          "endYear": 1042
+        },
+        {
+          "title": "明道",
+          "startYear": 1042,
+          "endYear": 1044
+        },
+        {
+          "title": "天感圣武",
+          "startYear": 1044,
+          "endYear": 1049
+        },
+        {
+          "title": "崇兴大宝",
+          "startYear": 1049,
+          "endYear": 1054
+        },
+        {
+          "title": "龙瑞太平",
+          "startYear": 1054,
+          "endYear": 1058
+        },
+        {
+          "title": "彰圣嘉庆",
+          "startYear": 1059,
+          "endYear": 1066
+        },
+        {
+          "title": "龙章天嗣",
+          "startYear": 1066,
+          "endYear": 1068
+        },
+        {
+          "title": "天贶宝象",
+          "startYear": 1068,
+          "endYear": 1069
+        },
+        {
+          "title": "神武",
+          "startYear": 1069,
+          "endYear": 1072
+        },
+        {
+          "title": "太宁",
+          "startYear": 1072,
+          "endYear": 1076
+        },
+        {
+          "title": "英武昭胜",
+          "startYear": 1076,
+          "endYear": 1085
+        },
+        {
+          "title": "广祐",
+          "startYear": 1085,
+          "endYear": 1092
+        },
+        {
+          "title": "会丰",
+          "startYear": 1092,
+          "endYear": 1100
+        },
+        {
+          "title": "龙符元化",
+          "startYear": 1101,
+          "endYear": 1109
+        },
+        {
+          "title": "会祥大庆",
+          "startYear": 1110,
+          "endYear": 1119
+        },
+        {
+          "title": "天符睿武",
+          "startYear": 1120,
+          "endYear": 1126
+        },
+        {
+          "title": "天符庆寿",
+          "startYear": 1127,
+          "endYear": 1127
+        },
+        {
+          "title": "天顺",
+          "startYear": 1128,
+          "endYear": 1132
+        },
+        {
+          "title": "天彰宝嗣",
+          "startYear": 1133,
+          "endYear": 1138
+        },
+        {
+          "title": "绍明",
+          "startYear": 1138,
+          "endYear": 1140
+        },
+        {
+          "title": "大定",
+          "startYear": 1140,
+          "endYear": 1162
+        },
+        {
+          "title": "政隆宝应",
+          "startYear": 1163,
+          "endYear": 1174
+        },
+        {
+          "title": "天感至宝",
+          "startYear": 1174,
+          "endYear": 1175
+        },
+        {
+          "title": "贞符",
+          "startYear": 1176,
+          "endYear": 1186
+        },
+        {
+          "title": "天资嘉瑞",
+          "startYear": 1186,
+          "endYear": 1202
+        },
+        {
+          "title": "天嘉宝祐",
+          "startYear": 1202,
+          "endYear": 1205
+        },
+        {
+          "title": "治平龙应",
+          "startYear": 1205,
+          "endYear": 1210
+        },
+        {
+          "title": "建嘉",
+          "startYear": 1211,
+          "endYear": 1224
+        },
+        {
+          "title": "乾宁",
+          "startYear": 1214,
+          "endYear": 1216
+        },
+        {
+          "title": "天彰有道",
+          "startYear": 1224,
+          "endYear": 1225
+        }
+      ]
+    },
+    {
+      "title": "西夏",
+      "startYear": 1038,
+      "endYear": 1227,
+      "title#ko": "서하",
+      "title#mn": "Тангуд улс",
+      "title#th": "ราชวงศ์เซี่ยตะวันตก",
+      "title#vi": "Tây Hạ",
+      "title#ja": "西夏",
+      "title#ru": "Западная Ся",
+      "title#zh": "西夏",
+      "title#en": "Western Xia",
+      "officialName": "夏",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "songAndContemporaries"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "显道",
+          "startYear": 1032,
+          "endYear": 1034
+        },
+        {
+          "title": "开运",
+          "startYear": 1034,
+          "endYear": 1036
+        },
+        {
+          "title": "广运",
+          "startYear": 1036,
+          "endYear": 1038
+        },
+        {
+          "title": "大庆",
+          "startYear": 1038,
+          "endYear": 1038
+        },
+        {
+          "title": "天授礼法延祚",
+          "startYear": 1038,
+          "endYear": 1048
+        },
+        {
+          "title": "延嗣宁国",
+          "startYear": 1049,
+          "endYear": 1049
+        },
+        {
+          "title": "天祐垂圣",
+          "startYear": 1050,
+          "endYear": 1052
+        },
+        {
+          "title": "福圣承道",
+          "startYear": 1053,
+          "endYear": 1056
+        },
+        {
+          "title": "奲都",
+          "startYear": 1057,
+          "endYear": 1062
+        },
+        {
+          "title": "拱化",
+          "startYear": 1063,
+          "endYear": 1067
+        },
+        {
+          "title": "乾道",
+          "startYear": 1068,
+          "endYear": 1070
+        },
+        {
+          "title": "天赐礼盛国庆",
+          "startYear": 1071,
+          "endYear": 1075
+        },
+        {
+          "title": "大安",
+          "startYear": 1076,
+          "endYear": 1085
+        },
+        {
+          "title": "天安礼定",
+          "startYear": 1086,
+          "endYear": 1086
+        },
+        {
+          "title": "天仪治平",
+          "startYear": 1086,
+          "endYear": 1089
+        },
+        {
+          "title": "天祐民安",
+          "startYear": 1090,
+          "endYear": 1097
+        },
+        {
+          "title": "永安",
+          "startYear": 1098,
+          "endYear": 1100
+        },
+        {
+          "title": "贞观",
+          "startYear": 1101,
+          "endYear": 1113
+        },
+        {
+          "title": "雍宁",
+          "startYear": 1114,
+          "endYear": 1118
+        },
+        {
+          "title": "元德",
+          "startYear": 1119,
+          "endYear": 1127
+        },
+        {
+          "title": "正德",
+          "startYear": 1127,
+          "endYear": 1134
+        },
+        {
+          "title": "大德",
+          "startYear": 1135,
+          "endYear": 1139
+        },
+        {
+          "title": "大庆",
+          "startYear": 1140,
+          "endYear": 1143
+        },
+        {
+          "title": "人庆",
+          "startYear": 1144,
+          "endYear": 1148
+        },
+        {
+          "title": "天盛",
+          "startYear": 1149,
+          "endYear": 1169
+        },
+        {
+          "title": "乾祐",
+          "startYear": 1170,
+          "endYear": 1193
+        },
+        {
+          "title": "天庆",
+          "startYear": 1194,
+          "endYear": 1205
+        },
+        {
+          "title": "皇建",
+          "startYear": 1210,
+          "endYear": 1211
+        },
+        {
+          "title": "光定",
+          "startYear": 1211,
+          "endYear": 1222
+        },
+        {
+          "title": "乾定",
+          "startYear": 1223,
+          "endYear": 1226
+        },
+        {
+          "title": "宝义",
+          "startYear": 1226,
+          "endYear": 1227
+        }
+      ]
+    },
+    {
+      "title": "金",
+      "startYear": 1115,
+      "endYear": 1234,
+      "title#ko": "금나라",
+      "title#mn": "Алтан улс",
+      "title#th": "ราชวงศ์จิน",
+      "title#vi": "Nhà Kim",
+      "title#ja": "金",
+      "title#ru": "Цзинь",
+      "title#zh": "金",
+      "title#en": "Jin",
+      "officialName": "金",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "songAndContemporaries"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "收国",
+          "startYear": 1115,
+          "endYear": 1118
+        },
+        {
+          "title": "天辅",
+          "startYear": 1117,
+          "endYear": 1123
+        },
+        {
+          "title": "天会",
+          "startYear": 1123,
+          "endYear": 1137
+        },
+        {
+          "title": "天眷",
+          "startYear": 1138,
+          "endYear": 1140
+        },
+        {
+          "title": "皇统",
+          "startYear": 1141,
+          "endYear": 1149
+        },
+        {
+          "title": "天德",
+          "startYear": 1149,
+          "endYear": 1153
+        },
+        {
+          "title": "贞元",
+          "startYear": 1153,
+          "endYear": 1156
+        },
+        {
+          "title": "正隆",
+          "startYear": 1156,
+          "endYear": 1161
+        },
+        {
+          "title": "大定",
+          "startYear": 1161,
+          "endYear": 1189
+        },
+        {
+          "title": "明昌",
+          "startYear": 1190,
+          "endYear": 1196
+        },
+        {
+          "title": "承安",
+          "startYear": 1196,
+          "endYear": 1200
+        },
+        {
+          "title": "泰和",
+          "startYear": 1201,
+          "endYear": 1208
+        },
+        {
+          "title": "大安",
+          "startYear": 1209,
+          "endYear": 1211
+        },
+        {
+          "title": "崇庆",
+          "startYear": 1212,
+          "endYear": 1213
+        },
+        {
+          "title": "至宁",
+          "startYear": 1213,
+          "endYear": 1213
+        },
+        {
+          "title": "贞祐",
+          "startYear": 1213,
+          "endYear": 1217
+        },
+        {
+          "title": "兴定",
+          "startYear": 1217,
+          "endYear": 1222
+        },
+        {
+          "title": "元光",
+          "startYear": 1222,
+          "endYear": 1223
+        },
+        {
+          "title": "正大",
+          "startYear": 1224,
+          "endYear": 1232
+        },
+        {
+          "title": "开兴",
+          "startYear": 1232,
+          "endYear": 1232
+        },
+        {
+          "title": "天兴",
+          "startYear": 1232,
+          "endYear": 1234
+        }
+      ]
+    },
+    {
+      "title": "陈朝",
+      "startYear": 1225,
+      "endYear": 1400,
+      "title#zh": "陈朝",
+      "title#en": "Tran",
+      "title#vi": "Nhà Trần",
+      "title#fr": "Nhà Trần",
+      "officialName": "大越",
+      "period": [
+        {
+          "scope": "vietnam",
+          "key": "independence"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "songAndContemporaries"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "yuan"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "ming"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "建中",
+          "startYear": 1225,
+          "endYear": 1232
+        },
+        {
+          "title": "天应政平",
+          "startYear": 1232,
+          "endYear": 1251
+        },
+        {
+          "title": "元丰",
+          "startYear": 1251,
+          "endYear": 1258
+        },
+        {
+          "title": "绍隆",
+          "startYear": 1258,
+          "endYear": 1272
+        },
+        {
+          "title": "宝符",
+          "startYear": 1273,
+          "endYear": 1278
+        },
+        {
+          "title": "绍宝",
+          "startYear": 1279,
+          "endYear": 1285
+        },
+        {
+          "title": "重兴",
+          "startYear": 1285,
+          "endYear": 1293
+        },
+        {
+          "title": "兴隆",
+          "startYear": 1293,
+          "endYear": 1314
+        },
+        {
+          "title": "大庆",
+          "startYear": 1314,
+          "endYear": 1323
+        },
+        {
+          "title": "开泰",
+          "startYear": 1324,
+          "endYear": 1329
+        },
+        {
+          "title": "开祐",
+          "startYear": 1329,
+          "endYear": 1341
+        },
+        {
+          "title": "绍丰",
+          "startYear": 1341,
+          "endYear": 1357
+        },
+        {
+          "title": "大治",
+          "startYear": 1358,
+          "endYear": 1369
+        },
+        {
+          "title": "大定",
+          "startYear": 1369,
+          "endYear": 1370
+        },
+        {
+          "title": "绍庆",
+          "startYear": 1370,
+          "endYear": 1372
+        },
+        {
+          "title": "隆庆",
+          "startYear": 1373,
+          "endYear": 1377
+        },
+        {
+          "title": "昌符",
+          "startYear": 1377,
+          "endYear": 1388
+        },
+        {
+          "title": "光泰",
+          "startYear": 1388,
+          "endYear": 1398
+        },
+        {
+          "title": "建新",
+          "startYear": 1398,
+          "endYear": 1400
+        }
+      ]
+    },
+    {
+      "title": "元",
+      "startYear": 1271,
+      "endYear": 1368,
+      "title#ko": "원나라",
+      "title#mn": "Их Юань улс",
+      "title#th": "ราชวงศ์หยวน",
+      "title#vi": "Nhà Nguyên",
+      "title#ja": "元",
+      "title#ru": "Юань",
+      "title#zh": "元",
+      "title#en": "Yuan",
+      "title#fa": "دودمان یوآن",
+      "officialName": "大元",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "yuan"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "中统",
+          "startYear": 1260,
+          "endYear": 1264
+        },
+        {
+          "title": "至元",
+          "startYear": 1264,
+          "endYear": 1294
+        },
+        {
+          "title": "元贞",
+          "startYear": 1295,
+          "endYear": 1297
+        },
+        {
+          "title": "大德",
+          "startYear": 1297,
+          "endYear": 1307
+        },
+        {
+          "title": "至大",
+          "startYear": 1308,
+          "endYear": 1311
+        },
+        {
+          "title": "皇庆",
+          "startYear": 1312,
+          "endYear": 1313
+        },
+        {
+          "title": "延祐",
+          "startYear": 1314,
+          "endYear": 1320
+        },
+        {
+          "title": "至治",
+          "startYear": 1321,
+          "endYear": 1323
+        },
+        {
+          "title": "泰定",
+          "startYear": 1324,
+          "endYear": 1328
+        },
+        {
+          "title": "致和",
+          "startYear": 1328,
+          "endYear": 1328
+        },
+        {
+          "title": "天顺",
+          "startYear": 1328,
+          "endYear": 1328
+        },
+        {
+          "title": "天历",
+          "startYear": 1328,
+          "endYear": 1330
+        },
+        {
+          "title": "至顺",
+          "startYear": 1330,
+          "endYear": 1333
+        },
+        {
+          "title": "元统",
+          "startYear": 1333,
+          "endYear": 1335
+        },
+        {
+          "title": "至元",
+          "startYear": 1335,
+          "endYear": 1340
+        },
+        {
+          "title": "至正",
+          "startYear": 1341,
+          "endYear": 1370
+        }
+      ],
+      "officialName#en": "Dai Ön Yeke Mongγol Ulus",
+      "officialName#mn": "Дай Өн Их Монгол Улс"
+    },
+    {
+      "title": "金帐汗国",
+      "startYear": 1242,
+      "endYear": 1502,
+      "title#zh": "金帐汗国",
+      "title#en": "Golden Horde",
+      "title#mn": "Алтан Орд",
+      "title#fa": "اردوی زرین",
+      "officialName#fa": "اُلوسِ جوجی",
+      "officialName#en": "Jochi Ulus",
+      "officialName": "术赤兀鲁思",
+      "officialName#mn": "Зүчийн улс",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "yuan"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "ming"
+        }
+      ]
+    },
+    {
+      "title": "察合台汗国",
+      "startYear": 1225,
+      "endYear": 1347,
+      "title#zh": "察合台汗国",
+      "title#en": "Chagatai Khanate",
+      "title#mn": "Цагаадайн ханлиг",
+      "title#fa": "خانات جغتای",
+      "officialName#fa": "اُلوسِ جغتای",
+      "officialName#en": "Chagatai Ulus",
+      "officialName": "察合台兀鲁思",
+      "officialName#mn": "Цагадайн улс",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "yuan"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "ming"
+        }
+      ]
+    },
+    {
+      "title": "伊利汗国",
+      "startYear": 1256,
+      "endYear": 1335,
+      "title#zh": "伊利汗国",
+      "title#en": "Ilkhanate",
+      "title#mn": "Ил хаант улс",
+      "title#fa": "ایلخانان",
+      "officialName#fa": "اُلوسِ هولاکو",
+      "officialName#en": "Hülegü Ulus",
+      "officialName": "旭烈兀兀鲁思",
+      "officialName#mn": "Хүлэгүгийн улс",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "yuan"
+        }
+      ]
+    },
+    {
+      "title": "韩宋",
+      "startYear": 1355,
+      "endYear": 1366,
+      "title#zh": "韩宋",
+      "title#en": "Han Song",
+      "officialName": "宋",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "yuan"
+        }
+      ]
+    },
+    {
+      "title": "北元",
+      "startYear": 1368,
+      "endYear": 1635,
+      "title#ko": "북원",
+      "title#mn": "Умард Юань",
+      "title#th": "ราชวงศ์หยวนเหนือ",
+      "title#vi": "Bắc Nguyên",
+      "title#ja": "北元",
+      "title#ru": "Северная Юань",
+      "title#zh": "北元",
+      "title#en": "Northern Yuan",
+      "officialName": "元",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "ming"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "qing"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "至正",
+          "startYear": 1341,
+          "endYear": 1370
+        },
+        {
+          "title": "宣光",
+          "startYear": 1371,
+          "endYear": 1378
+        },
+        {
+          "title": "天元",
+          "startYear": 1379,
+          "endYear": 1388
+        }
+      ]
+    },
+    {
+      "title": "明",
+      "startYear": 1368,
+      "endYear": 1644,
+      "title#ko": "명나라",
+      "title#mn": "Мин улс",
+      "title#th": "ราชวงศ์หมิง",
+      "title#vi": "Nhà Minh",
+      "title#ja": "明",
+      "title#ru": "Мин",
+      "title#zh": "明",
+      "title#en": "Ming",
+      "officialName": "大明",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "ming"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "洪武",
+          "startYear": 1368,
+          "endYear": 1398
+        },
+        {
+          "title": "建文",
+          "startYear": 1399,
+          "endYear": 1402
+        },
+        {
+          "title": "永乐",
+          "startYear": 1403,
+          "endYear": 1424
+        },
+        {
+          "title": "洪熙",
+          "startYear": 1425,
+          "endYear": 1425
+        },
+        {
+          "title": "宣德",
+          "startYear": 1426,
+          "endYear": 1435
+        },
+        {
+          "title": "正统",
+          "startYear": 1436,
+          "endYear": 1449
+        },
+        {
+          "title": "景泰",
+          "startYear": 1450,
+          "endYear": 1457
+        },
+        {
+          "title": "天顺",
+          "startYear": 1457,
+          "endYear": 1464
+        },
+        {
+          "title": "成化",
+          "startYear": 1465,
+          "endYear": 1487
+        },
+        {
+          "title": "弘治",
+          "startYear": 1488,
+          "endYear": 1505
+        },
+        {
+          "title": "正德",
+          "startYear": 1506,
+          "endYear": 1521
+        },
+        {
+          "title": "嘉靖",
+          "startYear": 1522,
+          "endYear": 1566
+        },
+        {
+          "title": "隆庆",
+          "startYear": 1567,
+          "endYear": 1572
+        },
+        {
+          "title": "万历",
+          "startYear": 1573,
+          "endYear": 1620
+        },
+        {
+          "title": "泰昌",
+          "startYear": 1620,
+          "endYear": 1620
+        },
+        {
+          "title": "天启",
+          "startYear": 1621,
+          "endYear": 1627
+        },
+        {
+          "title": "崇祯",
+          "startYear": 1628,
+          "endYear": 1644
+        }
+      ]
+    },
+    {
+      "title": "朝鲜",
+      "startYear": 1392,
+      "endYear": 1910,
+      "title#zh": "朝鲜",
+      "title#en": "Joseon",
+      "title#ko": "조선",
+      "officialName": "朝鲜",
+      "period": [
+        {
+          "scope": "korea",
+          "key": "joseon"
+        },
+        {
+          "scope": "korea",
+          "key": "koreanEmpire"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "ming"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "qing"
+        }
+      ]
+    },
+    {
+      "title": "胡朝",
+      "startYear": 1400,
+      "endYear": 1407,
+      "title#zh": "胡朝",
+      "title#en": "Ho",
+      "title#vi": "Nhà Hồ",
+      "title#fr": "Nhà Hồ",
+      "officialName": "大虞",
+      "period": [
+        {
+          "scope": "vietnam",
+          "key": "independence"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "ming"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "圣元",
+          "startYear": 1400,
+          "endYear": 1400
+        },
+        {
+          "title": "绍成",
+          "startYear": 1401,
+          "endYear": 1402
+        },
+        {
+          "title": "开大",
+          "startYear": 1403,
+          "endYear": 1407
+        }
+      ]
+    },
+    {
+      "title": "后陈朝",
+      "startYear": 1407,
+      "endYear": 1413,
+      "title#zh": "后陈朝",
+      "title#en": "Later Tran",
+      "title#vi": "Nhà Hậu Trần",
+      "title#fr": "Nhà Hậu Trần",
+      "officialName": "大越",
+      "period": [
+        {
+          "scope": "vietnam",
+          "key": "independence"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "ming"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "兴庆",
+          "startYear": 1407,
+          "endYear": 1409
+        },
+        {
+          "title": "重光",
+          "startYear": 1409,
+          "endYear": 1413
+        }
+      ]
+    },
+    {
+      "title": "初黎朝",
+      "startYear": 1428,
+      "endYear": 1527,
+      "title#zh": "初黎朝",
+      "title#en": "Initial Le",
+      "title#vi": "Nhà Lê sơ",
+      "title#fr": "Nhà Lê sơ",
+      "officialName": "大越",
+      "period": [
+        {
+          "scope": "vietnam",
+          "key": "independence"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "ming"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "顺天",
+          "startYear": 1428,
+          "endYear": 1433
+        },
+        {
+          "title": "绍平",
+          "startYear": 1434,
+          "endYear": 1439
+        },
+        {
+          "title": "大宝",
+          "startYear": 1440,
+          "endYear": 1442
+        },
+        {
+          "title": "大和",
+          "startYear": 1443,
+          "endYear": 1453
+        },
+        {
+          "title": "延宁",
+          "startYear": 1454,
+          "endYear": 1459
+        },
+        {
+          "title": "天兴",
+          "startYear": 1459,
+          "endYear": 1460
+        },
+        {
+          "title": "光顺",
+          "startYear": 1460,
+          "endYear": 1469
+        },
+        {
+          "title": "洪德",
+          "startYear": 1470,
+          "endYear": 1497
+        },
+        {
+          "title": "景统",
+          "startYear": 1498,
+          "endYear": 1504
+        },
+        {
+          "title": "泰贞",
+          "startYear": 1504,
+          "endYear": 1504
+        },
+        {
+          "title": "端庆",
+          "startYear": 1505,
+          "endYear": 1509
+        },
+        {
+          "title": "洪顺",
+          "startYear": 1509,
+          "endYear": 1516
+        },
+        {
+          "title": "光绍",
+          "startYear": 1516,
+          "endYear": 1522
+        },
+        {
+          "title": "统元",
+          "startYear": 1522,
+          "endYear": 1527
+        }
+      ]
+    },
+    {
+      "title": "莫朝",
+      "startYear": 1527,
+      "endYear": 1592,
+      "title#zh": "莫朝",
+      "title#en": "Mac",
+      "title#vi": "Nhà Mạc",
+      "title#fr": "Nhà Mạc",
+      "officialName": "大越",
+      "period": [
+        {
+          "scope": "vietnam",
+          "key": "independence"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "ming"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "明德",
+          "startYear": 1527,
+          "endYear": 1529
+        },
+        {
+          "title": "大正",
+          "startYear": 1530,
+          "endYear": 1540
+        },
+        {
+          "title": "广和",
+          "startYear": 1541,
+          "endYear": 1546
+        },
+        {
+          "title": "永定",
+          "startYear": 1547,
+          "endYear": 1548
+        },
+        {
+          "title": "景历",
+          "startYear": 1548,
+          "endYear": 1555
+        },
+        {
+          "title": "光宝",
+          "startYear": 1555,
+          "endYear": 1564
+        },
+        {
+          "title": "淳福",
+          "startYear": 1565,
+          "endYear": 1568
+        },
+        {
+          "title": "崇康",
+          "startYear": 1568,
+          "endYear": 1578
+        },
+        {
+          "title": "延成",
+          "startYear": 1578,
+          "endYear": 1585
+        },
+        {
+          "title": "端泰",
+          "startYear": 1585,
+          "endYear": 1588
+        },
+        {
+          "title": "兴治",
+          "startYear": 1588,
+          "endYear": 1591
+        },
+        {
+          "title": "洪宁",
+          "startYear": 1591,
+          "endYear": 1592
+        },
+        {
+          "title": "武安",
+          "startYear": 1592,
+          "endYear": 1592
+        }
+      ]
+    },
+    {
+      "title": "黎中兴朝",
+      "startYear": 1533,
+      "endYear": 1789,
+      "title#zh": "黎中兴朝",
+      "title#en": "Restored Le",
+      "title#vi": "Nhà Lê trung hưng",
+      "title#fr": "Nhà Lê trung hưng",
+      "officialName": "大越",
+      "period": [
+        {
+          "scope": "vietnam",
+          "key": "independence"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "ming"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "qing"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "元和",
+          "startYear": 1533,
+          "endYear": 1548
+        },
+        {
+          "title": "顺平",
+          "startYear": 1549,
+          "endYear": 1556
+        },
+        {
+          "title": "天祐",
+          "startYear": 1557,
+          "endYear": 1557
+        },
+        {
+          "title": "正治",
+          "startYear": 1558,
+          "endYear": 1571
+        },
+        {
+          "title": "洪福",
+          "startYear": 1572,
+          "endYear": 1572
+        },
+        {
+          "title": "嘉泰",
+          "startYear": 1573,
+          "endYear": 1577
+        },
+        {
+          "title": "光兴",
+          "startYear": 1578,
+          "endYear": 1599
+        },
+        {
+          "title": "慎德",
+          "startYear": 1600,
+          "endYear": 1600
+        },
+        {
+          "title": "弘定",
+          "startYear": 1600,
+          "endYear": 1619
+        },
+        {
+          "title": "永祚",
+          "startYear": 1619,
+          "endYear": 1629
+        },
+        {
+          "title": "德隆",
+          "startYear": 1629,
+          "endYear": 1635
+        },
+        {
+          "title": "阳和",
+          "startYear": 1635,
+          "endYear": 1643
+        },
+        {
+          "title": "福泰",
+          "startYear": 1643,
+          "endYear": 1649
+        },
+        {
+          "title": "庆德",
+          "startYear": 1649,
+          "endYear": 1653
+        },
+        {
+          "title": "盛德",
+          "startYear": 1653,
+          "endYear": 1658
+        },
+        {
+          "title": "永寿",
+          "startYear": 1658,
+          "endYear": 1662
+        },
+        {
+          "title": "万庆",
+          "startYear": 1662,
+          "endYear": 1662
+        },
+        {
+          "title": "景治",
+          "startYear": 1663,
+          "endYear": 1671
+        },
+        {
+          "title": "阳德",
+          "startYear": 1672,
+          "endYear": 1674
+        },
+        {
+          "title": "德元",
+          "startYear": 1674,
+          "endYear": 1675
+        },
+        {
+          "title": "永治",
+          "startYear": 1676,
+          "endYear": 1680
+        },
+        {
+          "title": "正和",
+          "startYear": 1680,
+          "endYear": 1705
+        },
+        {
+          "title": "永盛",
+          "startYear": 1705,
+          "endYear": 1720
+        },
+        {
+          "title": "保泰",
+          "startYear": 1720,
+          "endYear": 1729
+        },
+        {
+          "title": "永庆",
+          "startYear": 1729,
+          "endYear": 1732
+        },
+        {
+          "title": "龙德",
+          "startYear": 1732,
+          "endYear": 1735
+        },
+        {
+          "title": "永佑",
+          "startYear": 1735,
+          "endYear": 1740
+        },
+        {
+          "title": "景兴",
+          "startYear": 1740,
+          "endYear": 1786
+        },
+        {
+          "title": "昭统",
+          "startYear": 1787,
+          "endYear": 1789
+        }
+      ]
+    },
+    {
+      "title": "大顺",
+      "startYear": 1644,
+      "endYear": 1645,
+      "title#zh": "大顺",
+      "title#en": "Great Shun",
+      "officialName": "大顺",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "ming"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "qing"
+        }
+      ]
+    },
+    {
+      "title": "大西",
+      "startYear": 1644,
+      "endYear": 1647,
+      "title#zh": "大西",
+      "title#en": "Great Xi",
+      "officialName": "大西",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "ming"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "qing"
+        }
+      ]
+    },
+    {
+      "title": "南明",
+      "startYear": 1644,
+      "endYear": 1662,
+      "title#zh": "南明",
+      "title#en": "Southern Ming",
+      "officialName": "明",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "ming"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "qing"
+        }
+      ]
+    },
+    {
+      "title": "郑明",
+      "startYear": 1661,
+      "endYear": 1683,
+      "title#zh": "郑明",
+      "title#en": "Zheng Ming (Ming-Zheng regime)",
+      "officialName": "郑氏",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "ming"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "qing"
+        }
+      ]
+    },
+    {
+      "title": "后金",
+      "startYear": 1616,
+      "endYear": 1636,
+      "title#ko": "후금",
+      "title#mn": "Хожуу Алтан улс",
+      "title#th": "ราชวงศ์จินยุคหลัง",
+      "title#vi": "Hậu Kim",
+      "title#ja": "後金",
+      "title#ru": "Поздняя Цзинь",
+      "title#zh": "后金",
+      "title#en": "Later Jin (Jurchen)",
+      "officialName": "金",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "qing"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "天命",
+          "startYear": 1616,
+          "endYear": 1626
+        },
+        {
+          "title": "天聪",
+          "startYear": 1627,
+          "endYear": 1636
+        }
+      ],
+      "officialName#mnc": "ᠠᡳᠰᡳᠨ ᡤᡠᡵᡠᠨ"
+    },
+    {
+      "title": "清",
+      "startYear": 1636,
+      "endYear": 1912,
+      "title#ko": "청나라",
+      "title#mn": "Чин улс",
+      "title#th": "ราชวงศ์ชิง",
+      "title#vi": "Nhà Thanh",
+      "title#ja": "清",
+      "title#ru": "Цин",
+      "title#zh": "清",
+      "title#en": "Qing",
+      "officialName": "大清",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "qing"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "崇德",
+          "startYear": 1636,
+          "endYear": 1643
+        },
+        {
+          "title": "顺治",
+          "startYear": 1644,
+          "endYear": 1661
+        },
+        {
+          "title": "康熙",
+          "startYear": 1662,
+          "endYear": 1722
+        },
+        {
+          "title": "雍正",
+          "startYear": 1723,
+          "endYear": 1735
+        },
+        {
+          "title": "乾隆",
+          "startYear": 1736,
+          "endYear": 1795
+        },
+        {
+          "title": "嘉庆",
+          "startYear": 1796,
+          "endYear": 1820
+        },
+        {
+          "title": "道光",
+          "startYear": 1821,
+          "endYear": 1850
+        },
+        {
+          "title": "咸丰",
+          "startYear": 1851,
+          "endYear": 1861
+        },
+        {
+          "title": "同治",
+          "startYear": 1862,
+          "endYear": 1874
+        },
+        {
+          "title": "光绪",
+          "startYear": 1875,
+          "endYear": 1908
+        },
+        {
+          "title": "宣统",
+          "startYear": 1909,
+          "endYear": 1911
+        }
+      ],
+      "officialName#mnc": "ᡩᠠᡳᠴᡳᠩ ᡤᡠᡵᡠᠨ"
+    },
+    {
+      "title": "太平天国",
+      "startYear": 1851,
+      "endYear": 1864,
+      "title#zh": "太平天国",
+      "title#en": "Taiping Heavenly Kingdom",
+      "officialName": "太平天国",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "qing"
+        }
+      ]
+    },
+    {
+      "title": "准噶尔汗国",
+      "startYear": 1634,
+      "endYear": 1758,
+      "title#zh": "准噶尔汗国",
+      "title#en": "Dzungar Khanate",
+      "title#mn": "Зүүнгарын хаант улс",
+      "officialName": "准噶尔汗国",
+      "officialName#mn": "Зүүнгарын хаант улс",
+      "period": [
+        {
+          "scope": "imperialChina",
+          "key": "ming"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "qing"
+        }
+      ]
+    },
+    {
+      "title": "西山朝",
+      "startYear": 1778,
+      "endYear": 1802,
+      "title#zh": "西山朝",
+      "title#en": "Tay Son",
+      "title#vi": "Nhà Tây Sơn",
+      "title#fr": "Nhà Tây Sơn",
+      "officialName": "大越",
+      "period": [
+        {
+          "scope": "vietnam",
+          "key": "independence"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "qing"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "泰德",
+          "startYear": 1778,
+          "endYear": 1793
+        },
+        {
+          "title": "光中",
+          "startYear": 1788,
+          "endYear": 1792
+        },
+        {
+          "title": "景盛",
+          "startYear": 1793,
+          "endYear": 1801
+        },
+        {
+          "title": "宝兴",
+          "startYear": 1801,
+          "endYear": 1802
+        }
+      ]
+    },
+    {
+      "title": "阮朝",
+      "startYear": 1802,
+      "endYear": 1945,
+      "title#zh": "阮朝",
+      "title#en": "Nguyen",
+      "title#vi": "Nhà Nguyễn",
+      "title#fr": "Nhà Nguyễn",
+      "officialName": "大南",
+      "period": [
+        {
+          "scope": "vietnam",
+          "key": "independence"
+        },
+        {
+          "scope": "imperialChina",
+          "key": "qing"
+        },
+        {
+          "scope": "postImperialChina",
+          "key": "republican"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "嘉隆",
+          "startYear": 1802,
+          "endYear": 1820
+        },
+        {
+          "title": "明命",
+          "startYear": 1820,
+          "endYear": 1841
+        },
+        {
+          "title": "绍治",
+          "startYear": 1841,
+          "endYear": 1848
+        },
+        {
+          "title": "嗣德",
+          "startYear": 1848,
+          "endYear": 1884
+        },
+        {
+          "title": "建福",
+          "startYear": 1884,
+          "endYear": 1885
+        },
+        {
+          "title": "咸宜",
+          "startYear": 1885,
+          "endYear": 1885
+        },
+        {
+          "title": "同庆",
+          "startYear": 1885,
+          "endYear": 1889
+        },
+        {
+          "title": "成泰",
+          "startYear": 1889,
+          "endYear": 1907
+        },
+        {
+          "title": "维新",
+          "startYear": 1907,
+          "endYear": 1916
+        },
+        {
+          "title": "启定",
+          "startYear": 1916,
+          "endYear": 1926
+        },
+        {
+          "title": "保大",
+          "startYear": 1926,
+          "endYear": 1945
+        }
+      ]
+    },
+    {
+      "title": "洪宪",
+      "startYear": 1915,
+      "endYear": 1916,
+      "title#ko": "홍헌제제",
+      "title#mn": "Хунсяний эзэнт улс",
+      "title#th": "จักรวรรดิหงเซี่ยน",
+      "title#vi": "Hồng Hiến Đế chế",
+      "title#ja": "洪憲帝制",
+      "title#ru": "Империя Хунсянь",
+      "title#zh": "洪宪",
+      "title#en": "Hongxian",
+      "officialName": "中华帝国",
+      "period": [
+        {
+          "scope": "postImperialChina",
+          "key": "republican"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "洪宪",
+          "startYear": 1915,
+          "endYear": 1916
+        }
+      ]
+    },
+    {
+      "title": "伪满洲国",
+      "startYear": 1932,
+      "endYear": 1945,
+      "title#ko": "만주국",
+      "title#mn": "Манж-го",
+      "title#th": "แมนจูกัว",
+      "title#vi": "Mãn Châu Quốc",
+      "title#ja": "満洲国",
+      "title#ru": "Маньчжоу-го",
+      "title#zh": "伪满洲国",
+      "title#en": "Manchukuo",
+      "officialName": "满洲国",
+      "period": [
+        {
+          "scope": "postImperialChina",
+          "key": "republican"
+        }
+      ],
+      "reignTitles": [
+        {
+          "title": "大同",
+          "startYear": 1932,
+          "endYear": 1934
+        },
+        {
+          "title": "康德",
+          "startYear": 1934,
+          "endYear": 1945
+        }
+      ],
+      "officialName#mnc": "ᠮᠠᠨᠵᡠ ᡤᡠᡵᡠ",
+      "officialName#ja": "満洲国"
+    }
+  ],
+  "feudalState": {
+    "zhou": [
+      {
+        "key": "qi",
+        "title": "齐国",
+        "title#zh": "齐国",
+        "title#en": "Qi",
+        "officialName": "齐",
+        "startYear": -1046,
+        "endYear": -386,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "tianQi",
+        "title": "田齐",
+        "title#zh": "田齐",
+        "title#en": "Tian Qi",
+        "officialName": "田齐",
+        "startYear": -386,
+        "endYear": -221,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "warringStates"
+        ]
+      },
+      {
+        "key": "lu",
+        "title": "鲁国",
+        "title#zh": "鲁国",
+        "title#en": "Lu",
+        "officialName": "鲁",
+        "startYear": -1046,
+        "endYear": -256,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn",
+          "warringStates"
+        ]
+      },
+      {
+        "key": "jin",
+        "title": "晋国",
+        "title#zh": "晋国",
+        "title#en": "Jin",
+        "officialName": "晋",
+        "startYear": -1033,
+        "endYear": -349,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn",
+          "warringStates"
+        ]
+      },
+      {
+        "key": "qin",
+        "title": "秦国",
+        "title#zh": "秦国",
+        "title#en": "Qin",
+        "officialName": "秦",
+        "startYear": -900,
+        "endYear": -221,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn",
+          "warringStates"
+        ]
+      },
+      {
+        "key": "chu",
+        "title": "楚国",
+        "title#zh": "楚国",
+        "title#en": "Chu",
+        "officialName": "楚",
+        "startYear": -1046,
+        "endYear": -223,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn",
+          "warringStates"
+        ]
+      },
+      {
+        "key": "song",
+        "title": "宋国",
+        "title#zh": "宋国",
+        "title#en": "Song",
+        "officialName": "宋",
+        "startYear": -1040,
+        "endYear": -286,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn",
+          "warringStates"
+        ]
+      },
+      {
+        "key": "wei",
+        "title": "卫国",
+        "title#zh": "卫国",
+        "title#en": "Wei",
+        "officialName": "卫",
+        "startYear": -1040,
+        "endYear": -209,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn",
+          "warringStates"
+        ]
+      },
+      {
+        "key": "zheng",
+        "title": "郑国",
+        "title#zh": "郑国",
+        "title#en": "Zheng",
+        "officialName": "郑",
+        "startYear": -806,
+        "endYear": -375,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn",
+          "warringStates"
+        ]
+      },
+      {
+        "key": "yan",
+        "title": "燕国",
+        "title#zh": "燕国",
+        "title#en": "Yan",
+        "officialName": "燕",
+        "startYear": -1046,
+        "endYear": -222,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn",
+          "warringStates"
+        ]
+      },
+      {
+        "key": "chen",
+        "title": "陈国",
+        "title#zh": "陈国",
+        "title#en": "Chen",
+        "officialName": "陈",
+        "startYear": -1046,
+        "endYear": -478,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "cai",
+        "title": "蔡国",
+        "title#zh": "蔡国",
+        "title#en": "Cai",
+        "officialName": "蔡",
+        "startYear": -1046,
+        "endYear": -447,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "cao",
+        "title": "曹国",
+        "title#zh": "曹国",
+        "title#en": "Cao",
+        "officialName": "曹",
+        "startYear": -1041,
+        "endYear": -487,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "wu",
+        "title": "吴国",
+        "title#zh": "吴国",
+        "title#en": "Wu",
+        "officialName": "吴",
+        "startYear": -1096,
+        "endYear": -473,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "yue",
+        "title": "越国",
+        "title#zh": "越国",
+        "title#en": "Yue",
+        "officialName": "越",
+        "startYear": -1046,
+        "endYear": -222,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn",
+          "warringStates"
+        ]
+      },
+      {
+        "key": "teng",
+        "title": "滕国",
+        "title#zh": "滕国",
+        "title#en": "Teng",
+        "officialName": "滕",
+        "startYear": -1046,
+        "endYear": -297,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn",
+          "warringStates"
+        ]
+      },
+      {
+        "key": "xue",
+        "title": "薛国",
+        "title#zh": "薛国",
+        "title#en": "Xue",
+        "officialName": "薛",
+        "startYear": -1046,
+        "endYear": -298,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn",
+          "warringStates"
+        ]
+      },
+      {
+        "key": "zhu",
+        "title": "邾国",
+        "title#zh": "邾国",
+        "title#en": "Zhu",
+        "officialName": "邾",
+        "startYear": -1046,
+        "endYear": -255,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn",
+          "warringStates"
+        ]
+      },
+      {
+        "key": "ju",
+        "title": "莒国",
+        "title#zh": "莒国",
+        "title#en": "Ju",
+        "officialName": "莒",
+        "startYear": -1046,
+        "endYear": -431,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "han",
+        "title": "韩国",
+        "title#zh": "韩国",
+        "title#en": "Han",
+        "officialName": "韩",
+        "startYear": -403,
+        "endYear": -230,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "warringStates"
+        ]
+      },
+      {
+        "key": "zhao",
+        "title": "赵国",
+        "title#zh": "赵国",
+        "title#en": "Zhao",
+        "officialName": "赵",
+        "startYear": -403,
+        "endYear": -222,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "warringStates"
+        ]
+      },
+      {
+        "key": "weiOfThreeJins",
+        "title": "魏国",
+        "title#zh": "魏国",
+        "title#en": "Wei",
+        "officialName": "魏",
+        "startYear": -403,
+        "endYear": -225,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "warringStates"
+        ]
+      },
+      {
+        "key": "zhongshan",
+        "title": "中山国",
+        "title#zh": "中山国",
+        "title#en": "Zhongshan",
+        "officialName": "中山",
+        "startYear": -414,
+        "endYear": -296,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "warringStates"
+        ]
+      },
+      {
+        "key": "xu",
+        "title": "徐国",
+        "title#zh": "徐国",
+        "title#en": "Xu",
+        "officialName": "徐",
+        "startYear": -1046,
+        "endYear": -512,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "xuOfJiang",
+        "title": "许国",
+        "title#zh": "许国",
+        "title#en": "Xu",
+        "officialName": "许",
+        "startYear": -806,
+        "endYear": -576,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "qiOfYu",
+        "title": "杞国",
+        "title#zh": "杞国",
+        "title#en": "Qi",
+        "officialName": "杞",
+        "startYear": -1046,
+        "endYear": -445,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "ji",
+        "title": "纪国",
+        "title#zh": "纪国",
+        "title#en": "Ji",
+        "officialName": "纪",
+        "startYear": -1046,
+        "endYear": -690,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "tan",
+        "title": "谭国",
+        "title#zh": "谭国",
+        "title#en": "Tan",
+        "officialName": "谭",
+        "startYear": -1046,
+        "endYear": -684,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "lai",
+        "title": "莱国",
+        "title#zh": "莱国",
+        "title#en": "Lai",
+        "officialName": "莱",
+        "startYear": -1046,
+        "endYear": -567,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "zhuqi",
+        "title": "祝其国",
+        "title#zh": "祝其国",
+        "title#en": "Zhuqi",
+        "officialName": "祝其",
+        "startYear": -1046,
+        "endYear": -500,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "xuju",
+        "title": "须句国",
+        "title#zh": "须句国",
+        "title#en": "Xuju",
+        "officialName": "须句",
+        "startYear": -1046,
+        "endYear": -639,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "ren",
+        "title": "任国",
+        "title#zh": "任国",
+        "title#en": "Ren",
+        "officialName": "任",
+        "startYear": -1046,
+        "endYear": -500,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "tanOfTan",
+        "title": "郯国",
+        "title#zh": "郯国",
+        "title#en": "Tan",
+        "officialName": "郯",
+        "startYear": -1046,
+        "endYear": -414,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "fei",
+        "title": "费国",
+        "title#zh": "费国",
+        "title#en": "Fei",
+        "officialName": "费",
+        "startYear": -1046,
+        "endYear": -568,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "zeng",
+        "title": "鄫国",
+        "title#zh": "鄫国",
+        "title#en": "Zeng",
+        "officialName": "鄫",
+        "startYear": -1046,
+        "endYear": -567,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "pi",
+        "title": "邳国",
+        "title#zh": "邳国",
+        "title#en": "Pi",
+        "officialName": "邳",
+        "startYear": -1046,
+        "endYear": -512,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "shen",
+        "title": "申国",
+        "title#zh": "申国",
+        "title#en": "Shen",
+        "officialName": "申",
+        "startYear": -1046,
+        "endYear": -688,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "shenOfShen",
+        "title": "沈国",
+        "title#zh": "沈国",
+        "title#en": "Shen",
+        "officialName": "沈",
+        "startYear": -1046,
+        "endYear": -506,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "xi",
+        "title": "息国",
+        "title#zh": "息国",
+        "title#en": "Xi",
+        "officialName": "息",
+        "startYear": -1046,
+        "endYear": -680,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "huang",
+        "title": "黄国",
+        "title#zh": "黄国",
+        "title#en": "Huang",
+        "officialName": "黄",
+        "startYear": -1046,
+        "endYear": -648,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "deng",
+        "title": "邓国",
+        "title#zh": "邓国",
+        "title#en": "Deng",
+        "officialName": "邓",
+        "startYear": -1046,
+        "endYear": -678,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "jiang",
+        "title": "江国",
+        "title#zh": "江国",
+        "title#en": "Jiang",
+        "officialName": "江",
+        "startYear": -1046,
+        "endYear": -623,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "ying",
+        "title": "应国",
+        "title#zh": "应国",
+        "title#en": "Ying",
+        "officialName": "应",
+        "startYear": -1046,
+        "endYear": -512,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "e",
+        "title": "鄂国",
+        "title#zh": "鄂国",
+        "title#en": "E",
+        "officialName": "鄂",
+        "startYear": -1046,
+        "endYear": -863,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou"
+        ]
+      },
+      {
+        "key": "sui",
+        "title": "随国",
+        "title#zh": "随国",
+        "title#en": "Sui",
+        "officialName": "随",
+        "startYear": -1046,
+        "endYear": -706,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "tang",
+        "title": "唐国",
+        "title#zh": "唐国",
+        "title#en": "Tang",
+        "officialName": "唐",
+        "startYear": -1046,
+        "endYear": -505,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "yun",
+        "title": "郧国",
+        "title#zh": "郧国",
+        "title#en": "Yun",
+        "officialName": "郧",
+        "startYear": -1046,
+        "endYear": -611,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "jiao",
+        "title": "绞国",
+        "title#zh": "绞国",
+        "title#en": "Jiao",
+        "officialName": "绞",
+        "startYear": -1046,
+        "endYear": -700,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "jiaoOfGu",
+        "title": "焦国",
+        "title#zh": "焦国",
+        "title#en": "Jiao",
+        "officialName": "焦",
+        "startYear": -1046,
+        "endYear": -777,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou"
+        ]
+      },
+      {
+        "key": "luo",
+        "title": "罗国",
+        "title#zh": "罗国",
+        "title#en": "Luo",
+        "officialName": "罗",
+        "startYear": -1046,
+        "endYear": -690,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "ruo",
+        "title": "鄀国",
+        "title#zh": "鄀国",
+        "title#en": "Ruo",
+        "officialName": "鄀",
+        "startYear": -1046,
+        "endYear": -635,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "quan",
+        "title": "权国",
+        "title#zh": "权国",
+        "title#en": "Quan",
+        "officialName": "权",
+        "startYear": -1046,
+        "endYear": -704,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "laiOfChu",
+        "title": "赖国",
+        "title#zh": "赖国",
+        "title#en": "Lai",
+        "officialName": "赖",
+        "startYear": -1046,
+        "endYear": -538,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "yong",
+        "title": "庸国",
+        "title#zh": "庸国",
+        "title#en": "Yong",
+        "officialName": "庸",
+        "startYear": -1046,
+        "endYear": -611,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "juOfChu",
+        "title": "举国",
+        "title#zh": "举国",
+        "title#en": "Ju",
+        "officialName": "举",
+        "startYear": -1046,
+        "endYear": -473,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn",
+          "warringStates"
+        ]
+      },
+      {
+        "key": "gu",
+        "title": "谷国",
+        "title#zh": "谷国",
+        "title#en": "Gu",
+        "officialName": "谷",
+        "startYear": -1046,
+        "endYear": -640,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "xiang",
+        "title": "向国",
+        "title#zh": "向国",
+        "title#en": "Xiang",
+        "officialName": "向",
+        "startYear": -1046,
+        "endYear": -721,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "xian",
+        "title": "弦国",
+        "title#zh": "弦国",
+        "title#en": "Xian",
+        "officialName": "弦",
+        "startYear": -1046,
+        "endYear": -655,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "dao",
+        "title": "道国",
+        "title#zh": "道国",
+        "title#en": "Dao",
+        "officialName": "道",
+        "startYear": -1046,
+        "endYear": -640,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "dun",
+        "title": "顿国",
+        "title#zh": "顿国",
+        "title#en": "Dun",
+        "officialName": "顿",
+        "startYear": -1046,
+        "endYear": -496,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "hu",
+        "title": "胡国",
+        "title#zh": "胡国",
+        "title#en": "Hu",
+        "officialName": "胡",
+        "startYear": -1046,
+        "endYear": -495,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "westernGuo",
+        "title": "西虢国",
+        "title#zh": "西虢国",
+        "title#en": "Western Guo",
+        "officialName": "虢",
+        "startYear": -1046,
+        "endYear": -687,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "easternGuo",
+        "title": "东虢国",
+        "title#zh": "东虢国",
+        "title#en": "Eastern Guo",
+        "officialName": "虢",
+        "startYear": -1046,
+        "endYear": -767,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou"
+        ]
+      },
+      {
+        "key": "yu",
+        "title": "虞国",
+        "title#zh": "虞国",
+        "title#en": "Yu",
+        "officialName": "虞",
+        "startYear": -1046,
+        "endYear": -655,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "rui",
+        "title": "芮国",
+        "title#zh": "芮国",
+        "title#en": "Rui",
+        "officialName": "芮",
+        "startYear": -1046,
+        "endYear": -640,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "huo",
+        "title": "霍国",
+        "title#zh": "霍国",
+        "title#en": "Huo",
+        "officialName": "霍",
+        "startYear": -1046,
+        "endYear": -661,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "guan",
+        "title": "管国",
+        "title#zh": "管国",
+        "title#en": "Guan",
+        "officialName": "管",
+        "startYear": -1046,
+        "endYear": -1039,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou"
+        ]
+      },
+      {
+        "key": "gong",
+        "title": "共国",
+        "title#zh": "共国",
+        "title#en": "Gong",
+        "officialName": "共",
+        "startYear": -1046,
+        "endYear": -841,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou"
+        ]
+      },
+      {
+        "key": "mao",
+        "title": "毛国",
+        "title#zh": "毛国",
+        "title#en": "Mao",
+        "officialName": "毛",
+        "startYear": -1046,
+        "endYear": -700,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "fan",
+        "title": "樊国",
+        "title#zh": "樊国",
+        "title#en": "Fan",
+        "officialName": "樊",
+        "startYear": -1046,
+        "endYear": -635,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "dan",
+        "title": "单国",
+        "title#zh": "单国",
+        "title#en": "Dan",
+        "officialName": "单",
+        "startYear": -1046,
+        "endYear": -500,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "feng",
+        "title": "酆国",
+        "title#zh": "酆国",
+        "title#en": "Feng",
+        "officialName": "酆",
+        "startYear": -1046,
+        "endYear": -1023,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou"
+        ]
+      },
+      {
+        "key": "yin",
+        "title": "殷国",
+        "title#zh": "殷国",
+        "title#en": "Yin",
+        "officialName": "殷",
+        "startYear": -1046,
+        "endYear": -771,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou"
+        ]
+      },
+      {
+        "key": "xing",
+        "title": "邢国",
+        "title#zh": "邢国",
+        "title#en": "Xing",
+        "officialName": "邢",
+        "startYear": -1040,
+        "endYear": -635,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "shao",
+        "title": "召国",
+        "title#zh": "召国",
+        "title#en": "Shao",
+        "officialName": "召",
+        "startYear": -1046,
+        "endYear": -771,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou"
+        ]
+      },
+      {
+        "key": "bi",
+        "title": "毕国",
+        "title#zh": "毕国",
+        "title#en": "Bi",
+        "officialName": "毕",
+        "startYear": -1046,
+        "endYear": -800,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou"
+        ]
+      },
+      {
+        "key": "xie",
+        "title": "谢国",
+        "title#zh": "谢国",
+        "title#en": "Xie",
+        "officialName": "谢",
+        "startYear": -1046,
+        "endYear": -688,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "weiOfWei",
+        "title": "韦国",
+        "title#zh": "韦国",
+        "title#en": "Wei",
+        "officialName": "韦",
+        "startYear": -1046,
+        "endYear": -660,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "li",
+        "title": "黎国",
+        "title#zh": "黎国",
+        "title#en": "Li",
+        "officialName": "黎",
+        "startYear": -1046,
+        "endYear": -594,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "geng",
+        "title": "耿国",
+        "title#zh": "耿国",
+        "title#en": "Geng",
+        "officialName": "耿",
+        "startYear": -1046,
+        "endYear": -661,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "jia",
+        "title": "贾国",
+        "title#zh": "贾国",
+        "title#en": "Jia",
+        "officialName": "贾",
+        "startYear": -1046,
+        "endYear": -678,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "huan",
+        "title": "桓国",
+        "title#zh": "桓国",
+        "title#en": "Huan",
+        "officialName": "桓",
+        "startYear": -1046,
+        "endYear": -705,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "dai",
+        "title": "戴国",
+        "title#zh": "戴国",
+        "title#en": "Dai",
+        "officialName": "戴",
+        "startYear": -1046,
+        "endYear": -475,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn",
+          "warringStates"
+        ]
+      },
+      {
+        "key": "hui",
+        "title": "鄶国",
+        "title#zh": "鄶国",
+        "title#en": "Hui",
+        "officialName": "鄶",
+        "startYear": -1046,
+        "endYear": -769,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou"
+        ]
+      },
+      {
+        "key": "ruan",
+        "title": "阮国",
+        "title#zh": "阮国",
+        "title#en": "Ruan",
+        "officialName": "阮",
+        "startYear": -1046,
+        "endYear": -654,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "liu",
+        "title": "刘国",
+        "title#zh": "刘国",
+        "title#en": "Liu",
+        "officialName": "刘",
+        "startYear": -1046,
+        "endYear": -771,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou"
+        ]
+      },
+      {
+        "key": "xiangOfChu",
+        "title": "项国",
+        "title#zh": "项国",
+        "title#en": "Xiang",
+        "officialName": "项",
+        "startYear": -1046,
+        "endYear": -704,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "zhongwu",
+        "title": "钟吾国",
+        "title#zh": "钟吾国",
+        "title#en": "Zhongwu",
+        "officialName": "钟吾",
+        "startYear": -1046,
+        "endYear": -512,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "hanOfHan",
+        "title": "邗国",
+        "title#zh": "邗国",
+        "title#en": "Han",
+        "officialName": "邗",
+        "startYear": -1046,
+        "endYear": -486,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "peng",
+        "title": "彭国",
+        "title#zh": "彭国",
+        "title#en": "Peng",
+        "officialName": "彭",
+        "startYear": -1046,
+        "endYear": -648,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "yanOfYan",
+        "title": "偃国",
+        "title#zh": "偃国",
+        "title#en": "Yan",
+        "officialName": "偃",
+        "startYear": -1046,
+        "endYear": -512,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "shu",
+        "title": "舒国",
+        "title#zh": "舒国",
+        "title#en": "Shu",
+        "officialName": "舒",
+        "startYear": -1046,
+        "endYear": -548,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "liao",
+        "title": "蓼国",
+        "title#zh": "蓼国",
+        "title#en": "Liao",
+        "officialName": "蓼",
+        "startYear": -1046,
+        "endYear": -622,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "mi",
+        "title": "密国",
+        "title#zh": "密国",
+        "title#en": "Mi",
+        "officialName": "密",
+        "startYear": -1046,
+        "endYear": -687,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "yiqu",
+        "title": "义渠国",
+        "title#zh": "义渠国",
+        "title#en": "Yiqu",
+        "officialName": "义渠",
+        "startYear": -770,
+        "endYear": -272,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "springAndAutumn",
+          "warringStates"
+        ]
+      },
+      {
+        "key": "ba",
+        "title": "巴国",
+        "title#zh": "巴国",
+        "title#en": "Ba",
+        "officialName": "巴",
+        "startYear": -1046,
+        "endYear": -316,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn",
+          "warringStates"
+        ]
+      },
+      {
+        "key": "shuOfShu",
+        "title": "蜀国",
+        "title#zh": "蜀国",
+        "title#en": "Shu",
+        "officialName": "蜀",
+        "startYear": -1046,
+        "endYear": -316,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn",
+          "warringStates"
+        ]
+      },
+      {
+        "key": "juOfShu",
+        "title": "苴国",
+        "title#zh": "苴国",
+        "title#en": "Ju",
+        "officialName": "苴",
+        "startYear": -1046,
+        "endYear": -316,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn",
+          "warringStates"
+        ]
+      },
+      {
+        "key": "guzhu",
+        "title": "孤竹国",
+        "title#zh": "孤竹国",
+        "title#en": "Guzhu",
+        "officialName": "孤竹",
+        "startYear": -1046,
+        "endYear": -664,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "westernZhou",
+          "springAndAutumn"
+        ]
+      },
+      {
+        "key": "anling",
+        "title": "安陵国",
+        "title#zh": "安陵国",
+        "title#en": "Anling",
+        "officialName": "安陵",
+        "startYear": -278,
+        "endYear": -225,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "warringStates"
+        ]
+      },
+      {
+        "key": "easternZhouState",
+        "title": "东周国",
+        "title#zh": "东周国",
+        "title#en": "Eastern Zhou State",
+        "officialName": "东周",
+        "startYear": -367,
+        "endYear": -249,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "warringStates"
+        ]
+      },
+      {
+        "key": "westernZhouState",
+        "title": "西周国",
+        "title#zh": "西周国",
+        "title#en": "Western Zhou State",
+        "officialName": "西周",
+        "startYear": -440,
+        "endYear": -256,
+        "period": [
+          {
+            "scope": "imperialChina",
+            "key": "zhou"
+          }
+        ],
+        "zhouPeriods": [
+          "warringStates"
+        ]
+      }
+    ]
+  }
+}

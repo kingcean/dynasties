@@ -7,7 +7,8 @@ public sealed class DynastyTests
     public void ReignTitleEnumsHaveExpectedCountsAndStartAtOne()
     {
         AssertEraSequence<MingReignTitles>(17);
-        AssertEraSequence<TangReignTitles>(74);
+        AssertEraSequence<TangReignTitles>(75);
+        AssertEraSequence<WuZhouReignTitles>(14);
         AssertEraSequence<NorthernSongReignTitles>(35);
         AssertEraSequence<SouthernSongReignTitles>(22);
         AssertEraSequence<LiaoReignTitles>(22);
@@ -15,7 +16,8 @@ public sealed class DynastyTests
         AssertEraSequence<WesternXiaReignTitles>(31);
         AssertEraSequence<JinReignTitles>(21);
         AssertEraSequence<DaliReignTitles>(53);
-        AssertEraSequence<YuanReignTitles>(18);
+        AssertEraSequence<YuanReignTitles>(16);
+        AssertEraSequence<NorthernYuanReignTitles>(3);
         AssertEraSequence<WesternHanReignTitles>(37);
         AssertEraSequence<XinReignTitles>(3);
         AssertEraSequence<XuanhanReignTitles>(1);
@@ -72,7 +74,7 @@ public sealed class DynastyTests
         Assert.AreEqual(1, (int)MingReignTitles.Hongwu);
         Assert.AreEqual(17, (int)MingReignTitles.Chongzhen);
         Assert.AreEqual(1, (int)TangReignTitles.Wude);
-        Assert.AreEqual(74, (int)TangReignTitles.Tianyou);
+        Assert.AreEqual(75, (int)TangReignTitles.Tianyou);
         Assert.AreEqual(1, (int)NorthernSongReignTitles.Jianlong);
         Assert.AreEqual(35, (int)NorthernSongReignTitles.Jingkang);
         Assert.AreEqual(1, (int)SouthernSongReignTitles.Jianyan);
@@ -88,7 +90,9 @@ public sealed class DynastyTests
         Assert.AreEqual(1, (int)DaliReignTitles.Wende);
         Assert.AreEqual(53, (int)DaliReignTitles.Tianding);
         Assert.AreEqual(1, (int)YuanReignTitles.Zhongtong);
-        Assert.AreEqual(18, (int)YuanReignTitles.Tianyuan);
+        Assert.AreEqual(16, (int)YuanReignTitles.Zhizheng);
+        Assert.AreEqual(1, (int)NorthernYuanReignTitles.Zhizheng);
+        Assert.AreEqual(3, (int)NorthernYuanReignTitles.Tianyuan);
     }
 
     [TestMethod]
@@ -252,9 +256,9 @@ public sealed class DynastyTests
             }
         }
 
-        Assert.AreNotSame(
-            Dynasties.Yuan.GetReignTitle(YuanReignTitles.Zhongtong),
-            Dynasties.NorthernYuan.GetReignTitle(YuanReignTitles.Zhongtong));
+        Assert.AreNotSame<ReignTitleInfo>(
+            Dynasties.Yuan.GetReignTitle(YuanReignTitles.Zhizheng),
+            Dynasties.NorthernYuan.GetReignTitle(NorthernYuanReignTitles.Zhizheng));
     }
 
     [TestMethod]

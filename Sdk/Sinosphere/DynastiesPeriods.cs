@@ -103,7 +103,7 @@ public class PostImperialChinaPeriodCollection
     /// <summary>
     /// Gets the PRC period (新中国; 中华人民共和国; 1949 CE - present).
     /// </summary>
-    public SinosphereDynastiesPeriodInfo PRC { get; } = new("新中国", "PRC", 1949, 9999);
+    public SinosphereDynastiesPeriodInfo PRC { get; } = new("新中国", "PRC", 1949);
 }
 
 /// <summary>

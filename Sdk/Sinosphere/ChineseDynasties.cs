@@ -1,4 +1,5 @@
 using System.Globalization;
+using Trivial.Text;
 
 namespace Violty.Globalization;
 
@@ -2180,6 +2181,7 @@ public static partial class Dynasties
                 "神功" or "shengong" => TangReignTitles.Shengong,
                 "圣历" or "shengli" => TangReignTitles.Shengli,
                 "久视" or "jiushi" => TangReignTitles.Jiushi,
+                "大足" or "dazu" => TangReignTitles.Dazu,
                 "长安" or "changan" => TangReignTitles.ChangAn,
                 "神龙" or "shenlong" => TangReignTitles.Shenlong,
                 "景龙" or "jinglong" => TangReignTitles.Jinglong,
@@ -2254,13 +2256,14 @@ public static partial class Dynasties
                 TangReignTitles.Ruyi => new(key, "如意", 692, 692),
                 TangReignTitles.Changshou => new(key, "长寿", 692, 694),
                 TangReignTitles.Yanzai => new(key, "延载", 694, 694),
-                TangReignTitles.Zhengsheng => new(key, "证圣", 694, 695),
+                TangReignTitles.Zhengsheng => new(key, "证圣", 695, 695),
                 TangReignTitles.TianceWansui => new(key, "天册万岁", 695, 696),
                 TangReignTitles.WansuiDengfeng => new(key, "万岁登封", 696, 696),
                 TangReignTitles.WansuiTongtian => new(key, "万岁通天", 696, 697),
                 TangReignTitles.Shengong => new(key, "神功", 697, 697),
                 TangReignTitles.Shengli => new(key, "圣历", 698, 700),
                 TangReignTitles.Jiushi => new(key, "久视", 700, 701),
+                TangReignTitles.Dazu => new(key, "大足", 701, 701),
                 TangReignTitles.ChangAn => new(key, "长安", 701, 705),
                 TangReignTitles.Shenlong => new(key, "神龙", 705, 707),
                 TangReignTitles.Jinglong => new(key, "景龙", 707, 710),
@@ -2310,7 +2313,7 @@ public static partial class Dynasties
     /// <summary>
     /// Provides reign-title and historical information for 武周.
     /// </summary>
-    public class WuZhouInfo : BaseChineseDynastyInfo<TangReignTitles>
+    public class WuZhouInfo : BaseChineseDynastyInfo<WuZhouReignTitles>
     {
         /// <summary>
         /// Initializes a new instance of the <see cref="WuZhouInfo"/> class.
@@ -2332,165 +2335,45 @@ public static partial class Dynasties
         public SinosphereDynastyNames Key = SinosphereDynastyNames.WuZhou;
 
         /// <inheritdoc />
-        public override ReignTitleInfo<TangReignTitles> GetReignTitle(string title)
+        public override ReignTitleInfo<WuZhouReignTitles> GetReignTitle(string title)
             => GetReignTitle(AssertReignTitle(title).ToLowerInvariant() switch
             {
-                "武德" or "wude" => TangReignTitles.Wude,
-                "贞观" or "zhenguan" => TangReignTitles.Zhenguan,
-                "永徽" or "yonghui" => TangReignTitles.Yonghui,
-                "显庆" or "xianqing" => TangReignTitles.Xianqing,
-                "龙朔" or "longshuo" => TangReignTitles.Longshuo,
-                "麟德" or "linde" => TangReignTitles.Linde,
-                "乾封" or "qianfeng" => TangReignTitles.Qianfeng,
-                "总章" or "zongzhang" => TangReignTitles.Zongzhang,
-                "咸亨" or "xianheng" => TangReignTitles.Xianheng,
-                "上元" or "shangyuan" or "shangyuansuzong" => TangReignTitles.ShangyuanSuzong,
-                "shangyuangaozong" => TangReignTitles.ShangyuanGaozong,
-                "仪凤" or "yifeng" => TangReignTitles.Yifeng,
-                "调露" or "tiaolu" => TangReignTitles.Tiaolu,
-                "永隆" or "yonglong" => TangReignTitles.Yonglong,
-                "开耀" or "kaiyao" => TangReignTitles.Kaiyao,
-                "永淳" or "yongchun" => TangReignTitles.Yongchun,
-                "弘道" or "hongdao" => TangReignTitles.Hongdao,
-                "嗣圣" or "sisheng" => TangReignTitles.Sisheng,
-                "文明" or "wenming" => TangReignTitles.Wenming,
-                "光宅" or "guangzhai" => TangReignTitles.Guangzhai,
-                "垂拱" or "chuigong" => TangReignTitles.Chuigong,
-                "永昌" or "yongchang" => TangReignTitles.Yongchang,
-                "载初" or "zaichu" => TangReignTitles.Zaichu,
-                "天授" or "tianshou" => TangReignTitles.Tianshou,
-                "如意" or "ruyi" => TangReignTitles.Ruyi,
-                "长寿" or "changshou" => TangReignTitles.Changshou,
-                "延载" or "yanzai" => TangReignTitles.Yanzai,
-                "证圣" or "zhengsheng" => TangReignTitles.Zhengsheng,
-                "天册万岁" or "tiancewansui" => TangReignTitles.TianceWansui,
-                "万岁登封" or "wansuidengfeng" => TangReignTitles.WansuiDengfeng,
-                "万岁通天" or "wansuitongtian" => TangReignTitles.WansuiTongtian,
-                "神功" or "shengong" => TangReignTitles.Shengong,
-                "圣历" or "shengli" => TangReignTitles.Shengli,
-                "久视" or "jiushi" => TangReignTitles.Jiushi,
-                "长安" or "changan" => TangReignTitles.ChangAn,
-                "神龙" or "shenlong" => TangReignTitles.Shenlong,
-                "景龙" or "jinglong" => TangReignTitles.Jinglong,
-                "唐隆" or "tanglong" => TangReignTitles.Tanglong,
-                "景云" or "jingyun" => TangReignTitles.Jingyun,
-                "太极" or "taiji" => TangReignTitles.Taiji,
-                "延和" or "yanhe" => TangReignTitles.Yanhe,
-                "先天" or "xiantian" => TangReignTitles.Xiantian,
-                "开元" or "kaiyuan" => TangReignTitles.Kaiyuan,
-                "天宝" or "tianbao" => TangReignTitles.Tianbao,
-                "至德" or "zhide" => TangReignTitles.Zhide,
-                "乾元" or "qianyuan" => TangReignTitles.Qianyuan,
-                "宝应" or "baoying" => TangReignTitles.Baoying,
-                "广德" or "guangde" => TangReignTitles.Guangde,
-                "永泰" or "yongtai" => TangReignTitles.Yongtai,
-                "大历" or "dali" => TangReignTitles.Dali,
-                "建中" or "jianzhong" => TangReignTitles.Jianzhong,
-                "兴元" or "xingyuan" => TangReignTitles.Xingyuan,
-                "贞元" or "zhenyuan" => TangReignTitles.Zhenyuan,
-                "永贞" or "yongzhen" => TangReignTitles.Yongzhen,
-                "元和" or "yuanhe" => TangReignTitles.Yuanhe,
-                "长庆" or "changqing" => TangReignTitles.Changqing,
-                "宝历" or "baoli" => TangReignTitles.Baoli,
-                "大和" or "dahe" => TangReignTitles.Dahe,
-                "开成" or "kaicheng" => TangReignTitles.Kaicheng,
-                "会昌" or "huichang" => TangReignTitles.Huichang,
-                "大中" or "dazhong" => TangReignTitles.Dazhong,
-                "咸通" or "xiantong" => TangReignTitles.Xiantong,
-                "乾符" or "qianfu" => TangReignTitles.Qianfu,
-                "广明" or "guangming" => TangReignTitles.Guangming,
-                "中和" or "zhonghe" => TangReignTitles.Zhonghe,
-                "光启" or "guangqi" => TangReignTitles.Guangqi,
-                "文德" or "wende" => TangReignTitles.Wende,
-                "龙纪" or "longji" => TangReignTitles.Longji,
-                "大顺" or "dashun" => TangReignTitles.Dashun,
-                "景福" or "jingfu" => TangReignTitles.Jingfu,
-                "乾宁" or "qianning" => TangReignTitles.Qianning,
-                "光化" or "guanghua" => TangReignTitles.Guanghua,
-                "天复" or "tianfu" => TangReignTitles.Tianfu,
-                "天祐" or "tianyou" => TangReignTitles.Tianyou,
-                _ => throw CreateOutOfReignTitleException<TangReignTitles>(title)
+                "天授" or "tianshou" => WuZhouReignTitles.Tianshou,
+                "如意" or "ruyi" => WuZhouReignTitles.Ruyi,
+                "长寿" or "changshou" => WuZhouReignTitles.Changshou,
+                "延载" or "yanzai" => WuZhouReignTitles.Yanzai,
+                "证圣" or "zhengsheng" => WuZhouReignTitles.Zhengsheng,
+                "天册万岁" or "tiancewansui" => WuZhouReignTitles.TianceWansui,
+                "万岁登封" or "wansuidengfeng" => WuZhouReignTitles.WansuiDengfeng,
+                "万岁通天" or "wansuitongtian" => WuZhouReignTitles.WansuiTongtian,
+                "神功" or "shengong" => WuZhouReignTitles.Shengong,
+                "圣历" or "shengli" => WuZhouReignTitles.Shengli,
+                "久视" or "jiushi" => WuZhouReignTitles.Jiushi,
+                "大足" or "dazu" => WuZhouReignTitles.Dazu,
+                "长安" or "changan" => WuZhouReignTitles.ChangAn,
+                "神龙" or "shenlong" => WuZhouReignTitles.Shenlong,
+                _ => throw CreateOutOfReignTitleException<WuZhouReignTitles>(title)
             });
 
         /// <inheritdoc />
-        protected override ReignTitleInfo<TangReignTitles>? CreateReignTitle(TangReignTitles key)
+        protected override ReignTitleInfo<WuZhouReignTitles>? CreateReignTitle(WuZhouReignTitles key)
         {
             return key switch
             {
-                TangReignTitles.Wude => new(key, "武德", 618, 626),
-                TangReignTitles.Zhenguan => new(key, "贞观", 627, 649),
-                TangReignTitles.Yonghui => new(key, "永徽", 650, 655),
-                TangReignTitles.Xianqing => new(key, "显庆", 656, 661),
-                TangReignTitles.Longshuo => new(key, "龙朔", 661, 663),
-                TangReignTitles.Linde => new(key, "麟德", 664, 665),
-                TangReignTitles.Qianfeng => new(key, "乾封", 666, 668),
-                TangReignTitles.Zongzhang => new(key, "总章", 668, 670),
-                TangReignTitles.Xianheng => new(key, "咸亨", 670, 674),
-                TangReignTitles.ShangyuanGaozong => new(key, "上元", 674, 676),
-                TangReignTitles.Yifeng => new(key, "仪凤", 676, 679),
-                TangReignTitles.Tiaolu => new(key, "调露", 679, 680),
-                TangReignTitles.Yonglong => new(key, "永隆", 680, 681),
-                TangReignTitles.Kaiyao => new(key, "开耀", 681, 682),
-                TangReignTitles.Yongchun => new(key, "永淳", 682, 683),
-                TangReignTitles.Hongdao => new(key, "弘道", 683, 684),
-                TangReignTitles.Sisheng => new(key, "嗣圣", 684, 684),
-                TangReignTitles.Wenming => new(key, "文明", 684, 684),
-                TangReignTitles.Guangzhai => new(key, "光宅", 684, 685),
-                TangReignTitles.Chuigong => new(key, "垂拱", 685, 689),
-                TangReignTitles.Yongchang => new(key, "永昌", 689, 689),
-                TangReignTitles.Zaichu => new(key, "载初", 689, 690),
-                TangReignTitles.Tianshou => new(key, "天授", 690, 692),
-                TangReignTitles.Ruyi => new(key, "如意", 692, 692),
-                TangReignTitles.Changshou => new(key, "长寿", 692, 694),
-                TangReignTitles.Yanzai => new(key, "延载", 694, 694),
-                TangReignTitles.Zhengsheng => new(key, "证圣", 694, 695),
-                TangReignTitles.TianceWansui => new(key, "天册万岁", 695, 696),
-                TangReignTitles.WansuiDengfeng => new(key, "万岁登封", 696, 696),
-                TangReignTitles.WansuiTongtian => new(key, "万岁通天", 696, 697),
-                TangReignTitles.Shengong => new(key, "神功", 697, 697),
-                TangReignTitles.Shengli => new(key, "圣历", 698, 700),
-                TangReignTitles.Jiushi => new(key, "久视", 700, 701),
-                TangReignTitles.ChangAn => new(key, "长安", 701, 705),
-                TangReignTitles.Shenlong => new(key, "神龙", 705, 707),
-                TangReignTitles.Jinglong => new(key, "景龙", 707, 710),
-                TangReignTitles.Tanglong => new(key, "唐隆", 710, 710),
-                TangReignTitles.Jingyun => new(key, "景云", 710, 712),
-                TangReignTitles.Taiji => new(key, "太极", 712, 712),
-                TangReignTitles.Yanhe => new(key, "延和", 712, 712),
-                TangReignTitles.Xiantian => new(key, "先天", 712, 713),
-                TangReignTitles.Kaiyuan => new(key, "开元", 713, 742),
-                TangReignTitles.Tianbao => new(key, "天宝", 742, 756),
-                TangReignTitles.Zhide => new(key, "至德", 756, 758),
-                TangReignTitles.Qianyuan => new(key, "乾元", 758, 760),
-                TangReignTitles.ShangyuanSuzong => new(key, "上元", 760, 761),
-                TangReignTitles.Baoying => new(key, "宝应", 762, 763),
-                TangReignTitles.Guangde => new(key, "广德", 763, 765),
-                TangReignTitles.Yongtai => new(key, "永泰", 765, 766),
-                TangReignTitles.Dali => new(key, "大历", 766, 780),
-                TangReignTitles.Jianzhong => new(key, "建中", 780, 784),
-                TangReignTitles.Xingyuan => new(key, "兴元", 784, 784),
-                TangReignTitles.Zhenyuan => new(key, "贞元", 785, 805),
-                TangReignTitles.Yongzhen => new(key, "永贞", 805, 805),
-                TangReignTitles.Yuanhe => new(key, "元和", 806, 821),
-                TangReignTitles.Changqing => new(key, "长庆", 821, 824),
-                TangReignTitles.Baoli => new(key, "宝历", 825, 827),
-                TangReignTitles.Dahe => new(key, "大和", 827, 836),
-                TangReignTitles.Kaicheng => new(key, "开成", 836, 840),
-                TangReignTitles.Huichang => new(key, "会昌", 841, 846),
-                TangReignTitles.Dazhong => new(key, "大中", 847, 860),
-                TangReignTitles.Xiantong => new(key, "咸通", 860, 874),
-                TangReignTitles.Qianfu => new(key, "乾符", 874, 879),
-                TangReignTitles.Guangming => new(key, "广明", 880, 881),
-                TangReignTitles.Zhonghe => new(key, "中和", 881, 885),
-                TangReignTitles.Guangqi => new(key, "光启", 885, 888),
-                TangReignTitles.Wende => new(key, "文德", 888, 888),
-                TangReignTitles.Longji => new(key, "龙纪", 889, 889),
-                TangReignTitles.Dashun => new(key, "大顺", 890, 891),
-                TangReignTitles.Jingfu => new(key, "景福", 892, 893),
-                TangReignTitles.Qianning => new(key, "乾宁", 894, 898),
-                TangReignTitles.Guanghua => new(key, "光化", 898, 900),
-                TangReignTitles.Tianfu => new(key, "天复", 901, 904),
-                TangReignTitles.Tianyou => new(key, "天祐", 904, 907),
+                WuZhouReignTitles.Tianshou => new(key, "天授", 690, 692),
+                WuZhouReignTitles.Ruyi => new(key, "如意", 692, 692),
+                WuZhouReignTitles.Changshou => new(key, "长寿", 692, 694),
+                WuZhouReignTitles.Yanzai => new(key, "延载", 694, 694),
+                WuZhouReignTitles.Zhengsheng => new(key, "证圣", 695, 695),
+                WuZhouReignTitles.TianceWansui => new(key, "天册万岁", 695, 696),
+                WuZhouReignTitles.WansuiDengfeng => new(key, "万岁登封", 696, 696),
+                WuZhouReignTitles.WansuiTongtian => new(key, "万岁通天", 696, 697),
+                WuZhouReignTitles.Shengong => new(key, "神功", 697, 697),
+                WuZhouReignTitles.Shengli => new(key, "圣历", 698, 700),
+                WuZhouReignTitles.Jiushi => new(key, "久视", 700, 701),
+                WuZhouReignTitles.Dazu => new(key, "大足", 701, 701),
+                WuZhouReignTitles.ChangAn => new(key, "长安", 701, 705),
+                WuZhouReignTitles.Shenlong => new(key, "神龙", 705, 707),
                 _ => null,
             };
         }
@@ -3816,8 +3699,6 @@ public static partial class Dynasties
                 "至顺" or "zhishun" => YuanReignTitles.Zhishun,
                 "元统" or "yuantong" => YuanReignTitles.Yuantong,
                 "至正" or "zhizheng" => YuanReignTitles.Zhizheng,
-                "宣光" or "xuanguang" => YuanReignTitles.Xuanguang,
-                "天元" or "tianyuan" => YuanReignTitles.Tianyuan,
                 _ => throw CreateOutOfReignTitleException<YuanReignTitles>(title)
             });
 
@@ -3842,17 +3723,35 @@ public static partial class Dynasties
                 YuanReignTitles.Yuantong => new(key, "元统", 1333, 1335),
                 YuanReignTitles.ZhiyuanHuizong => new(key, "至元", 1335, 1340),
                 YuanReignTitles.Zhizheng => new(key, "至正", 1341, 1370),
-                YuanReignTitles.Xuanguang => new(key, "宣光", 1371, 1378),
-                YuanReignTitles.Tianyuan => new(key, "天元", 1379, 1388),
                 _ => null,
             };
+        }
+
+        /// <inheritdoc />
+        public override JsonObjectNode ToJson()
+        {
+            var obj = base.ToJson();
+            if (!string.IsNullOrWhiteSpace(OfficialNameEnglish))
+                obj.SetValue("officialName#en", OfficialNameEnglish);
+            if (!string.IsNullOrWhiteSpace(OfficialNameMongolianCyrillic))
+                obj.SetValue("officialName#mn", OfficialNameMongolianCyrillic);
+            return obj;
+        }
+
+        /// <inheritdoc />
+        protected override void RegisterHistoriographicalDesignation(JsonObjectNode json)
+        {
+            if (!string.IsNullOrWhiteSpace(HistoriographicalDesignationMongolianCyrillic))
+                json.SetValue("title#mn", HistoriographicalDesignationMongolianCyrillic);
+            if (!string.IsNullOrWhiteSpace(HistoriographicalDesignationPersian))
+                json.SetValue("title#fa", HistoriographicalDesignationPersian);
         }
     }
 
     /// <summary>
     /// Provides reign-title and historical information for 北元.
     /// </summary>
-    public class NorthernYuanInfo : BaseChineseDynastyInfo<YuanReignTitles>
+    public class NorthernYuanInfo : BaseChineseDynastyInfo<NorthernYuanReignTitles>
     {
         /// <summary>
         /// Initializes a new instance of the <see cref="NorthernYuanInfo"/> class.
@@ -3879,52 +3778,23 @@ public static partial class Dynasties
         public string HistoriographicalDesignationMongolianCyrillic { get; } = "Умард Юань";
 
         /// <inheritdoc />
-        public override ReignTitleInfo<YuanReignTitles> GetReignTitle(string title)
+        public override ReignTitleInfo<NorthernYuanReignTitles> GetReignTitle(string title)
             => GetReignTitle(AssertReignTitle(title).ToLowerInvariant() switch
             {
-                "中统" or "zhongtong" => YuanReignTitles.Zhongtong,
-                "至元" or "zhiyuan" or "zhiyuanhuizong" => YuanReignTitles.ZhiyuanHuizong,
-                "元贞" or "yuanzhen" => YuanReignTitles.Yuanzhen,
-                "大德" or "dade" => YuanReignTitles.Dade,
-                "至大" or "zhida" => YuanReignTitles.Zhida,
-                "皇庆" or "huangqing" => YuanReignTitles.Huangqing,
-                "延祐" or "yanyou" => YuanReignTitles.Yanyou,
-                "至治" or "zhizhi" => YuanReignTitles.Zhizhi,
-                "泰定" or "taiding" => YuanReignTitles.Taiding,
-                "致和" or "zhihe" => YuanReignTitles.Zhihe,
-                "天顺" or "tianshun" => YuanReignTitles.Tianshun,
-                "天历" or "tianli" => YuanReignTitles.Tianli,
-                "至顺" or "zhishun" => YuanReignTitles.Zhishun,
-                "元统" or "yuantong" => YuanReignTitles.Yuantong,
-                "至正" or "zhizheng" => YuanReignTitles.Zhizheng,
-                "宣光" or "xuanguang" => YuanReignTitles.Xuanguang,
-                "天元" or "tianyuan" => YuanReignTitles.Tianyuan,
-                _ => throw CreateOutOfReignTitleException<YuanReignTitles>(title)
+                "至正" or "zhizheng" => NorthernYuanReignTitles.Zhizheng,
+                "宣光" or "xuanguang" => NorthernYuanReignTitles.Xuanguang,
+                "天元" or "tianyuan" => NorthernYuanReignTitles.Tianyuan,
+                _ => throw CreateOutOfReignTitleException<NorthernYuanReignTitles>(title)
             });
 
         /// <inheritdoc />
-        protected override ReignTitleInfo<YuanReignTitles>? CreateReignTitle(YuanReignTitles key)
+        protected override ReignTitleInfo<NorthernYuanReignTitles>? CreateReignTitle(NorthernYuanReignTitles key)
         {
             return key switch
             {
-                YuanReignTitles.Zhongtong => new(key, "中统", 1260, 1264),
-                YuanReignTitles.Zhiyuan => new(key, "至元", 1264, 1294),
-                YuanReignTitles.Yuanzhen => new(key, "元贞", 1295, 1297),
-                YuanReignTitles.Dade => new(key, "大德", 1297, 1307),
-                YuanReignTitles.Zhida => new(key, "至大", 1308, 1311),
-                YuanReignTitles.Huangqing => new(key, "皇庆", 1312, 1313),
-                YuanReignTitles.Yanyou => new(key, "延祐", 1314, 1320),
-                YuanReignTitles.Zhizhi => new(key, "至治", 1321, 1323),
-                YuanReignTitles.Taiding => new(key, "泰定", 1324, 1328),
-                YuanReignTitles.Zhihe => new(key, "致和", 1328, 1328),
-                YuanReignTitles.Tianshun => new(key, "天顺", 1328, 1328),
-                YuanReignTitles.Tianli => new(key, "天历", 1328, 1330),
-                YuanReignTitles.Zhishun => new(key, "至顺", 1330, 1333),
-                YuanReignTitles.Yuantong => new(key, "元统", 1333, 1335),
-                YuanReignTitles.ZhiyuanHuizong => new(key, "至元", 1335, 1340),
-                YuanReignTitles.Zhizheng => new(key, "至正", 1341, 1370),
-                YuanReignTitles.Xuanguang => new(key, "宣光", 1371, 1378),
-                YuanReignTitles.Tianyuan => new(key, "天元", 1379, 1388),
+                NorthernYuanReignTitles.Zhizheng => new(key, "至正", 1341, 1370),
+                NorthernYuanReignTitles.Xuanguang => new(key, "宣光", 1371, 1378),
+                NorthernYuanReignTitles.Tianyuan => new(key, "天元", 1379, 1388),
                 _ => null,
             };
         }
@@ -4190,6 +4060,15 @@ public static partial class Dynasties
                 "康德" or "kangde" => ManchukuoReignTitles.Kangde,
                 _ => throw CreateOutOfReignTitleException<ManchukuoReignTitles>(title)
             });
+
+        /// <inheritdoc />
+        public override JsonObjectNode ToJson()
+        {
+            var obj = base.ToJson();
+            if (!string.IsNullOrWhiteSpace(OfficialNameJapanese))
+                obj.SetValue("officialName#ja", OfficialNameJapanese);
+            return obj;
+        }
 
         /// <inheritdoc />
         protected override ReignTitleInfo<ManchukuoReignTitles>? CreateReignTitle(ManchukuoReignTitles key)

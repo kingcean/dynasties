@@ -1,9 +1,12 @@
 ﻿using System;
+using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.Globalization;
 using System.Net.Sockets;
 using System.Text;
+using System.Text.Json.Serialization;
 using Trivial.Data;
+using Trivial.Text;
 
 namespace Violty.Globalization;
 
@@ -42,6 +45,24 @@ public abstract class BaseSinosphereDynastyInfo : BaseDynastyInfo
     /// </summary>
     public abstract string HistoriographicalDesignationEnglish { get; }
 
+    /// <inheritdoc />
+    public override JsonObjectNode ToJson()
+    {
+        var obj = base.ToJson();
+        foreach (var prop in localizedHistoriographicalDesignationMap)
+        {
+            if (string.IsNullOrWhiteSpace(prop.Key) || string.IsNullOrWhiteSpace(prop.Value)) continue;
+            obj.SetValue($"title#{prop.Key.Trim().Replace(" ", string.Empty)}", prop.Value);
+        }
+
+        if (!string.IsNullOrWhiteSpace(HistoriographicalDesignationChinese))
+            obj.SetValue("title#zh", HistoriographicalDesignationChinese);
+        if (!string.IsNullOrWhiteSpace(HistoriographicalDesignationEnglish))
+            obj.SetValue("title#en", HistoriographicalDesignationEnglish);
+        RegisterHistoriographicalDesignation(obj);
+        return obj;
+    }
+
     /// <summary>
     /// Registers the localized historiographical designations.
     /// </summary>
@@ -51,6 +72,14 @@ public abstract class BaseSinosphereDynastyInfo : BaseDynastyInfo
     {
         if (string.IsNullOrWhiteSpace(languageCode) || string.IsNullOrWhiteSpace(designation)) return;
         localizedHistoriographicalDesignationMap[languageCode] = designation;
+    }
+
+    /// <summary>
+    /// Registers the localized historiographical designations.
+    /// </summary>
+    /// <param name="json">The JSON object to register the designations with.</param>
+    protected virtual void RegisterHistoriographicalDesignation(JsonObjectNode json)
+    {
     }
 }
 
@@ -162,6 +191,17 @@ public class SinosphereDynastyInfo : BaseSinosphereDynastyInfo
     /// Gets the ending year, or <see langword="null"/> if the dynasty or state continues to the present.
     /// </summary>
     public override int? EndYear { get; }
+
+    /// <inheritdoc />
+    public override JsonObjectNode ToJson()
+    {
+        var obj = base.ToJson();
+        if (!string.IsNullOrWhiteSpace(OfficialName))
+            obj.SetValue("officialName", OfficialName);
+        if (Periods is not null)
+            obj.SetValue("periods", Periods);
+        return obj;
+    }
 }
 
 /// <summary>
@@ -220,6 +260,13 @@ public class KoreanDynastyInfo : SinosphereDynastyInfo
     /// Gets the Korean historiographical designation.
     /// </summary>
     public string HistoriographicalDesignationKorean { get; }
+
+    /// <inheritdoc />
+    protected override void RegisterHistoriographicalDesignation(JsonObjectNode json)
+    {
+        if (!string.IsNullOrWhiteSpace(HistoriographicalDesignationKorean))
+            json.SetValue("title#ko", HistoriographicalDesignationKorean);
+    }
 }
 
 /// <summary>
@@ -278,6 +325,14 @@ public class VietnameseDynastyInfo : SinosphereDynastyInfo
     /// Gets the Vietnamese historiographical designation.
     /// </summary>
     public string HistoriographicalDesignationVietnamese { get; }
+
+    /// <inheritdoc />
+    protected override void RegisterHistoriographicalDesignation(JsonObjectNode json)
+    {
+        if (string.IsNullOrWhiteSpace(HistoriographicalDesignationVietnamese)) return;
+        json.SetValue("title#vi", HistoriographicalDesignationVietnamese);
+        json.SetValue("title#fr", HistoriographicalDesignationVietnamese);
+    }
 }
 
 /// <summary>
@@ -286,8 +341,7 @@ public class VietnameseDynastyInfo : SinosphereDynastyInfo
 public abstract class BaseVietnameseDynastyInfo<T> : VietnameseDynastyInfo, IReignTitleFactory<T>
     where T : struct, Enum
 {
-    private readonly Lock locker = new();
-    private readonly Dictionary<T, ReignTitleInfo<T>> reignTitles = [];
+    private readonly ConcurrentDictionary<T, ReignTitleInfo<T>> reignTitles = new();
 
     /// <summary>
     /// Initializes a new instance of the <see cref="BaseVietnameseDynastyInfo{T}"/> class.
@@ -333,7 +387,7 @@ public abstract class BaseVietnameseDynastyInfo<T> : VietnameseDynastyInfo, IRei
     /// <returns>The requested reign-title information.</returns>
     /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
     public ReignTitleInfo<T> GetReignTitle(T key)
-        => Dynasties.GetReignTitle(reignTitles, locker, CreateReignTitle, key);
+        => Dynasties.GetReignTitle(reignTitles, CreateReignTitle, key);
 
     /// <summary>
     /// Gets information for a reign title.
@@ -344,7 +398,24 @@ public abstract class BaseVietnameseDynastyInfo<T> : VietnameseDynastyInfo, IRei
     /// <exception cref="ArgumentNullException">The reign title is null.</exception>
     /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
     public virtual ReignTitleInfo<T> GetReignTitle(string title)
-        => Dynasties.GetReignTitle(reignTitles, locker, CreateReignTitle, GetReignTitles, title);
+        => Dynasties.GetReignTitle(reignTitles, CreateReignTitle, GetReignTitles, title);
+
+    /// <summary>
+    /// Gets information for a reign title.
+    /// </summary>
+    /// <param name="key">The reign title to look up.</param>
+    /// <param name="result">The requested reign-title information if found; otherwise, <see langword="null"/>.</param>
+    /// <returns><see langword="true"/> if the reign title is found; otherwise, <see langword="false"/>.</returns>
+    public bool TryGetReignTitle(T key, out ReignTitleInfo<T> result)
+        => Dynasties.TryGetReignTitle(reignTitles, CreateReignTitle, key, out result);
+
+    /// <inheritdoc />
+    public override JsonObjectNode ToJson()
+    {
+        var obj = base.ToJson();
+        Dynasties.AppendReignTitles(obj, GetReignTitles(), TryGetReignTitle);
+        return obj;
+    }
 
     /// <summary>
     /// Creates information for a supported reign title.
@@ -361,8 +432,7 @@ public abstract class BaseVietnameseDynastyInfo<T> : VietnameseDynastyInfo, IRei
 public abstract class BaseChineseDynastyInfo<T> : SinosphereDynastyInfo, IReignTitleFactory<T>
     where T : struct, Enum
 {
-    private readonly Lock locker = new();
-    private readonly Dictionary<T, ReignTitleInfo<T>> reignTitles = [];
+    private readonly ConcurrentDictionary<T, ReignTitleInfo<T>> reignTitles = new();
 
     /// <summary>
     /// Initializes a new instance of the <see cref="BaseChineseDynastyInfo{T}"/> class.
@@ -406,7 +476,7 @@ public abstract class BaseChineseDynastyInfo<T> : SinosphereDynastyInfo, IReignT
     /// <returns>The requested reign-title information.</returns>
     /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
     public ReignTitleInfo<T> GetReignTitle(T key)
-        => Dynasties.GetReignTitle(reignTitles, locker, CreateReignTitle, key);
+        => Dynasties.GetReignTitle(reignTitles, CreateReignTitle, key);
 
     /// <summary>
     /// Gets information for a reign title.
@@ -417,7 +487,24 @@ public abstract class BaseChineseDynastyInfo<T> : SinosphereDynastyInfo, IReignT
     /// <exception cref="ArgumentNullException">The reign title is null.</exception>
     /// <exception cref="ArgumentOutOfRangeException">The reign title is not supported.</exception>
     public virtual ReignTitleInfo<T> GetReignTitle(string title)
-        => Dynasties.GetReignTitle(reignTitles, locker, CreateReignTitle, GetReignTitles, title);
+        => Dynasties.GetReignTitle(reignTitles, CreateReignTitle, GetReignTitles, title);
+
+    /// <summary>
+    /// Gets information for a reign title.
+    /// </summary>
+    /// <param name="key">The reign title to look up.</param>
+    /// <param name="result">The requested reign-title information if found; otherwise, <see langword="null"/>.</param>
+    /// <returns><see langword="true"/> if the reign title is found; otherwise, <see langword="false"/>.</returns>
+    public bool TryGetReignTitle(T key, out ReignTitleInfo<T> result)
+        => Dynasties.TryGetReignTitle(reignTitles, CreateReignTitle, key, out result);
+
+    /// <inheritdoc />
+    public override JsonObjectNode ToJson()
+    {
+        var obj = base.ToJson();
+        Dynasties.AppendReignTitles(obj, GetReignTitles(), TryGetReignTitle);
+        return obj;
+    }
 
     /// <summary>
     /// Creates information for a supported reign title.
@@ -469,6 +556,15 @@ public abstract class BaseManchuDynastyInfo<T> : BaseChineseDynastyInfo<T>
     /// Gets the official state or dynasty name in Manchu.
     /// </summary>
     public string OfficialNameManchu { get; }
+
+    /// <inheritdoc />
+    public override JsonObjectNode ToJson()
+    {
+        var obj = base.ToJson();
+        if (!string.IsNullOrWhiteSpace(OfficialNameManchu))
+            obj.SetValue("officialName#mnc", OfficialNameManchu);
+        return obj;
+    }
 }
 
 /// <summary>
@@ -508,6 +604,22 @@ public class MongolKhanateInfo(string chineseName, string englishName, string mo
     /// Gets the official state or dynasty name in Mongolian Cyrillic.
     /// </summary>
     public string OfficialNameMongolianCyrillic { get; } = officialNameMongolianCyrillic;
+
+    /// <inheritdoc />
+    public override JsonObjectNode ToJson()
+    {
+        var obj = base.ToJson();
+        if (!string.IsNullOrWhiteSpace(OfficialNameMongolianCyrillic))
+            obj.SetValue("officialName#mn", OfficialNameMongolianCyrillic);
+        return obj;
+    }
+
+    /// <inheritdoc />
+    protected override void RegisterHistoriographicalDesignation(JsonObjectNode json)
+    {
+        if (!string.IsNullOrWhiteSpace(HistoriographicalDesignationMongolianCyrillic))
+            json.SetValue("title#mn", HistoriographicalDesignationMongolianCyrillic);
+    }
 }
 
 /// <summary>
@@ -567,7 +679,20 @@ public class MongolUlusInfo(string chineseName, string? chineseName2, string eng
     /// <summary>
     /// Gets the Persian historiographical designation.
     /// </summary>
-    public string HistoriographicalDesignationPersian { get; } = officialNamePersian;
+    public string HistoriographicalDesignationPersian { get; } = persianName;
+
+    /// <inheritdoc />
+    protected override void RegisterHistoriographicalDesignation(JsonObjectNode json)
+    {
+        if (!string.IsNullOrWhiteSpace(HistoriographicalDesignationMongolianCyrillic))
+            json.SetValue("title#mn", HistoriographicalDesignationMongolianCyrillic);
+        if (!string.IsNullOrWhiteSpace(HistoriographicalDesignationPersian))
+            json.SetValue("title#fa", HistoriographicalDesignationPersian);
+        if (!string.IsNullOrWhiteSpace(OfficialNamePersian))
+            json.SetValue("officialName#fa", OfficialNamePersian);
+        if (!string.IsNullOrWhiteSpace(OfficialNameEnglish))
+            json.SetValue("officialName#en", OfficialNameEnglish);
+    }
 }
 
 /// <summary>
@@ -585,4 +710,19 @@ public class ZhouFeudalStateInfo(string chineseName, string englishName, string 
     /// Gets the Zhou historical phases associated with this state.
     /// </summary>
     public IReadOnlyList<ZhouPeriod> ZhouPeriods { get; } = period ?? [];
+
+    /// <inheritdoc />
+    public override JsonObjectNode ToJson()
+    {
+        var obj = base.ToJson();
+        if (ZhouPeriods is null) return obj;
+        var col = new JsonArrayNode();
+        foreach (var period in ZhouPeriods)
+        {
+            col.Add(period.ToString());
+        }
+
+        obj.SetValue("zhouPeriods", col);
+        return obj;
+    }
 }
