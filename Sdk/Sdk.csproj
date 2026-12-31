@@ -21,7 +21,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <None Include="..\assets\images\logos\logo-m.png" Pack="true" PackagePath="logo.png" />
+    <None Include="..\static\images\logos\logo-m.png" Pack="true" PackagePath="logo.png" />
   </ItemGroup>
 
 </Project>

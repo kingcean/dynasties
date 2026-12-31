@@ -1,9 +1,26 @@
 {
-  "name": "@kingcean/dynasties",
+  "type": "module",
+  "name": "dynasties",
   "version": "0.1.0",
-  "files": ["assets/info","assets/dist"],
+  "files": ["static/dist", "static/README.md"],
+  "exports": {
+    "./europe": {
+      "types": "./static/dist/europe.d.ts",
+      "default": "./static/dist/europe.js"
+    },
+    "./sinosphere": {
+      "types": "./static/dist/sinosphere.d.ts",
+      "default": "./static/dist/sinosphere.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc --project ./static/info/",
+    "prepack": "npm run build"
+  },
   "devDependencies": {
-    "tsup": "^9.0.0",
     "typescript": "^7.1.2"
+  },
+  "engines": {
+    "node": ">=24"
   }
 }

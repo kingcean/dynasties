@@ -6,23 +6,14 @@ Dates follow commonly used historical chronologies and may vary between sources.
 
 ## Historical information
 
-Use `Dynasties.GetDynasty` to look up a dynasty or state in the Sinosphere. Typed dynasty properties provide access to dynasty-specific information and, where available, reign titles. Vietnamese dynasties and periods are available through the corresponding Vietnamese collections.
+Use `Dynasties.GetDynasty` to look up a dynasty or state in the Sinosphere. Typed dynasty properties provide access to dynasty-specific information. Vietnamese dynasties and periods are available through the corresponding Vietnamese collections.
 
 ```csharp
 var dynasty = Dynasties.GetDynasty(SinosphereDynastyNames.Ming);
-var reignTitle = Dynasties.Ming.GetReignTitle(MingReignTitles.Hongwu);
-
 Console.WriteLine($"{dynasty.HistoriographicalDesignation}: {dynasty.StartYear}–{dynasty.EndYear}");
-Console.WriteLine($"{reignTitle.Name}: {reignTitle.StartYear}–{reignTitle.EndYear}");
 ```
 
-Reign titles can also be looked up by name, such as `Dynasties.Ming.GetReignTitle("hongwu")` or `Dynasties.TaySon.GetReignTitle("Cảnh Thịnh")`. Chinese names and pinyin are supported; Vietnamese dynasties also accept Vietnamese names with or without diacritics. Romanized names are case-insensitive. If a name is shared by multiple reign titles, use an enum value to select a specific one.
-
-`TangReignTitles` contains 75 reign eras, including those of Wu Zhou. `WuZhouReignTitles` provides the 14-era subset from Tianshou through Shenlong, excluding Wu Zetian's earlier regency eras. `YuanReignTitles` runs from Zhongtong through Zhizheng; `NorthernYuanReignTitles` contains Zhizheng, Xuanguang, and Tianyuan. Shared eras have their full recorded ranges in both catalogs: Shenlong is 705–707, and Zhizheng is 1341–1370. Northern Yuan's later political continuation does not imply continuous reign-title coverage beyond Tianyuan.
-
 Dynasty, period, and reign-title information provides `ToJson()`. The JSON contains `title` and `startYear`, and includes `endYear` when specified. Sinosphere dynasty and period records include localized names such as `title#zh` and `title#en`; `title` follows the current UI language. Sinosphere dynasty records also contain associated `periods` and, where supported, `reignTitles` arrays of JSON objects.
-
-The repository also contains [Sinosphere JSON data](../assets/info/sinosphere.json), covering the Chinese, Korean, and Vietnamese records in the SDK. Its `periods` object groups keyed periods by scope; each dynasty's `period` array refers to them using `scope` and `key`. The `feudalState.zhou` array contains Zhou-era states keyed by the camel-case `ZhouFeudalStateNames` member; each record's `zhouPeriods` lists its Western Zhou, Spring and Autumn, and/or Warring States phases. The static file uses Chinese for the default `title` while retaining the available localized fields.
 
 Selected European dynasties, including those of Russia, can also be looked up by enum value:
 
@@ -40,7 +31,20 @@ Console.WriteLine($"{roman.HistoriographicalDesignation}: {roman.StartYear}–{r
 
 These selected records contain localized historiographical names, including modern designations and descriptive translations. Year ranges may include interruptions; a continuing dynasty has a null `EndYear`. Some historical classifications and boundaries are approximate and provided for reference only.
 
-The repository's [European dynasty JSON data](../assets/info/europe.json) groups these records under `britain`, `roman`, `germani`, `german`, `france`, `iberian`, `nordic`, and `russian`. Each record uses English for `title`, stores localized names as `title#<language>` and the Latin name as `titleLatin`, and omits `endYear` for a continuing dynasty. The file records dynasty names and dates; associated polities are available through the SDK.
+## Reign titles
+
+Typed dynasty properties provide reign-title information where available:
+
+```csharp
+var reignTitle = Dynasties.Ming.GetReignTitle(MingReignTitles.Hongwu);
+Console.WriteLine($"{reignTitle.Name}: {reignTitle.StartYear}–{reignTitle.EndYear}");
+```
+
+- Look up titles by name, for example `Dynasties.Ming.GetReignTitle("hongwu")` or `Dynasties.TaySon.GetReignTitle("Cảnh Thịnh")`. Chinese names and pinyin are supported; Vietnamese dynasties also accept Vietnamese names with or without diacritics. Romanized names are case-insensitive.
+- If a name is shared by multiple reign titles, use an enum value to select a specific one.
+- `TangReignTitles` contains 75 reign eras, including those of Wu Zhou. `WuZhouReignTitles` provides the 14-era subset from Tianshou through Shenlong, excluding Wu Zetian's earlier regency eras.
+- `YuanReignTitles` runs from Zhongtong through Zhizheng; `NorthernYuanReignTitles` contains Zhizheng, Xuanguang, and Tianyuan. Northern Yuan's later political continuation does not imply continuous reign-title coverage beyond Tianyuan.
+- Shared eras have their full recorded ranges in both catalogs: Shenlong is 705–707, and Zhizheng is 1341–1370.
 
 ## Reign-title calendar
 
